@@ -1,0 +1,755 @@
+html {
+	--mobile-scale: 1.5;
+	--mobile-padding-offset: 0.8;
+}
+
+html.is-loading, html.is-loading * {
+  cursor: none !important;
+}
+
+#glyph-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 99999;
+  font-family: monospace;
+  font-size: 20px;
+  line-height: 1;
+  color: #000000;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+html.is-loading #glyph-cursor {
+  display: block;
+}
+
+body {
+	--swatch-1: rgba(0, 0, 0, 0.85);
+	--swatch-2: rgba(0, 0, 0, 0.75);
+	--swatch-3: rgba(0, 0, 0, 0.6);
+	--swatch-4: rgba(0, 0, 0, 0.4);
+	--swatch-5: rgba(0, 0, 0, 0.25);
+
+	/* one accent for the whole site */
+	--accent: #0705f7;
+*, *:hover, *:active, *:focus {
+  cursor: url('data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%225%22%20fill=%22%230705f7%22/%3E%3C/svg%3E') 5 5, auto !important;
+}
+a:hover, a:hover *, button:hover, [role="button"]:hover {
+  cursor: url('data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%226%22%20fill=%22%234a48fa%22/%3E%3C/svg%3E') 5 5, auto !important;
+}
+    
+    
+}
+
+body.mobile {
+}
+
+a:active,
+.linked:active,
+.zoomable::part(media):active {
+	opacity: 0.7;
+}
+
+sub {
+	position: relative;
+	vertical-align: baseline;
+	top: 0.3em;
+}
+
+sup {
+	position: relative;
+	vertical-align: baseline;
+	top: -0.4em;
+}
+
+.small-caps {
+	font-variant: small-caps;
+	text-transform: lowercase;
+}
+
+ol {
+	margin: 0;
+	padding: 0 0 0 2.5em;
+}
+
+ul {
+	margin: 0;
+	padding: 0 0 0 2.0em;
+}
+
+ul.lineated {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	margin: 0 0 0 3em;
+	text-indent: -3em;
+}
+
+blockquote {
+	margin: 0;
+	padding: 0 0 0 2em;
+}
+
+hr {
+	background: rgba(0, 0, 0, 0.1);
+	border: 0;
+	height: 1px;
+	display: block;
+}
+
+
+/* ---------------- type ---------------- */
+
+bodycopy {
+	font-size: 1rem;
+	font-weight: 400;
+	color: rgba(0, 0, 0, 0.75);
+	font-family: Libre Franklin;
+	font-style: normal;
+	line-height: 1.1;
+	letter-spacing: 0;
+	display: block;
+}
+
+bodycopy a {
+	color: var(--accent);
+	text-decoration: none;
+	text-decoration-color: #000000;
+}
+
+bodycopy a:hover {
+	text-decoration: underline;
+}
+
+h1 {
+	font-family: Libre Franklin;
+	font-style: normal;
+	margin: 0;
+	font-size: 1.2rem;
+	line-height: 1.1;
+	color: var(--accent);
+	letter-spacing: 0.03;
+	font-weight: 400;
+     display: inline-block;
+text-transform: uppercase;
+}
+
+.mobile h1 {
+}
+
+h1 a {
+	color: var(--accent);
+	text-decoration: none;
+}
+
+h2 {
+	font-family: Alegreya Sans;
+	font-style: normal;
+	font-weight: 400;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.95);
+	font-size: 1.5rem;
+	line-height: 0.95;
+	letter-spacing: 0;
+}
+
+.mobile h2 {
+	font-size: 2.60rem;
+}
+
+h2 a {
+	color: rgba(255, 255, 255, 0.95);
+	text-decoration: underline;
+}
+
+.caption {
+	font-size: 1rem;
+	font-weight: 400;
+	color: rgba(0, 0, 0, 0.5);
+	font-family: Libre Franklin;
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0em;
+	display: block;
+}
+
+.caption a {
+	color: var(--accent);
+	text-decoration: underline;
+}
+
+media-item .caption {
+	margin-top: 0.8em;
+}
+
+gallery-grid .caption,
+gallery-columnized .caption,
+gallery-justify .caption {
+	margin-bottom: 2em;
+}
+
+[thumbnail-index] .caption {
+	text-align: center;
+}
+
+[thumbnail-index] .caption .tags {
+	margin-top: 0.25em;
+}
+
+.caption-on-blue {
+	--text-style: "Caption on Blue";
+	font-size: 1rem;
+	font-weight: 400;
+	color: rgba(255, 255, 255, 0.5);
+	font-family: Alegreya Sans;
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0;
+	display: block;
+}
+
+.caption-on-blue a {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+.heading-2-on-blue {
+	--text-style: "Body Text - White";
+	font-family: Libre Franklin;
+	font-style: normal;
+	font-weight: 300;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.95);
+	font-size: 1rem;
+	line-height: 0.95;
+	letter-spacing: 0;
+}
+
+.heading-2-on-blue a {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+
+/* ---------------- page ---------------- */
+
+.page {
+	justify-content: flex-start;
+}
+
+.page-content {
+	padding: 1rem;
+	text-align: left;
+}
+
+.mobile [id] .page-layout {
+	max-width: 100%;
+}
+
+.mobile [id] .page-content {
+}
+
+.page-layout {
+	align-items: flex-start;
+	max-width: 100%;
+}
+
+media-item::part(media) {
+	border: 0;
+	padding: 0rem;
+}
+
+
+/* ================= BUTTONS =================
+   The default grey pill, used anywhere a
+   button is placed through the editor.
+
+   The header nav and the index filter bar
+   both override this with their own styles,
+   so changing anything here will not affect
+   those two.
+
+   border-width is set to 0 because
+   border-style: solid on its own gives a 3px
+   border in the current text colour.
+   ============================================ */
+
+.button {
+	--text-style: "Button1";
+	font-size: 0.9rem;
+	font-weight: 400;
+	color: rgba(0, 0, 0, 0.85);
+	font-family: Libre Franklin;
+	font-style: normal;
+	line-height: 1.15;
+	letter-spacing: 0.03;
+	display: inline-block;
+	padding: 0.3rem 0.6rem;
+	background: rgba(252, 252, 252, 0.83);
+	border-style: solid;
+	border-width: 0;
+	border-radius: 0.6rem;
+	filter: drop-shadow(0rem 0.1rem 0rem
+		rgba(0, 0, 0, 0.15));
+	will-change: filter;
+	cursor: pointer;
+	transition: background-color .15s,
+	            color .15s,
+	            transform .15s,
+	            filter .15s;
+}
+
+.button:hover {
+	background: rgba(255, 255, 255, 0.9);
+	transform: translateY(-0.1rem);
+	filter: drop-shadow(0rem 0.2rem 0rem
+		rgba(0, 0, 0, 0.15));
+}
+
+.button:active,
+.button.active {
+	background: var(--accent);
+	color: rgba(255, 255, 255, 0.95);
+	transform: translateY(0.1rem);
+	filter: none;
+}
+
+.button:active a,
+.button.active a {
+	color: rgba(255, 255, 255, 0.95);
+}
+
+
+/* the white variant */
+
+.button2 {
+    --text-style: "Button2";
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--accent);
+    font-family: Alegreya Sans;
+    font-style: normal;
+    line-height: 1.15;
+    letter-spacing: 0;
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background: 
+#ffffff;
+    border-width: 0rem;
+    border-radius: 0.6rem;
+    filter: drop-shadow(0rem 0.1rem 0rem
+        rgba(0, 0, 0, 0.15));
+    will-change: filter;
+    cursor: pointer;
+    transition: background-color .15s,
+                color .15s,
+                transform .15s,
+                filter .15s;
+}
+.button2 a {
+	color: var(--accent);
+}
+
+.button2:hover {
+	background: rgba(245, 245, 245, 1);
+	transform: translateY(-0.1rem);
+	filter: drop-shadow(0rem 0.2rem 0rem
+		rgba(0, 0, 0, 0.15));
+}
+
+.button2:active,
+.button2.active {
+	background: var(--accent);
+	color: #ffffff;
+	transform: translateY(0.1rem);
+	filter: none;
+}
+
+.button2:active a,
+.button2.active a {
+	color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.button,
+	.button2 {
+		transition: none;
+	}
+
+	.button:hover,
+	.button2:hover,
+	.button:active,
+	.button2:active,
+	.button.active,
+	.button2.active {
+		transform: none;
+	}
+
+}
+
+
+/* ---------------- quick view ---------------- */
+
+.quick-view {
+	height: 100%;
+	width: 100%;
+	padding: 1.5rem;
+	margin: auto;
+}
+
+.quick-view-background {
+	background-color: #ffffff;
+}
+
+.quick-view .caption {
+	color: rgba(255, 255, 255, 1.0);
+	padding: 20px 0;
+	text-align: center;
+	transition: 100ms opacity ease-in-out;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+}
+
+.quick-view .caption-background {
+	padding: 0.5rem 1rem;
+	display: inline-block;
+	background: rgba(0, 0, 0, 0.5);
+	border-radius: .5rem;
+	text-align: left;
+	max-width: 50rem;
+}
+
+.mobile .quick-view {
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 10px;
+}
+
+.mobile .quick-view .caption {
+	padding: 10px 0;
+}
+
+.bodycopy-white {
+	--text-style: "Bodycopy white";
+	font-size: 1rem;
+	font-weight: 400;
+	color: #ffffff;
+	font-family: Libre Franklin;
+	font-style: normal;
+	line-height: 1.1;
+	letter-spacing: 0;
+	display: block;
+}
+
+.bodycopy-white a {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+.bodycopy-white a:hover {
+	text-decoration: underline;
+}
+
+.body-text-black {
+	--text-style: "Body Text - Black";
+	font-family: Libre Franklin;
+	font-style: normal;
+	font-weight: 300;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.95);
+	font-size: 1rem;
+	line-height: 0.95;
+	letter-spacing: 0;
+}
+
+.body-text-black a {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+.mobile .quick-view .caption-background {
+	max-width: 100vw;
+}
+
+
+/* ---------------- slideshow nav ---------------- */
+
+::part(slideshow-nav) {
+	--button-size: 30px;
+	--button-inset: 20px;
+	--button-icon-color: rgba(255, 255, 255, 0.9);
+	--button-icon-stroke-width: 1.5px;
+	--button-icon-stroke-linecap: none;
+	--button-background-color: rgba(87, 87, 87, 0.35);
+	--button-background-radius: 50%;
+	--button-active-opacity: 0.7;
+}
+
+gallery-slideshow::part(slideshow-nav) {
+	--button-inset: 15px;
+}
+
+.mobile ::part(slideshow-nav) {
+	--button-inset: 10px;
+}
+
+.mobile .quick-view::part(slideshow-nav) {
+	--button-inset: 25px;
+}
+
+
+/* ---------------- shop ---------------- */
+
+shop-product {
+	font-size: 1.2rem;
+	max-width: 22rem;
+	font-family: "Diatype Variable";
+	font-style: normal;
+	font-weight: 400;
+	font-variation-settings: 'slnt' 0, 'MONO' 0;
+	letter-spacing: 0em;
+	margin-bottom: 1em;
+}
+
+shop-product::part(price) {
+	color: rgba(0, 0, 0, 0.75);
+	line-height: 1.1;
+	margin-bottom: 0.5em;
+}
+
+shop-product::part(dropdown) {
+	width: 100%;
+	color: rgba(0, 0, 0, 0.85);
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	background-color: rgba(255, 255, 255, 0.0);
+	background-image: url(https://static.cargo.site/assets/images/select-line-arrows.svg);
+	background-repeat: no-repeat;
+	background-position: top 0em right .1em;
+	line-height: 1.2;
+	padding: 0.58em 2em 0.55em 0.9em;
+	border-radius: 10em;
+	margin-bottom: 0.5em;
+}
+
+shop-product::part(button) {
+	background: rgba(0, 0, 0, 0.15);
+	color: rgba(0, 0, 0, 0.75);
+	text-align: left;
+	line-height: normal;
+	padding: 0.5em 1em;
+	cursor: pointer;
+	border-radius: 10em;
+}
+
+shop-product::part(button):active {
+	opacity: .7;
+}
+
+
+/* ---------------- audio ---------------- */
+
+audio-player {
+	--text-color: rgba(0, 0, 0, 0.85);
+	--text-padding: 0 1.2em 0 1.0em;
+	--background-color: rgba(255, 255, 255, 0);
+	--buffer-background-color: rgba(0, 0, 0, 0.03);
+	--progress-background-color: rgba(0, 0, 0, 0.075);
+	--border-lines: 1px solid rgba(0, 0, 0, 0.2);
+	font-size: 1.2rem;
+	width: 32rem;
+	height: 2.75em;
+	font-family: "Diatype Variable";
+	font-style: normal;
+	font-weight: 400;
+	font-variation-settings: 'slnt' 0, 'MONO' 0;
+	line-height: normal;
+	letter-spacing: 0em;
+	margin-bottom: 0.5em;
+	border-radius: 10em;
+}
+
+audio-player::part(button) {
+	--icon-color: rgba(0, 0, 0, 0.85);
+	--icon-size: 32%;
+	--play-text: '';
+	--pause-text: '';
+	width: 3.15em;
+	display: inline-flex;
+	justify-content: center;
+	cursor: pointer;
+}
+
+audio-player::part(play-icon) {
+	padding-left: 0.6em;
+}
+
+audio-player::part(pause-icon) {
+	padding-left: 0.4em;
+}
+
+audio-player::part(progress-indicator) {
+	border-right: 1px solid rgba(0, 0, 0, 0);
+	height: 100%;
+	cursor: ew-resize;
+}
+
+audio-player::part(separator) {
+	border-right: var(--border-lines);
+}
+
+body.mobile audio-player {
+	max-width: 100%;
+}
+
+
+/* ---------------- cursor peek image ----------------
+   PEEK_IMAGES in the site-wide HTML still holds
+   placeholder URLs. Fill them in or empty the
+   object, or a broken image follows the cursor. */
+
+a[data-peek] {
+	border-bottom: 1px dotted currentColor;
+	cursor: pointer;
+}
+
+#peek-image {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 240px;
+	height: auto;
+	display: block;
+	border-radius: 2px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+	pointer-events: none;
+	opacity: 0;
+	transition: opacity 0.18s ease;
+	will-change: transform;
+	z-index: 9999;
+}
+
+#peek-image.is-visible {
+	opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	#peek-image {
+		transition: none;
+	}
+}
+
+.mobile .content {
+}
+    
+/* ---------------- nav pills ----------------
+   shared by both headers, the index one and
+   the copy inside the About overlay.
+   White pill at rest, blue on hover, and back
+   to white for the current page. */
+.site-nav{
+  --pill: #0705f7;
+  --pill-soft: rgba(7, 5, 247, 0.35);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .4rem;
+}
+.site-nav a{
+  border-radius: .6rem;
+  cursor: pointer;
+  opacity: 1;
+  text-decoration: none;
+  transition: background-color .15s,
+              border-color .15s,
+              color .15s;
+}
+/* rest, pressed, current page, visited */
+.site-nav a:not(:hover){
+  background: #ffffff !important;
+  border: 1px solid var(--pill-soft) !important;
+  color: var(--pill) !important;
+  filter: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+/* the only blue state */
+.site-nav a:hover{
+  background: var(--pill) !important;
+  border: 1px solid var(--pill) !important;
+  color: #ffffff !important;
+  filter: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+.site-nav a[target="_blank"]::after{
+  content: '\2197';
+  display: inline-block;
+  margin-left: .4em;
+  font-size: .8em;
+  vertical-align: .05em;
+  opacity: .6;
+}
+@media (max-width: 640px){
+  .site-nav{ justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce){
+  .site-nav a{ transition: none; }
+}
+
+/* Toggle text: inverts over the cover video, turns blue when the index page scrolls under it */
+@supports (animation-timeline: view()) {
+
+  body {
+    timeline-scope: --index-under-toggle;
+  }
+
+  [page-url="index"] {
+    view-timeline: --index-under-toggle block;
+    view-timeline-inset: 40px 0px;
+  }
+
+  body:has([page-url^="cover-page"]) [page-url="toggle"] {
+    --toggle-color: #ffffff;
+    mix-blend-mode: difference;
+    animation-name: toggle-over-index;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-timeline: --index-under-toggle;
+    animation-range: entry 100% exit 100%;
+  }
+
+  body:has([page-url^="cover-page"]) [page-url="toggle"] *,
+  body:has([page-url^="cover-page"]) [page-url="toggle"] .page-content a {
+    color: var(--toggle-color) !important;
+  }
+}
+
+@keyframes toggle-over-index {
+  from, to {
+    --toggle-color: #0705f7;
+    mix-blend-mode: normal;
+  }
+}
+
+.site-header,
+.site-header * {
+  font-family: "Libre Franklin", Libre, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 14pt !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  font-weight: 400 !important;
+}
+
+/* White links on the About page's black background */
+[page-url="about"] .site-header a {
+  color: #ffffff !important;
+}

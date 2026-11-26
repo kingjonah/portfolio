@@ -27,3 +27,13 @@ pnpm-debug.log*
 content-sources/private/
 # image and video masters stay out of git
 content-sources/masters/
+
+# Wayback raw page cache
+content-sources/cargo-export/archive/.cache/
+
+# Exported originals: large, kept in OneDrive only
+content-sources/cargo-export/images/
+content-sources/cargo-export/archive/images/
+content-sources/cargo-export/files/
+content-sources/cargo-export/archive-run.log
+__pycache__/

@@ -1,0 +1,52 @@
+<small>
+	<div id="time"></div>
+	<div id="date">Tuesday June 6 2023</div>
+</small>
+
+<script>
+(function(){
+
+	function pad(number) {
+		return number < 10 ? '0'+ number : number
+	}
+    
+    function setTime() {
+    	var timeElement = document.getElementById('time');
+		
+		if(timeElement) {
+
+			var time = new Date(),
+				hours = pad(time.getHours()),
+				minutes = pad(time.getMinutes()),
+				seconds = pad(time.getSeconds());
+
+			timeElement.innerText = hours + ':' + minutes + ':' + seconds;
+
+		}
+    }
+
+	var dateElement = document.getElementById('date'),
+		weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+		months = ['Jan', 'Feb', 'March', 'April', 'May', 'June', 'July', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec'];
+
+	// set the current date
+	if(dateElement) {
+		
+		var time = new Date(),
+			day = weekdays[time.getDay()],
+			date = time.getDate(),
+			month = months[time.getMonth()],
+			year = time.getFullYear();
+
+		dateElement.innerText = day + ' ' + month + ' ' + date + ' ' + year;
+	}
+    
+    
+    // set the current time
+    setTime();
+    
+    // and update the current time every second
+	setInterval(setTime, 1000);
+
+})();
+</script>

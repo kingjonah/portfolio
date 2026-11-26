@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phase 0 done (scaffold). Next: phase 1, content audit and Cargo export, ending at checkpoint 1. Update this line as phases complete.
+Current state: phases 0 and 1 done. Waiting on Jonah at checkpoint 1: `docs/content-inventory.md` (structure, open questions). Do not build content pages until he signs it off. Next: phase 2, design. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -46,7 +46,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Only sharp, straight, colour-accurate images. Flag poor ones to Jonah instead of using them
 - Responsive sizes (about 480, 800, 1200, 1600, 2400) in AVIF and WebP with JPEG fallback; width and height always set; lazy-load below the first screen
 - Every image has alt text (what is visible, one sentence) and a caption: Title, year. Medium. Dimensions or duration. Edition. Installation view, Venue, City, year. Photo: Name
-- Strip location metadata. Masters stay out of git and out of the build (`content-sources/masters/`)
+- Strip location metadata. Masters stay out of git and out of the build. They live at `D:\PILLARS\[02] Studio\Jonah-King_Press_Kit_Images` (listed in `content-sources/masters-manifest.json`); read from there, never write. Stay out of the other Studio folders (contracts, IDs, finances)
 - Hover loops, feed only: silent MP4 plus WebM, 4 to 10 s, under about 2 MB, `preload="none"`, source loaded on first hover, play on hover or focus only, never on touch devices or with reduced motion. Never GIFs
 - Full videos: Vimeo behind a click-to-play facade with do-not-track. Nothing plays on page load
 
@@ -59,7 +59,9 @@ src/content/writing/<slug>.md               standalone texts and talks
 src/data/site.yaml | cv.yaml | press.yaml   site facts, structured CV, press list
 src/assets/projects/<project>/              processed source images
 src/assets/fonts/                           Libre Franklin plus its licence
-content-sources/                            raw material, never published
+content-sources/                            raw material, never published (Cargo and Wayback exports, Notion snapshot)
+docs/content-inventory.md                   per-project inventory, image counts, open conflicts
+scripts/                                    cargo-export.py, wayback-export.py, masters-manifest.mjs, contact-sheets.mjs
 ```
 
 Schemas are in `src/content.config.ts`. Part `type`: work, exhibition, text, talk, commission, edition. Optional `layout` picks the module; otherwise the default for its type (brief 6.2).
