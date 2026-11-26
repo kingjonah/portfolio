@@ -1,0 +1,9 @@
+---
+// Module 2. A full-width still or click-to-play video, uncropped.
+import Fig from '../Fig.astro';
+import VideoFacade from '../VideoFacade.astro';
+const { img, video, n, eager = true } = Astro.props;
+---
+<div class="module wrap">
+  {video ? <VideoFacade video={video} /> : <Fig img={img} n={n} eager={eager} sizes="100vw" />}
+</div>

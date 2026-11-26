@@ -1,0 +1,25 @@
+---
+// The tombstone: same fields, same order, same key and value format everywhere.
+interface Props {
+  d: { year?: number | string; medium?: string; dimensions?: string; duration?: string; edition?: string; collection?: string; venue?: string; city?: string; dates?: string; curator?: string; publication?: string; event?: string };
+}
+const { d } = Astro.props;
+const rows = [
+  ['Year', d.year],
+  ['Medium', d.medium],
+  ['Dimensions', d.dimensions],
+  ['Duration', d.duration],
+  ['Edition', d.edition],
+  ['Venue', [d.venue, d.city].filter(Boolean).join(', ')],
+  ['Dates', d.dates],
+  ['Curator', d.curator],
+  ['Published', d.publication],
+  ['Event', d.event],
+  ['Collection', d.collection],
+].filter(([, v]) => v);
+---
+{rows.length > 0 && (
+  <dl class="kv">
+    {rows.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+  </dl>
+)}

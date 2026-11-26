@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 and 1 done. Waiting on Jonah at checkpoint 1: `docs/content-inventory.md` (structure, open questions). Do not build content pages until he signs it off. Next: phase 2, design. Update this line as phases complete.
+Current state: phases 0 to 2 built. Waiting on Jonah at checkpoint 2: home feed, Leisure Sports and Upper_Sea pages (spacing, type size, crops, title size via `?title=large`). Honey Fungus and All My Friends Are In The Cloud are placeholders. Open content questions are in `docs/content-inventory.md` section 4. Next: phase 3, flagship pages. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -78,6 +78,9 @@ URLs: `/`, `/work/<project>/`, part anchors `/work/<project>/#<part>`, `/writing
 ## Working here
 
 - `npm run dev` (use `astro dev --background`; manage with `astro dev stop|status|logs`), `npm run build`, `npm run preview`
+- Images: add the source to `scripts/image-sources.json`, run `node scripts/prepare-images.mjs`; it writes uncropped 2400 px JPEGs to `src/assets/projects/<project>/`. Hover loops go in `public/loops/` (ffmpeg, silent, 1200 x 800)
+- Drafts are visible in dev and on staging. The launch build sets `PUBLIC_LIVE=true`, which leaves out everything marked `draft: true`
+- Modules are in `src/components/modules/`; `Part.astro` picks them from a part's `layout`. Tokens (grid, spacing scale, type) are at the top of `src/styles/global.css`
 - Astro 7, dependencies pinned to exact versions. Docs: https://docs.astro.build
 - `Base.astro` carries a `noindex` tag for staging. It must come out at launch
 - Budget: home page under about 1 MB with no interaction, LCP under 2.5 s, Lighthouse 90+ (brief 10.2). Minimal JavaScript

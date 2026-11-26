@@ -1,0 +1,86 @@
+---
+// One page per project, with every part on it as an anchored section (SITE-BRIEF.md 6.2).
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import TitleBlock from '../../components/modules/TitleBlock.astro';
+import Lead from '../../components/modules/Lead.astro';
+import FullBleed from '../../components/modules/FullBleed.astro';
+import TextSpread from '../../components/modules/TextSpread.astro';
+import ImageGrid from '../../components/modules/ImageGrid.astro';
+import List from '../../components/modules/List.astro';
+import Part from '../../components/Part.astro';
+import Notes from '../../components/Notes.astro';
+import Tombstone from '../../components/Tombstone.astro';
+import { getProjects, getParts, years, slugify } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((p, i) => ({
+    params: { project: p.slug },
+    props: { project: p, next: projects[(i + 1) % projects.length] },
+  }));
+}
+
+const { project, next } = Astro.props;
+const d = project.data;
+const parts = await getParts(project.slug);
+const { Content } = await render(project.entry);
+
+const wide = d.lead && d.lead.src.width / d.lead.src.height > 2.2;
+const historyRows = [...d.history]
+  .sort((a, b) => b.year - a.year)
+  .map((h) => ({
+    year: h.year,
+    url: h.url,
+    text: [h.title, h.venue, h.city, h.curator ? `curated by ${h.curator}` : null].filter(Boolean).join(', '),
+  }));
+const pressRows = [...d.press]
+  .sort((a, b) => b.year - a.year)
+  .map((p) => ({ year: p.year, url: p.url, text: `${p.title}, ${p.outlet}` }));
+const nav = parts.flatMap((p) =>
+  p.data.items.length > 0 && !p.data.title
+    ? []
+    : [{ href: `#${p.slug}`, label: p.data.title }],
+);
+---
+<Base title={d.title} description={d.oneLine}>
+  <TitleBlock title={d.title} years={years(d)} medium={d.medium} />
+
+  {d.video ? <Lead video={d.video} /> : d.lead && (wide ? <FullBleed img={d.lead} n="0.1" eager /> : <Lead img={d.lead} n="0.1" />)}
+
+  <TextSpread>
+    <Content />
+    <Fragment slot="side">
+      {d.tombstone && <div style="margin-bottom: var(--s2)"><Tombstone d={d.tombstone} /></div>}
+      <Notes credits={d.credits} support={d.support} links={d.links} />
+    </Fragment>
+  </TextSpread>
+
+  {nav.length > 0 && (
+    <nav class="module wrap" aria-label="Parts of this project">
+      <div class="rule">
+        <ul class="parts-nav">
+          <li class="secondary" style="margin-right: var(--s1)">Parts</li>
+          {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        </ul>
+      </div>
+    </nav>
+  )}
+
+  {d.images.length > 0 && (
+    <ImageGrid images={d.images} figs={d.images.map((_, i) => `0.${i + 2}`)} columns={d.images.length === 1 ? 1 : 2} />
+  )}
+
+  {parts.map((p, i) => <Part part={p} index={i + 1} />)}
+
+  {historyRows.length > 0 && <List title="Exhibitions, screenings and collections" rows={historyRows} />}
+  {pressRows.length > 0 && <List title="Press" rows={pressRows} />}
+
+  <nav class="module wrap" aria-label="More projects">
+    <div class="label-row rule" style="color: inherit">
+      <span class="c-4"><a href="/">← Index</a></span>
+      <span class="c-4"></span>
+      <span class="c-4"><a href={`/work/${next.slug}/`}>Next: {next.data.title} →</a></span>
+    </div>
+  </nav>
+</Base>

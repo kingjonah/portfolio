@@ -5,7 +5,9 @@ import { z } from 'astro/zod';
 
 const link = z.object({ label: z.string(), url: z.string() });
 const credit = z.object({ role: z.string(), name: z.string() });
-const video = z.object({ vimeoId: z.string(), poster: z.string().optional(), title: z.string() });
+
+
+const video = (image: any) => z.object({ vimeoId: z.string(), poster: image(), posterAlt: z.string(), title: z.string(), ratio: z.string().default('16 / 9') });
 
 const imageItem = (image: any) =>
   z.object({
@@ -42,9 +44,14 @@ const projectFields = (image: any) =>
     medium: z.string(),
     feedImage: z.object({ src: image(), alt: z.string() }).optional(),
     feedLoop: z.object({ mp4: z.string(), webm: z.string() }).optional(),
+    feedFit: z.enum(['cover', 'contain']).default('cover'),
+    feedPosition: z.string().optional(),
+    press: z.array(z.object({ year: z.number(), title: z.string(), outlet: z.string(), url: z.string().optional() })).default([]),
     lead: imageItem(image).optional(),
+    // For a project that is a single work: its tombstone, shown beside the project text.
+    tombstone: z.object({ year: z.union([z.number(), z.string()]).optional(), medium: z.string().optional(), dimensions: z.string().optional(), duration: z.string().optional(), edition: z.string().optional(), collection: z.string().optional() }).optional(),
     images: z.array(imageItem(image)).default([]),
-    video: video.optional(),
+    video: video(image).optional(),
     credits: z.array(credit).default([]),
     support: z.array(z.string()).default([]),
     links: z.array(link).default([]),
@@ -72,7 +79,7 @@ const partFields = (image: any) =>
     publication: z.string().optional(),
     event: z.string().optional(),
     images: z.array(imageItem(image)).default([]),
-    video: video.optional(),
+    video: video(image).optional(),
     credits: z.array(credit).default([]),
     links: z.array(link).default([]),
     related: z.array(z.string()).default([]),
@@ -82,6 +89,23 @@ const partFields = (image: any) =>
       .enum(['film', 'object', 'catalogue', 'exhibition', 'text', 'talk', 'link', 'installation', 'list'])
       .optional(),
     columns: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]).optional(),
+    // For the catalogue layout: a set of separate works shown together, each with its own anchor.
+    items: z
+      .array(
+        z.object({
+          title: z.string(),
+          year: z.number().optional(),
+          medium: z.string().optional(),
+          dimensions: z.string().optional(),
+          edition: z.string().optional(),
+          text: z.string().optional(),
+          image: imageItem(image).optional(),
+          url: z.string().optional(),
+        }),
+      )
+      .default([]),
+    notes: z.array(z.object({ label: z.string(), lines: z.array(z.string()) })).default([]),
+    metaLine: z.array(z.string()).optional(),
     draft: z.boolean().default(true),
   });
 

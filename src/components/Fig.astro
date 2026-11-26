@@ -1,0 +1,33 @@
+---
+// One image, uncropped, with its numbered caption. The same treatment on every page.
+import { Picture } from 'astro:assets';
+interface Props {
+  img: { src: ImageMetadata; alt: string; caption?: string; credit?: string };
+  n?: string;
+  sizes?: string;
+  eager?: boolean;
+}
+const { img, n, sizes = '100vw', eager = false } = Astro.props;
+const widths = [480, 800, 1200, 1600, 2400].filter((w) => w < img.src.width).concat(img.src.width);
+const caption = [img.caption, img.credit ? `Photo: ${img.credit}` : null].filter(Boolean).join(' ');
+---
+<figure>
+  <a class="fig-link" href={img.src.src} aria-label={`Enlarge image: ${img.alt}`}>
+    <Picture
+      src={img.src}
+      alt={img.alt}
+      widths={widths}
+      sizes={sizes}
+      formats={['avif', 'webp']}
+      fallbackFormat="jpg"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
+      decoding="async"
+    />
+  </a>
+  {(n || caption) && (
+    <figcaption>
+      {n && <span class="fig-n">Fig. {n}</span>}{caption}
+    </figcaption>
+  )}
+</figure>

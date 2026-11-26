@@ -1,0 +1,8 @@
+---
+// Module 3. Main text in eight columns, notes in the four beside it.
+const { read = false } = Astro.props;
+---
+<div class="module wrap grid">
+  <div class:list={['c-8', 'prose', read && 'read']}><slot /></div>
+  <aside class="c-4"><slot name="side" /></aside>
+</div>

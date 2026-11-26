@@ -1,0 +1,39 @@
+---
+// One project in the home feed: one 3:2 media item, then title and years, medium and one line.
+import { Picture } from 'astro:assets';
+import { years } from '../lib/content';
+const { project, first = false } = Astro.props;
+const d = project.data;
+const href = `/work/${project.slug}/`;
+---
+<article class="feed-item">
+  <a class:list={['feed-media', d.feedFit === 'contain' && 'contain']} href={href} aria-label={d.title} data-mp4={d.feedLoop?.mp4} data-webm={d.feedLoop?.webm}>
+    {d.feedImage && (
+      <Picture
+        src={d.feedImage.src}
+        alt={d.feedImage.alt}
+        widths={[480, 800, 1200, 1600]}
+        sizes="(max-width: 800px) 100vw, 66vw"
+        formats={['avif', 'webp']}
+        fallbackFormat="jpg"
+        width={1600}
+        height={d.feedFit === 'contain' ? undefined : 1067}
+        fit={d.feedFit === 'contain' ? undefined : 'cover'}
+        position={d.feedPosition}
+        loading={first ? 'eager' : 'lazy'}
+        fetchpriority={first ? 'high' : undefined}
+        decoding="async"
+      />
+    )}
+  </a>
+  <div class="feed-text">
+    <div>
+      <h2><a href={href}>{d.title}</a></h2>
+      <p>{years(d)}</p>
+    </div>
+    <div>
+      <p>{d.medium}</p>
+      <p class="secondary">{d.oneLine}</p>
+    </div>
+  </div>
+</article>

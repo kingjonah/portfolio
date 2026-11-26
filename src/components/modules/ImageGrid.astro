@@ -1,0 +1,13 @@
+---
+// A plain image grid across the full width. Used inside other modules' sequences (film stills).
+import Fig from '../Fig.astro';
+const { images = [], columns = 2, figs = [] } = Astro.props;
+const sizes = `(max-width: 800px) 100vw, ${Math.round(100 / columns)}vw`;
+---
+{images.length > 0 && (
+  <div class="module wrap">
+    <div class:list={['img-grid', `n${columns}`]}>
+      {images.map((img, i) => <Fig img={img} n={figs[i]} sizes={sizes} />)}
+    </div>
+  </div>
+)}

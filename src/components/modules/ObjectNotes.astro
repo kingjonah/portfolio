@@ -1,0 +1,10 @@
+---
+// Module 6. One large image with two narrow columns: tombstone, then notes.
+import Fig from '../Fig.astro';
+const { img, n } = Astro.props;
+---
+<div class="module wrap grid">
+  <div class="c-8"><Fig img={img} n={n} sizes="(max-width: 800px) 100vw, 66vw" /></div>
+  <div class="c-2"><slot name="tombstone" /></div>
+  <div class="c-2"><slot name="notes" /></div>
+</div>

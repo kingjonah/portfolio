@@ -1,0 +1,16 @@
+---
+// Module 9. Year on the left, entry on the right.
+interface Props { title: string; rows: { year: number | string; text: string; url?: string }[] }
+const { title, rows } = Astro.props;
+---
+<section class="module wrap">
+  <h2 class="rule secondary">{title}</h2>
+  <ul style="margin-top: var(--s2)">
+    {rows.map((r, i) => (
+      <li class="list-row">
+        <span class="y">{i === 0 || rows[i - 1].year !== r.year ? r.year : ''}</span>
+        <span class="e">{r.url ? <a class="link" href={r.url}>{r.text}</a> : r.text}</span>
+      </li>
+    ))}
+  </ul>
+</section>

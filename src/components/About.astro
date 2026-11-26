@@ -1,0 +1,96 @@
+---
+// About section on the home page. DRAFT throughout: the bio is the brief's draft (9.4), pronouns are
+// unconfirmed, and the CV selection is a first pass from the 2026 CV. Phase 4 moves this into
+// src/data/site.yaml and cv.yaml.
+const solo = [
+  ['Honey Fungus: Specimens', 'Guilty By Association, Brooklyn', '2022'],
+  ['Ritual Weaponry', 'Young Collectors League, New York', '2022'],
+  ['How The West Was Won', 'Rockford Art Museum, Illinois', '2021'],
+  ['Tongue The Sun', 'NCAD Gallery, Dublin', '2020'],
+  ['Bodies of Water', 'The Chocolate Factory, Dublin Fringe Festival', '2019'],
+  ['All My Friends Are In The Cloud', 'University Galleries of Illinois State University', '2019'],
+  ['Leisure Sports', 'Clima, Milan', '2018'],
+  ['Forecast', 'Meyohas, New York', '2017'],
+  ['Upper_Sea', 'Weekend, Seoul', '2017'],
+  ['Confluence', 'Die Zwitschermaschine, Berlin', '2014'],
+];
+const group = [
+  ['We Are Nature: Transformation Stories', 'Noo Arts, Governors Island, New York', '2026'],
+  ['Serendipitous Inspirations: Resonating Creative Frequency', 'National Taiwan Museum of Fine Arts, Taichung', '2025'],
+  ['SXSW XR Competition, world premiere of Honey Fungus', 'Austin, Texas', '2025'],
+  ['Ji.hlava International Documentary Film Festival', 'Czech Republic', '2025'],
+  ['DEMO STORE', 'New Museum, New York', '2025'],
+  ['EXPO Chicago, with Kirsten Deirup', 'HESSE FLATOW', '2024'],
+  ['GUI/GOOEY', 'Plexus Projects, Brooklyn', '2024'],
+  ['Future Bodies', 'Moss Arts Center, Virginia Tech', '2022'],
+  ['Speech Sounds', 'VISUAL, Carlow', '2022'],
+  ['Desire: A Revision from the 20th Century to the Digital Age', 'Irish Museum of Modern Art, Dublin', '2019'],
+  ['MuVi Award selection', 'International Short Film Festival Oberhausen', '2018'],
+  ['In Response, Repetition and Difference', 'The Jewish Museum, New York', '2015'],
+];
+const education = [
+  ['MFA Visual Arts', 'Columbia University, New York', '2016'],
+  ['Skowhegan School of Painting and Sculpture', 'Maine', '2016'],
+  ['BFA Fine Art', 'National College of Art and Design, Dublin', '2012'],
+];
+const collections = [
+  ['Arts Council of Ireland', '2022'],
+  ['Walker Art Center, Minneapolis', '2018'],
+  ['Irish State Collection, Office of Public Works', '2012'],
+];
+---
+<section class="about wrap" id="about" aria-labelledby="about-h">
+  <div class="grid">
+    <div class="c-5">
+      <h2 id="about-h"><b>Information</b></h2>
+      <div style="margin-top: var(--s2)">
+        <p>Jonah King</p>
+        <p><a href="mailto:studio@jonahking.com">studio@jonahking.com</a></p>
+        <p><a href="https://www.instagram.com/kingjonahking">Instagram</a></p>
+        <p><a href="https://buttondown.com/Jonahking">Newsletter</a></p>
+      </div>
+      <div class="prose secondary" style="margin-top: var(--s2)">
+        <p>
+          Jonah King is an Irish artist based between Brooklyn and Dublin. Their films, VR works, installations and
+          sculptures treat the body as something that extends beyond the skin, into ecosystems and the technologies
+          it depends on. Their VR work Honey Fungus premiered in competition at SXSW XR in 2025. King's work has been
+          shown at the Irish Museum of Modern Art, the National Taiwan Museum of Fine Arts and the New Museum, and is
+          held in the collections of the Walker Art Center, the Irish State Collection and the Arts Council of
+          Ireland. King holds an MFA from Columbia University and is Assistant Professor of Interactive Digital Media
+          at Stevens Institute of Technology.
+        </p>
+      </div>
+      <div style="margin-top: var(--s2)">
+        <p>Assistant Professor of Interactive Digital Media, Stevens Institute of Technology</p>
+        <p>Onassis ONX Fellow, 2026</p>
+        <p>Mentor, NEW INC, New Museum</p>
+        <p>Board member, New Media Caucus</p>
+        <p>Represented for XR by The Hybrid Studio</p>
+      </div>
+    </div>
+    <div class="c-1"></div>
+    <div class="c-3" id="cv">
+      <div class="cv-block">
+        <h3><b>Education</b></h3>
+        {education.map(([a, b, y]) => <p class="cv-entry">{a}<br />{b}<br />{y}</p>)}
+      </div>
+      <div class="cv-block">
+        <h3><b>Solo Shows</b></h3>
+        {solo.map(([a, b, y]) => <p class="cv-entry"><i>{a}</i><br />{b}<br />{y}</p>)}
+      </div>
+    </div>
+    <div class="c-3">
+      <div class="cv-block">
+        <h3><b>Group Shows and Screenings</b></h3>
+        {group.map(([a, b, y]) => <p class="cv-entry"><i>{a}</i><br />{b}<br />{y}</p>)}
+      </div>
+      <div class="cv-block">
+        <h3><b>Collections</b></h3>
+        {collections.map(([a, y]) => <p class="cv-entry">{a}<br />{y}</p>)}
+      </div>
+      <div class="cv-block secondary">
+        <p>CV (PDF) and press kit: to follow in phase 4</p>
+      </div>
+    </div>
+  </div>
+</section>

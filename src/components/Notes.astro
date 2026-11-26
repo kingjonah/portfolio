@@ -1,0 +1,16 @@
+---
+// Short labelled notes for a side column: credits, support, materials, links.
+interface Props {
+  notes?: { label: string; lines: string[] }[];
+  credits?: { role: string; name: string }[];
+  support?: string[];
+  links?: { label: string; url: string }[];
+}
+const { notes = [], credits = [], support = [], links = [] } = Astro.props;
+---
+<div class="notes">
+  {notes.map((n) => (<div><h4>{n.label}</h4>{n.lines.map((l) => <p>{l}</p>)}</div>))}
+  {credits.length > 0 && (<div><h4>Credits</h4>{credits.map((c) => <p>{c.role}: {c.name}</p>)}</div>)}
+  {support.length > 0 && (<div><h4>Supported by</h4>{support.map((s) => <p>{s}</p>)}</div>)}
+  {links.length > 0 && (<div><h4>Links</h4>{links.map((l) => <p><a class="link" href={l.url}>{l.label}</a></p>)}</div>)}
+</div>

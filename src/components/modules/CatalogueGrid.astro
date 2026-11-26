@@ -1,0 +1,22 @@
+---
+// Module 7. A series of separate works, each with the same small set of details.
+import Fig from '../Fig.astro';
+import Tombstone from '../Tombstone.astro';
+import { slugify } from '../../lib/content';
+const { items = [], columns, figs = [] } = Astro.props;
+const n = columns ?? (items.length <= 2 ? 2 : items.length % 3 === 0 ? 3 : 4);
+const sizes = `(max-width: 800px) 100vw, ${Math.round(100 / n)}vw`;
+---
+<div class="module wrap">
+  <div class:list={['img-grid', `n${n}`]}>
+    {items.map((it, i) => (
+      <article id={slugify(it.title)}>
+        {it.image && <Fig img={it.image} n={figs[i]} sizes={sizes} />}
+        <h3 class="part-title" style="margin-top: var(--s2)">{it.title}</h3>
+        <div style="margin-top: var(--s1)"><Tombstone d={it} /></div>
+        {it.text && <p class="secondary" style="margin-top: var(--s1)">{it.text}</p>}
+        {it.url && <p style="margin-top: var(--s1)"><a class="link" href={it.url}>View</a></p>}
+      </article>
+    ))}
+  </div>
+</div>

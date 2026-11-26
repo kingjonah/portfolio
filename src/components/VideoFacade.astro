@@ -1,0 +1,13 @@
+---
+// Click-to-play video. Nothing loads from Vimeo until the visitor presses play.
+import { getImage } from 'astro:assets';
+interface Props { video: { vimeoId: string; poster: ImageMetadata; posterAlt: string; title: string; ratio: string } }
+const { video } = Astro.props;
+const poster = await getImage({ src: video.poster, width: Math.min(1600, video.poster.width), format: 'webp' });
+---
+<div class="facade-wrap" data-vimeo={video.vimeoId} data-title={video.title} style={`--ratio:${video.ratio}`}>
+  <button class="facade" type="button" aria-label={`Play video: ${video.title}`}>
+    <img src={poster.src} alt={video.posterAlt} width={poster.attributes.width} height={poster.attributes.height} loading="lazy" decoding="async" />
+    <span class="play">Play video</span>
+  </button>
+</div>

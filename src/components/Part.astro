@@ -1,0 +1,99 @@
+---
+// Renders one part of a project as a section, choosing modules from its layout (SITE-BRIEF.md 6.2).
+import { render } from 'astro:content';
+import SectionHeader from './modules/SectionHeader.astro';
+import LabelGrid from './modules/LabelGrid.astro';
+import ObjectNotes from './modules/ObjectNotes.astro';
+import CatalogueGrid from './modules/CatalogueGrid.astro';
+import FullBleed from './modules/FullBleed.astro';
+import ImageGrid from './modules/ImageGrid.astro';
+import LinkCard from './modules/LinkCard.astro';
+import TextSpread from './modules/TextSpread.astro';
+import Lead from './modules/Lead.astro';
+import Tombstone from './Tombstone.astro';
+import Notes from './Notes.astro';
+
+const { part, index } = Astro.props;
+const d = part.data;
+const { Content } = await render(part.entry);
+
+const defaults = { work: 'object', exhibition: 'exhibition', text: 'text', talk: 'talk', commission: 'film', edition: 'catalogue' };
+const layout = d.layout ?? defaults[d.type];
+const typeLabel = { work: 'Work', exhibition: 'Exhibition', text: 'Text', talk: 'Talk', commission: 'Commission', edition: 'Edition' }[d.type];
+const meta = d.metaLine ?? [d.year ? String(d.year) : d.dates, d.venue ?? d.medium?.split('. ')[0] ?? d.publication ?? d.event, typeLabel];
+const fig = (i: number) => `${index}.${i + 1}`;
+const figs = d.images.map((_, i) => fig(i));
+const hasNotes = d.notes.length > 0 || d.credits.length > 0 || d.links.length > 0;
+const filmRest = d.video ? 0 : 1;
+const hasBody = !!part.entry.body?.trim();
+---
+<section class="part" aria-labelledby={part.slug}>
+  <SectionHeader id={part.slug} title={d.title} meta={meta} />
+
+  {layout === 'object' && d.images[0] && (
+    <ObjectNotes img={d.images[0]} n={fig(0)}>
+      <Tombstone slot="tombstone" d={d} />
+      <Notes slot="notes" notes={d.notes} credits={d.credits} links={d.links} />
+    </ObjectNotes>
+  )}
+  {layout === 'object' && (hasBody || d.images.length > 1) && (
+    <LabelGrid images={d.images.slice(1)} figs={figs.slice(1)} columns={d.columns}>
+      <div class="prose"><Content /></div>
+    </LabelGrid>
+  )}
+
+  {layout === 'film' && d.video && <Lead video={d.video} />}
+  {layout === 'film' && !d.video && d.images[0] && <FullBleed img={d.images[0]} n={fig(0)} />}
+  {layout === 'film' && (
+    <TextSpread>
+      <Content />
+      <Fragment slot="side">
+        <Tombstone d={d} />
+        {hasNotes && <div style="margin-top: var(--s2)"><Notes notes={d.notes} credits={d.credits} links={d.links} /></div>}
+      </Fragment>
+    </TextSpread>
+  )}
+  {layout === 'film' && <ImageGrid images={d.images.slice(filmRest)} figs={figs.slice(filmRest)} columns={d.columns ?? 2} />}
+
+  {(layout === 'exhibition' || layout === 'talk') && (
+    <LabelGrid images={d.images} figs={figs} columns={d.columns}>
+      <Tombstone d={d} />
+      <div class="prose" style="margin-top: var(--s2)"><Content /></div>
+      {hasNotes && <div style="margin-top: var(--s2)"><Notes notes={d.notes} credits={d.credits} links={d.links} /></div>}
+    </LabelGrid>
+  )}
+
+  {layout === 'installation' && d.images[0] && <FullBleed img={d.images[0]} n={fig(0)} />}
+  {layout === 'installation' && (
+    <LabelGrid images={d.images.slice(1)} figs={figs.slice(1)} columns={d.columns}>
+      <Tombstone d={d} />
+      <div class="prose" style="margin-top: var(--s2)"><Content /></div>
+      {hasNotes && <div style="margin-top: var(--s2)"><Notes notes={d.notes} credits={d.credits} links={d.links} /></div>}
+    </LabelGrid>
+  )}
+
+  {layout === 'catalogue' && (
+    <TextSpread>
+      <Content />
+      <Fragment slot="side"><Notes notes={d.notes} credits={d.credits} links={d.links} /></Fragment>
+    </TextSpread>
+  )}
+  {layout === 'catalogue' && <CatalogueGrid items={d.items} columns={d.columns} figs={d.items.map((_, i) => fig(i))} />}
+
+  {layout === 'link' && (
+    <LinkCard img={d.images[0]} n={fig(0)} url={d.links[0]?.url} label={d.links[0]?.label}>
+      <Tombstone d={d} />
+      <div class="prose" style="margin-top: var(--s2)"><Content /></div>
+    </LinkCard>
+  )}
+
+  {layout === 'text' && (
+    <TextSpread>
+      <Content />
+      <Fragment slot="side">
+        <Tombstone d={d} />
+        <div style="margin-top: var(--s2)"><Notes notes={d.notes} links={d.links} /></div>
+      </Fragment>
+    </TextSpread>
+  )}
+</section>

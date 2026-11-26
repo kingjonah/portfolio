@@ -1,0 +1,65 @@
+{
+  "_note": "Maps each site image to its source. M: = press kit masters on D:, A: = Wayback archive export, C: = live Cargo export, F: = Cargo files. Run: node scripts/prepare-images.mjs",
+  "roots": {
+    "M": "D:/PILLARS/[02] Studio/Jonah-King_Press_Kit_Images",
+    "A": "content-sources/cargo-export/archive/images",
+    "C": "content-sources/cargo-export/images",
+    "F": "content-sources/cargo-export/files"
+  },
+  "projects": {
+    "leisure-sports": {
+      "htwww-still-01.jpg": "M:2018_HowTheWestWasWon/jonah_king_HTWWW_Still001.jpg",
+      "htwww-still-02.jpg": "M:2018_HowTheWestWasWon/jonah_king_HTWWW_Still002.jpg",
+      "htwww-still-03.jpg": "M:2018_HowTheWestWasWon/jonah_king_HTWWW_Still003.jpg",
+      "htwww-still-04.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-01.jpg",
+      "htwww-still-05.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-Richard.jpg",
+      "htwww-clima-projection.jpg": "A:Exhibition/07_Leisure-Sports-scaled-1-1536x1024.jpg",
+      "htwww-install-001.jpg": "M:2018_HowTheWestWasWon/jonah_king_HTWWW_Install001.jpg",
+      "htwww-install-002.jpg": "M:2018_HowTheWestWasWon/jonah_king_HTWWW_Install002.jpg",
+      "good-news-clima.jpg": "A:Exhibition/05_Leisure-Sports-scaled-1-1536x1024.jpg",
+      "ok-boomer.jpg": "M:2018_HowTheWestWasWon/OkBoomer.jpg",
+      "relic-clima.jpg": "A:Exhibition/04_Leisure-Sports-scaled-1-1536x1024.jpg",
+      "miller-milanesi-1851.jpg": "A:Exhibition/06_Leisure-Sports-scaled-1-1536x1024.jpg",
+      "ritual-weaponry-01.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah_King_Ritual Weaponry_01.jpg",
+      "ritual-weaponry-02.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah_King_Ritual Weaponry_02.jpg",
+      "ritual-weaponry-03.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah_King_Ritual Weaponry_03.jpg",
+      "ritual-weaponry-studio.jpg": "M:2018_HowTheWestWasWon/Image09_JonahKing_WorkInProgress.jpg",
+      "history-of-golf-01.jpg": "M:2018_HowTheWestWasWon/Jonah King_History Of Golf(2021).jpg",
+      "historyof-golf-website.jpg": "M:2018_HowTheWestWasWon/Print/JonahKing_Historyofgolf(2020)-WebsiteStill.jpg",
+      "clima-room.jpg": "A:Exhibition/01_Leisure-Sports-scaled-1-1536x1024.jpg",
+      "rockford-001.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/001.jpg",
+      "rockford-002.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/002.jpg",
+      "rockford-007.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/007.jpg",
+      "rockford-010.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/010.jpg",
+      "rockford-012.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/012.jpg",
+      "rockford-013.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/013.jpg",
+      "rockford-014.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/014.jpg",
+      "rockford-017.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/017.jpg",
+      "htwww-still-06.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-02.jpg",
+      "htwww-rockford-projection.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-RockfordArtMuseum_Installation.jpeg"
+    },
+    "upper-sea": {
+      "upper-sea-01.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_01_Print.jpg",
+      "upper-sea-02.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_02_Print.jpg",
+      "upper-sea-03.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_03_Print.jpg",
+      "upper-sea-04.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_04_Print.jpg",
+      "upper-sea-05.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_05_Print.jpg",
+      "upper-sea-06.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_06_Print.jpg",
+      "upper-sea-07.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_07_Print.jpg",
+      "upper-sea-08.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_08_Print.jpg",
+      "upper-sea-09.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_09_Print.jpg",
+      "upper-sea-11.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_11_Print.jpg",
+      "upper-sea-12.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_12_Print.jpg",
+      "upper-sea-13.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_13_Print.jpg"
+    },
+    "honey-fungus": {
+      "honey-fungus-still-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_001.png",
+      "honey-fungus-still-02.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot002.png",
+      "honey-fungus-still-04.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_004.jpg"
+    },
+    "all-my-friends-are-in-the-cloud": {
+      "amfaitc-imma.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah King_All My Friends Are In The Cloud, Irish Museum of Modern Art(2019).jpg",
+      "amfaitc-harvest-gyre-scanner.jpg": "M:2017_AllMyFriendsAreInTheCloud/beingscanned.jpg"
+    }
+  }
+}

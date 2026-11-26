@@ -1,11 +1,13 @@
 ---
 import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 interface Props { title?: string; description?: string }
 const { title, description } = Astro.props;
 const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
 ---
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" id="top">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -13,8 +15,65 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
     {description && <meta name="description" content={description} />}
     <!-- Staging only. Must be removed at launch (SITE-BRIEF.md 10.5). -->
     <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      // Checkpoint 2 only: add ?title=large to a project page to compare the two title sizes.
+      if (location.search.includes('title=large')) document.documentElement.classList.add('title-large');
+    </script>
   </head>
   <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <Header />
     <main id="main"><slot /></main>
+    <Footer />
+    <script>
+      // Hover loops (feed only). The video file is requested on first hover or keyboard focus,
+      // never on touch devices and never when reduced motion is set.
+      const canHover = matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (canHover && !calm) {
+        document.querySelectorAll<HTMLAnchorElement>('.feed-media[data-mp4]').forEach((a) => {
+          let v: HTMLVideoElement | null = null;
+          const start = () => {
+            if (!v) {
+              v = document.createElement('video');
+              v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none';
+              v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1;
+              for (const [type, key] of [['video/webm', 'webm'], ['video/mp4', 'mp4']] as const) {
+                const s = document.createElement('source');
+                s.type = type; s.src = a.dataset[key]!; v.append(s);
+              }
+              v.addEventListener('playing', () => a.classList.add('playing'));
+              a.append(v);
+            }
+            v.play().catch(() => {});
+          };
+          const stop = () => {
+            if (!v) return;
+            v.pause(); v.currentTime = 0; a.classList.remove('playing');
+          };
+          a.addEventListener('mouseenter', start);
+          a.addEventListener('focus', start);
+          a.addEventListener('mouseleave', stop);
+          a.addEventListener('blur', stop);
+        });
+      }
+
+      // Video facade: the Vimeo player loads only on click, with do-not-track.
+      document.querySelectorAll<HTMLElement>('.facade-wrap').forEach((w) => {
+        w.querySelector('button')?.addEventListener('click', () => {
+          const f = document.createElement('iframe');
+          f.src = `https://player.vimeo.com/video/${w.dataset.vimeo}?dnt=1&autoplay=1`;
+          f.title = w.dataset.title ?? 'Video';
+          f.allow = 'autoplay; fullscreen; picture-in-picture';
+          f.allowFullscreen = true;
+          const frame = document.createElement('div');
+          frame.className = 'facade-frame';
+          frame.style.aspectRatio = getComputedStyle(w).getPropertyValue('--ratio') || '16 / 9';
+          frame.append(f);
+          w.replaceChildren(frame);
+        });
+      });
+    </script>
   </body>
 </html>

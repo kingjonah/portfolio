@@ -1,0 +1,6 @@
+---
+// Module 8. Edge to edge, for ultra-wide works and large installation views.
+import Fig from '../Fig.astro';
+const { img, n, eager = false } = Astro.props;
+---
+<div class="module wrap"><div class="full-bleed"><Fig img={img} n={n} eager={eager} sizes="100vw" /></div></div>

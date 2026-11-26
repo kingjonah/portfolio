@@ -1,6 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import FeedItem from '../components/FeedItem.astro';
+import About from '../components/About.astro';
+import { getProjects } from '../lib/content';
+const projects = await getProjects();
 ---
-<Base>
-  <p style="padding:1rem">Jonah King. Site in progress.</p>
+<Base description="Jonah King is an Irish artist working in VR, installation, sculpture and film.">
+  <div class="wrap grid">
+    <div class="centre">
+      <!-- DRAFT statement lines: Jonah approves or rewrites (SITE-BRIEF.md 6.1) -->
+      <p class="statement">
+        Artist working in VR, installation, sculpture and film.<br />
+        Brooklyn and Dublin
+      </p>
+      {projects.map((p, i) => <FeedItem project={p} first={i === 0} />)}
+    </div>
+  </div>
+  <About />
 </Base>
