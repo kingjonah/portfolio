@@ -1,0 +1,83 @@
+# jonahking.com
+
+Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
+The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
+
+Current state: phase 0 done (scaffold). Next: phase 1, content audit and Cargo export, ending at checkpoint 1. Update this line as phases complete.
+
+## Never do without Jonah's explicit yes in chat
+
+- Change DNS, cancel Cargo, or touch anything at GoDaddy, Squarespace or Google Workspace (he does registrar changes himself, from steps we write)
+- Publish the site to the live domain
+- Publish any fact that could not be verified against the CV or a primary source
+- Publish anything about Detainment or gr00t (in development). HAG is not going ahead; leave it off
+- Send email, post anywhere, or tick boxes in his Notion databases. Read from Notion; do not write to it
+- Build past a checkpoint (brief section 15) without his sign-off
+
+## Voice rules (brief section 9.1)
+
+- British spelling: organise, colour, centre, programme, catalogue, aluminium, grey
+- No em dashes (U+2014), ever. Avoid en dashes in prose. Year ranges: "2017, ongoing" or "2017 to 2019". Search content for U+2014 before every commit
+- Plain, grounded, specific. Say what the work is and what the visitor does
+- Banned: liminal, transformative, groundbreaking, cutting edge, at the intersection of art and technology, unprecedented, journey (unless literal), deeply resonant, the piece asks questions about, interrogate, intervention, robust, world-building of possibility, radical reimagining, paradigm shift, stakeholders. Go easy on embodied, situated, foregrounds
+- No setup-tease phrases, no paired-fragment reversals, no "invites the viewer to consider"
+- Project description order: name it plainly; what the audience does; what the work does; the stakes; current stage if relevant
+- Keep Jonah's wording where it is good. Clean it, do not replace it
+- Every draft is a draft until Jonah approves it: `draft: true` (the schema default) and unpublished
+- Titles: "Leisure Sports | Jonah King"
+- Pronouns for third-person copy: not yet confirmed. Ask
+
+When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, current site, venue pages), do not pick silently. Add it to the questions for Jonah (brief section 13).
+
+## Design rules (brief sections 4.5, 6.2, 7)
+
+- Recreates Cargo template Wireframe N690 dark (https://jonahtester.cargo.site/). Never copy Cargo code, fonts or assets
+- Background #191919, text white at 85%, secondary text white at 60% or more. No accent colour, no radius, no shadows
+- Libre Franklin only, self-hosted, two font files at most, small near-single size (14 to 15 px)
+- Home: fixed header (Jonah King left; Writing, Press, About right), two-line statement, single-column project feed, About section (`#about`, `#cv`), footer (Top, Email, IG)
+- Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
+- One page per project with all its parts as anchored sections. Parts never get their own pages
+- Project pages are composed from the ten shared modules in brief 6.2, on one 12-column grid and one spacing scale. No module exists for one project only
+- No carousels, slideshows, autoplay, custom cursors, pop-ups, or decorative animation
+
+## Images and video (brief section 8)
+
+- Feed stills: 3:2 crop, each crop approved by Jonah. Project pages: never crop, true aspect ratio
+- Only sharp, straight, colour-accurate images. Flag poor ones to Jonah instead of using them
+- Responsive sizes (about 480, 800, 1200, 1600, 2400) in AVIF and WebP with JPEG fallback; width and height always set; lazy-load below the first screen
+- Every image has alt text (what is visible, one sentence) and a caption: Title, year. Medium. Dimensions or duration. Edition. Installation view, Venue, City, year. Photo: Name
+- Strip location metadata. Masters stay out of git and out of the build (`content-sources/masters/`)
+- Hover loops, feed only: silent MP4 plus WebM, 4 to 10 s, under about 2 MB, `preload="none"`, source loaded on first hover, play on hover or focus only, never on touch devices or with reduced motion. Never GIFs
+- Full videos: Vimeo behind a click-to-play facade with do-not-track. Nothing plays on page load
+
+## Content model (brief section 10.3)
+
+```
+src/content/projects/<project>/index.md     project (kind: project)
+src/content/projects/<project>/<part>.md    part of it (kind: part), rendered as a section
+src/content/writing/<slug>.md               standalone texts and talks
+src/data/site.yaml | cv.yaml | press.yaml   site facts, structured CV, press list
+src/assets/projects/<project>/              processed source images
+src/assets/fonts/                           Libre Franklin plus its licence
+content-sources/                            raw material, never published
+```
+
+Schemas are in `src/content.config.ts`. Part `type`: work, exhibition, text, talk, commission, edition. Optional `layout` picks the module; otherwise the default for its type (brief 6.2).
+
+URLs: `/`, `/work/<project>/`, part anchors `/work/<project>/#<part>`, `/writing-and-talks/`, `/press/`. Lower-case hyphenated slugs. Never change a published URL without adding a redirect (brief 11.2).
+
+## How to
+
+- Add a part: create `src/content/projects/<project>/<slug>.md`, add images to `src/assets/projects/<project>/`, set `order`, preview, commit, push
+- Add a project: new folder with `index.md`, set `status` and `order`, add a 3:2 feed still (crop approved) and optionally a hover loop, add redirects
+- Add a news item: add a line to the relevant project's `history` (or to Writing and Talks). Tick the Website box in Notion NUGGETS! only if Jonah asks
+- Update the CV: edit `cv.yaml`, regenerate the PDF, update the year in the filename in a new year, redirect the old filename
+
+## Working here
+
+- `npm run dev` (use `astro dev --background`; manage with `astro dev stop|status|logs`), `npm run build`, `npm run preview`
+- Astro 7, dependencies pinned to exact versions. Docs: https://docs.astro.build
+- `Base.astro` carries a `noindex` tag for staging. It must come out at launch
+- Budget: home page under about 1 MB with no interaction, LCP under 2.5 s, Lighthouse 90+ (brief 10.2). Minimal JavaScript
+- The email DNS change and the website DNS switch happen on different days. The website switch never touches MX or TXT records
+- Key dates: Columbia page (15+ stills, no slideshow) live by 15 December 2026; no DNS switch while Jonah is travelling (late December to about 18 January)

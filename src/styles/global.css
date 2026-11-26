@@ -1,0 +1,13 @@
+/* Design tokens: SITE-BRIEF.md sections 4.5 and 7. Final values are set at checkpoint 2. */
+:root {
+  --bg: #191919;
+  --text: rgba(255, 255, 255, 0.85);
+  --text-secondary: rgba(255, 255, 255, 0.6);
+  --font: 'Libre Franklin', system-ui, sans-serif;
+  --size: 0.9375rem;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--text); font-family: var(--font); }
+body { margin: 0; font-size: var(--size); line-height: 1.4; }
+a { color: inherit; }
+:focus-visible { outline: 1px solid var(--text); outline-offset: 3px; }
