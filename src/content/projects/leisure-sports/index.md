@@ -33,7 +33,7 @@ press:
 draft: true
 ---
 
-Leisure Sports is a body of films, sculptures and texts made with two retired Californian golfers. I invited them to play a round of golf across the western Mojave Desert, where there is no course, no green and no hole, and filmed them doing it.
+Leisure Sports is a body of films, sculptures and texts made with Joseph Miller and Richard Milanesi, two retired Californian golfers. I invited them to play a round of golf across the western Mojave Desert, where there is no course, no green and no hole, and filmed them doing it.
 
 The film that came out of it, How The West Was Won, borrows its title and its ultra-wide format from the 1962 western, which opens with the line: "This land has a name today and is marked on maps. But the names and the marks and the land all had to be won." In place of cowboys there are two older men in casual sports clothes, playing a game that cannot end. Like two ghosts, they seem destined to haunt the landscape, not with rattling chains but with swinging golf clubs.
 

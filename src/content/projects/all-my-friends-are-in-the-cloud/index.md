@@ -14,9 +14,21 @@ feedPosition: centre
 lead:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-imma.jpg
   alt: A tall, narrow column of four stacked screens leans against a white gallery wall. Each screen shows two people embracing, their image breaking into fragments towards the top.
-  caption: "All My Friends Are In The Cloud, 2017, ongoing. Installation view, Irish Museum of Modern Art, Dublin, 2019."
+  caption: "All My Friends Are In The Cloud, 2017, ongoing. Installation view, Desire: A Revision from the 20th Century to the Digital Age, Irish Museum of Modern Art, Dublin, 2019."
   kind: installation
+support:
+  - Alice and Fannie Fell Trust
+  - Illinois Arts Council Agency
+  - Meyohas Gallery
+  - Wonsook Kim College of Fine Arts
+history:
+  - { year: 2022, type: collection, title: "Acquired by the Arts Council of Ireland, 70th Anniversary Acquisitions" }
+  - { year: 2019, type: exhibition, title: "All My Friends Are In The Cloud (solo)", venue: "University Galleries of Illinois State University", city: "Normal, Illinois", curator: Zach Buckley }
+  - { year: 2019, type: exhibition, title: "Desire: A Revision from the 20th Century to the Digital Age", venue: Irish Museum of Modern Art, city: Dublin, curator: Yuko Hasegawa and Rachel Thomas }
+  - { year: 2018, type: festival, title: "Uncrossed, MuVi Award selection", venue: International Short Film Festival Oberhausen }
 draft: true
 ---
 
-Placeholder page for checkpoint 2. The full All My Friends Are In The Cloud page is built in phase 3.
+All My Friends Are In The Cloud is a series of video sculptures about intimacy and ephemerality inside digital ecosystems. An ever-expanding archive of images is viewed through a pillar of video monitors. People embracing gently spin and scroll upward, like clips in a social media feed. As the images ascend they unfurl into a whirl of digital fragments, and by the time an embrace reaches the top of the screen it has disintegrated completely.
+
+The project began in 2017 with scans of friends. It has since grown to include a scanning booth that lets visitors add their own embrace to the archive, and a music video made from the same material.

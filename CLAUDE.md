@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 2 built. Waiting on Jonah at checkpoint 2: home feed, Leisure Sports and Upper_Sea pages (spacing, type size, crops, title size). Honey Fungus and All My Friends Are In The Cloud are placeholders. Open content questions are in `docs/content-inventory.md` section 4. Next: phase 3, flagship pages. Update this line as phases complete.
+Current state: phases 0 to 2 signed off (27 November 2026). Phase 3 built, waiting on Jonah at checkpoint 3: Honey Fungus (11 parts, 37 images, hover loop), All My Friends Are In The Cloud, Bitter Oysters (one sculpture only), Leisure Sports with the men named. No staging host yet. Open content questions are in `docs/content-inventory.md` section 4; unanswered ones show on the pages as "to confirm". Next: phase 4. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -25,7 +25,8 @@ Current state: phases 0 to 2 built. Waiting on Jonah at checkpoint 2: home feed,
 - Keep Jonah's wording where it is good. Clean it, do not replace it
 - Every draft is a draft until Jonah approves it: `draft: true` (the schema default) and unpublished
 - Titles: "Leisure Sports | Jonah King"
-- Pronouns for third-person copy: not yet confirmed. Ask
+- Pronouns: Jonah's are he/they. Use they/them in bios and all third-person copy (Jonah, 27 November 2026)
+- Leisure Sports: name the two men by their actual names, Joseph Miller and Richard Milanesi (read from Clima and the film page; Wilson and Morgan appear only in the web timeline). It is Rockford Art Museum, never Rockford Museum of Art
 
 When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, current site, venue pages), do not pick silently. Add it to the questions for Jonah (brief section 13).
 

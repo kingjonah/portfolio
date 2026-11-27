@@ -27,13 +27,18 @@ const parts = await getParts(project.slug);
 const { Content } = await render(project.entry);
 
 const wide = d.lead && d.lead.src.width / d.lead.src.height > 2.2;
-const historyRows = [...d.history]
+const toRows = (items: typeof d.history) => [...items]
   .sort((a, b) => b.year - a.year)
   .map((h) => ({
     year: h.year,
     url: h.url,
     text: [h.title, h.venue, h.city, h.curator ? `curated by ${h.curator}` : null].filter(Boolean).join(', '),
   }));
+// Long histories read better as two lists: festivals and screenings apart from exhibitions.
+const isFest = (h: (typeof d.history)[number]) => h.type === 'festival' || h.type === 'screening';
+const split = d.history.filter(isFest).length > 4;
+const historyRows = toRows(split ? d.history.filter((h) => !isFest(h)) : d.history);
+const festivalRows = split ? toRows(d.history.filter(isFest)) : [];
 const pressRows = [...d.press]
   .sort((a, b) => b.year - a.year)
   .map((p) => ({ year: p.year, url: p.url, text: `${p.title}, ${p.outlet}` }));
@@ -70,7 +75,8 @@ const nav = parts.flatMap((p) =>
 
     {parts.map((p, i) => <Part part={p} index={i + 1} />)}
 
-    {historyRows.length > 0 && <List title="Exhibitions, screenings and collections" rows={historyRows} />}
+    {festivalRows.length > 0 && <List title="Festivals and screenings" rows={festivalRows} />}
+    {historyRows.length > 0 && <List title={split ? 'Exhibitions and collections' : 'Exhibitions, screenings and collections'} rows={historyRows} />}
     {pressRows.length > 0 && <List title="Press" rows={pressRows} />}
 
     <nav class="module" aria-label="More projects">

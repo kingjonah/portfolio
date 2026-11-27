@@ -37,3 +37,6 @@ content-sources/cargo-export/archive/images/
 content-sources/cargo-export/files/
 content-sources/cargo-export/archive-run.log
 __pycache__/
+
+# Notion file copies
+content-sources/notion/images/

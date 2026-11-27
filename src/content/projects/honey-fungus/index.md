@@ -5,17 +5,78 @@ yearStart: 2021
 ongoing: true
 status: current
 order: 2
-medium: VR, installation, prints
+medium: VR, installation, prints, sculpture
 oneLine: A VR work that places the viewer underground inside a mycelial network, where the body comes apart and joins it.
 feedImage:
-  src: ../../../assets/projects/honey-fungus/honey-fungus-still-01.jpg
-  alt: In-engine still from Honey Fungus. Pale branching fungal threads cover a red ground, with a glossy, many-coloured body curled among them.
-lead:
-  src: ../../../assets/projects/honey-fungus/honey-fungus-still-01.jpg
-  alt: In-engine still from Honey Fungus. Pale branching fungal threads cover a red ground, with a glossy, many-coloured body curled among them.
-  caption: Honey Fungus, 2025. VR still.
-  kind: still
+  src: ../../../assets/projects/honey-fungus/honey-fungus-still-05.jpg
+  alt: "In-engine still from Honey Fungus. A glossy, many-coloured body lies curled among thick white fungal threads on a red ground, beside a white glyph."
+feedLoop:
+  mp4: /loops/honey-fungus.mp4
+  webm: /loops/honey-fungus.webm
+video:
+  vimeoId: "768305381"
+  poster: ../../../assets/projects/honey-fungus/honey-fungus-still-05.jpg
+  posterAlt: "In-engine still from Honey Fungus. A glossy, many-coloured body lies curled among thick white fungal threads on a red ground, beside a white glyph."
+  title: Honey Fungus, VR teaser
+credits:
+  - { role: Writer and director, name: Jonah King }
+  - { role: Producer, name: "Alex Darby, The Hybrid Studio" }
+  - { role: VR production, name: Pariah Interactive }
+  - { role: Reading, name: Helga Hansen Logan }
+  - { role: Sound design, name: Frank Sweeney }
+  - { role: Vocals, name: Anna Roberts-Gevalt }
+  - { role: Mixing engineer, name: Daniel Neumann }
+  - { role: Text, name: "Featuring Erotic Ecologies by Sue Huang" }
+support:
+  - The Arts Council of Ireland / An Chomhairle Ealaíon
+  - "Stevens Institute of Technology, School of Humanities, Arts and Social Sciences"
+  - "Science Sandbox, Simons Foundation"
+  - "NEW INC, New Museum"
+  - Lower Manhattan Cultural Council
+links:
+  - { label: Project website, url: "https://honeyfungusvr.com/" }
+  - { label: Festival deck, url: "https://drive.google.com/file/d/17IGOFMeLVQRlGzYKicWfhq9xR0qYdVYD/view?usp=sharing" }
+history:
+  - { year: 2026, type: exhibition, title: "We Are Nature: Transformation Stories", venue: "Noo Arts, Governors Island", city: "New York" }
+  - { year: 2025, type: festival, title: "SXSW XR Competition, world premiere", city: "Austin, Texas" }
+  - { year: 2025, type: festival, title: "Ji.hlava International Documentary Film Festival, international premiere", city: "Czech Republic" }
+  - { year: 2025, type: festival, title: "Maryland Film Festival", city: "Baltimore" }
+  - { year: 2025, type: festival, title: "VR FEST MX", city: "Mexico" }
+  - { year: 2025, type: festival, title: "Open World Animation Festival", city: "Pennsylvania" }
+  - { year: 2025, type: festival, title: "Digital Arts Zurich, finalist" }
+  - { year: 2025, type: screening, title: "Screening", venue: "Museum of the Moving Image", city: "New York" }
+  - { year: 2025, type: exhibition, title: "Serendipitous Inspirations: Resonating Creative Frequency", venue: "National Taiwan Museum of Fine Arts", city: "Taichung", curator: "Ellen Kuo" }
+  - { year: 2025, type: exhibition, title: "DEMO STORE", venue: "New Museum", city: "New York" }
+  - { year: 2025, type: exhibition, title: "Neuromantics" }
+  - { year: 2025, type: exhibition, title: "Miami Art Tech Summit", city: "Miami" }
+  - { year: 2026, type: festival, title: "Sunrise Film Festival, nominee, Best Immersive Project" }
+  - { year: 2026, type: festival, title: "FIVARS" }
+  - { year: 2026, type: festival, title: "MixBrasil" }
+  - { year: 2026, type: festival, title: "Centre Film Festival" }
+  - { year: 2026, type: festival, title: "Mansfield Town Film Festival" }
+  - { year: 2026, type: festival, title: "AVANCA" }
+  - { year: 2026, type: festival, title: "Bolton International Film Festival" }
+  - { year: 2026, type: festival, title: "New Media Film Festival", city: "Los Angeles" }
+  - { year: 2026, type: festival, title: "SHAPESHIFT" }
+  - { year: 2026, type: festival, title: "Poppy Jasper International Film Festival", city: "California" }
+  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup", venue: "Navy Pier", city: "Chicago" }
+  - { year: 2024, type: exhibition, title: "GUI/GOOEY", venue: "Plexus Projects", city: "Brooklyn" }
+  - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun", venue: "Bolivar Art Gallery", city: "Lexington" }
+  - { year: 2023, type: festival, title: "MYCO Film Festival" }
+  - { year: 2022, type: festival, title: "Festival RealMix 0.2", venue: "Instituto Distrital de las Artes", city: "Bogotá" }
+  - { year: 2022, type: exhibition, title: "Speech Sounds", venue: "VISUAL", city: "Carlow" }
+  - { year: 2022, type: exhibition, title: "Future Bodies", venue: "Moss Arts Center, Virginia Tech" }
+  - { year: 2022, type: exhibition, title: "DMD", venue: "William Benton Museum of Art" }
+  - { year: 2022, type: exhibition, title: "Metabolism of Cities", venue: "Lower Manhattan Cultural Council", city: "New York" }
+  - { year: 2022, type: exhibition, title: "Under, Over, Through", venue: "New Lab and New Museum", city: "New York" }
+  - { year: 2022, type: exhibition, title: "Honey Fungus: Specimens (solo)", venue: "Guilty By Association", city: "Brooklyn", curator: "Karen Wong" }
 draft: true
 ---
 
-Placeholder page for checkpoint 2. The full Honey Fungus page is built in phase 3.
+Honey Fungus is a science fiction VR work and installation. The viewer is placed underground, inside a mycelial network, and guided through it by a sentient ecological presence: a queer, omnipresent fungal entity.
+
+The work moves through a series of interactive vignettes based on the fungal reproductive cycle, in which the viewer shapes and changes the virtual environment. Along the way they meet spores that speak in passages generated by an AI system trained on a blend of Smithsonian field research and amateur erotica. The scientific merges with the sensual, showing the earth's erotic potential and opening possibilities for ecological stewardship and mutual care between human and non-human life.
+
+The world of the work follows the idea that none of us has a single, isolated body. As the writer Daisy Hildyard suggests, we each have a "second body", one that exists through our connection to the world around us.
+
+The project began in 2021. Around the VR work, which had its world premiere in competition at SXSW in 2025, are a live avatar performance, a workshop, a browser version made for a festival in Bogotá, a series of prints and a sculpture.

@@ -1,10 +1,11 @@
 {
-  "_note": "Maps each site image to its source. M: = press kit masters on D:, A: = Wayback archive export, C: = live Cargo export, F: = Cargo files. Run: node scripts/prepare-images.mjs",
+  "_note": "Maps each site image to its source. M: = press kit masters on D:, A: = Wayback archive export, C: = live Cargo export, F: = Cargo files, N: = files saved from Notion. Run: node scripts/prepare-images.mjs",
   "roots": {
     "M": "D:/PILLARS/[02] Studio/Jonah-King_Press_Kit_Images",
     "A": "content-sources/cargo-export/archive/images",
     "C": "content-sources/cargo-export/images",
-    "F": "content-sources/cargo-export/files"
+    "F": "content-sources/cargo-export/files",
+    "N": "content-sources/notion/images"
   },
   "projects": {
     "leisure-sports": {
@@ -55,11 +56,57 @@
     "honey-fungus": {
       "honey-fungus-still-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_001.png",
       "honey-fungus-still-02.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot002.png",
-      "honey-fungus-still-04.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_004.jpg"
+      "honey-fungus-still-04.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_004.jpg",
+      "honey-fungus-still-03.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_003.jpg",
+      "honey-fungus-still-05.jpg": "C:honey-fungus/HoneyFungus-HorizontalStill01.png",
+      "honey-fungus-still-06.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_006.jpg",
+      "honey-fungus-still-07.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_007.jpg",
+      "honey-fungus-still-08.jpg": "C:honey-fungus/HoneyFungus-HorizontalStill02.png",
+      "honey-fungus-still-09.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_Screenshot_008.png",
+      "honey-fungus-still-10.jpg": "C:honey-fungus/HoneyFungus-HorizontalStill03.png",
+      "honey-fungus-still-11.jpg": "C:honey-fungus/HoneyFungus-HorizontalStill04.png",
+      "visitors-01.jpg": "C:honey-fungus/IMG_2942.webp",
+      "visitors-02.jpg": "C:honey-fungus/IMG_3184.webp",
+      "carlow-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_VISUALCarlos_credit-VISUALCarlow_003.png",
+      "carlow-02.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_VISUALCarlos_credit-VISUALCarlow_004.png",
+      "carlow-03.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_VISUALCarlos_credit-VISUALCarlow_001.png",
+      "newlab-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_NEWLAB_001.JPG",
+      "lmcc-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_LMCC_001.png",
+      "moss-01.jpg": "M:HoneyFungus_Media_Selection/Images/HoneyFungys_JonahKing_MossArtsCentre_credit-MedredithSands_001.png",
+      "ntmofa-01.jpg": "C:serendipitous-inspirations/HFTaiwan2.jpeg",
+      "expo-chicago-01.jpg": "M:2024_ChacigoExpo/Hesse Flatow-1-1.jpg",
+      "expo-chicago-02.jpg": "M:2024_ChacigoExpo/Hesse Flatow-5-1.jpg",
+      "expo-chicago-03.jpg": "M:2024_ChacigoExpo/Hesse Flatow-7-1.jpg",
+      "bitter-oyster-001.jpg": "A:Bitter-Oyster-001/Honey_Fungus_mycelium.jpg",
+      "purple-jellydisc-01.jpg": "M:2021_PurpleJellydisc/JonahKing_PurpleJellydisc_2021_01.jpg",
+      "purple-jellydisc-04.jpg": "M:2021_PurpleJellydisc/PrintSize/6x9/JonahKing_PurpleJellydisc_2021_04_6x9.png",
+      "purple-jellydisc-05.jpg": "M:2021_PurpleJellydisc/PrintSize/6x9/JonahKing_PurpleJellydisc_2021_05_6x9.png",
+      "witches-butter.jpg": "C:cyborg-ecologies/witches-butter-workshop-jonah-king-web.png",
+      "specimen-01.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R001_1280x.jpeg",
+      "specimen-02.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R002.jpeg",
+      "specimen-03.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R003.jpeg",
+      "specimen-04.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R004.jpeg",
+      "specimen-05.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R005.jpeg",
+      "specimen-06.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R006.jpeg",
+      "specimen-07.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R007.jpeg",
+      "specimen-08.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R008.jpeg",
+      "specimen-09.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R009_1280x.jpeg",
+      "webvr-still.jpg": "A:Honey-Fungus-WebVR/realmix_still_03.png"
     },
     "all-my-friends-are-in-the-cloud": {
       "amfaitc-imma.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah King_All My Friends Are In The Cloud, Irish Museum of Modern Art(2019).jpg",
-      "amfaitc-harvest-gyre-scanner.jpg": "M:2017_AllMyFriendsAreInTheCloud/beingscanned.jpg"
+      "amfaitc-harvest-gyre-scanner.jpg": "M:2017_AllMyFriendsAreInTheCloud/beingscanned.jpg",
+      "amfaitc-detail-01.jpg": "M:2017_AllMyFriendsAreInTheCloud/all_my_friends_are_in_the_cloud_(detail) (Original).00_00_00_00.Still001.png",
+      "amfaitc-detail-02.jpg": "M:2017_AllMyFriendsAreInTheCloud/Jonah King_All My Friends Are In The Cloud, detail(2017).png",
+      "amfaitc-documentation.jpg": "M:2017_AllMyFriendsAreInTheCloud/All-My-Friends-Are-In-The-Cloud-DOcumentation.00_01_32_08.Still001.jpg",
+      "amfaitc-dark-room.jpg": "M:2017_AllMyFriendsAreInTheCloud/C0021.MP4.02_34_09_44.Still001 copy.png",
+      "harvest-gyre-isu-01.jpg": "M:2017_AllMyFriendsAreInTheCloud/2019_AMFAITC-ISU_Image001 copy.png",
+      "harvest-gyre-isu-02.jpg": "M:2017_AllMyFriendsAreInTheCloud/2019_AMFAITC-ISU_Image002.jpg",
+      "uncrossed-01.jpg": "M:2017_AllMyFriendsAreInTheCloud/Jonah King_Uncrossed(2021).jpeg",
+      "uncrossed-02.jpg": "M:2017_AllMyFriendsAreInTheCloud/Uncrossed-Video_DRAFT-3_H264.00_00_22_14.Still001.png"
+    },
+    "bitter-oysters": {
+      "three-graces.jpg": "N:2024_JonahKing_ThreeGraces_Documentation.png"
     }
   }
 }
