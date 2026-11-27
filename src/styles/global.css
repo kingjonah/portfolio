@@ -196,3 +196,8 @@ figcaption .fig-n { margin-right: 0.6em; font-variant-numeric: tabular-nums; }
 .about-links .gap { margin-top: 1em; }
 .about-bio { margin-top: var(--s3); }
 @media (max-width: 800px) { .about-bio figure { max-width: 60%; } }
+
+/* Writing and Talks */
+.wt-row { padding-block: 0.55em; }
+.wt-venue { display: block; }
+.wt-venue a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }

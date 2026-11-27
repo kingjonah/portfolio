@@ -10,8 +10,6 @@ notes:
   - { label: Made with, lines: ["Sue Huang"] }
   - { label: Supported by, lines: ["The Arts Council of Ireland / An Chomhairle Ealaíon"] }
   - { label: Exhibited, lines: ["Speech Sounds, VISUAL, Carlow, 2022"] }
-links:
-  - { label: Bitter Oysters, url: /work/bitter-oysters/ }
 images:
   - src: ../../../assets/projects/honey-fungus/bitter-oyster-001.jpg
     alt: "A pale, branching sculpture like coral or antlers stands on a clear acrylic plinth, with a projection of white threads on the wall behind."
@@ -21,4 +19,4 @@ images:
 draft: true
 ---
 
-A branching form taken from the mycelium of the VR work and made as an object, shown on a clear plinth in front of the projection. It is the first of the sculptures that became Bitter Oysters.
+A branching form taken from the mycelium of the VR work and made as an object, shown on a clear plinth in front of the projection.

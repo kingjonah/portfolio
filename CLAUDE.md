@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 2 signed off (27 November 2026). Phase 3 built, waiting on Jonah at checkpoint 3: Honey Fungus (11 parts, 37 images, hover loop), All My Friends Are In The Cloud, Bitter Oysters (one sculpture only), Leisure Sports with the men named. No staging host yet. Open content questions are in `docs/content-inventory.md` section 4; unanswered ones show on the pages as "to confirm". Next: phase 4. Update this line as phases complete.
+Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy): Bodies of Water, Tongue The Sun, Hybrid Drift, Confluence, `/writing-and-talks/`, `/press/`. Bitter Oysters is held back. Not built: CV PDF and `cv.yaml` (the About links to his Google Doc CV instead), press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -13,6 +13,8 @@ Current state: phases 0 to 2 signed off (27 November 2026). Phase 3 built, waiti
 - Publish anything about Detainment or gr00t (in development). HAG is not going ahead; leave it off
 - Send email, post anywhere, or tick boxes in his Notion databases. Read from Notion; do not write to it
 - Build past a checkpoint (brief section 15) without his sign-off
+
+- Publish or show Bitter Oysters. Jonah is holding it back (27 November 2026): `hold: true` in its `index.md` keeps it out of the feed and the build until he says otherwise
 
 ## Voice rules (brief section 9.1)
 
@@ -59,7 +61,8 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 src/content/projects/<project>/index.md     project (kind: project)
 src/content/projects/<project>/<part>.md    part of it (kind: part), rendered as a section
 src/content/writing/<slug>.md               standalone texts and talks
-src/data/site.yaml | cv.yaml | press.yaml   site facts, structured CV, press list
+src/data/site.ts | press.ts                 bio and contact; selected press list
+public/texts/                               Jonah's own essays as PDFs
 src/assets/projects/<project>/              processed source images
 src/assets/fonts/                           Libre Franklin plus its licence
 content-sources/                            raw material, never published (Cargo and Wayback exports, Notion snapshot)

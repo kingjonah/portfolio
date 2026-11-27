@@ -1,0 +1,57 @@
+---
+// Press: selected press list, then the press kit (SITE-BRIEF.md 6.4). Same column and modules as project pages.
+import { Picture } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import TitleBlock from '../../components/modules/TitleBlock.astro';
+import List from '../../components/modules/List.astro';
+import headshot from '../../assets/site/jonah-king-headshot.jpg';
+import { press } from '../../data/press';
+import { bio, contact } from '../../data/site';
+
+const rows = [...press]
+  .sort((a, b) => b.year - a.year)
+  .map((p) => ({ year: p.year, url: p.url, text: [p.author, p.title === 'Feature' ? null : p.title, p.outlet].filter(Boolean).join(', ') }));
+const cv = 'https://docs.google.com/document/d/1kmMw49Joe0nMJF4oJ90AmN2uthbEEDrCtHDVPB7Prxw/edit?tab=t.0';
+---
+<Base title="Press" description="Selected press and press kit for the artist Jonah King.">
+  <div class="page">
+    <TitleBlock title="Press" years="Selected" medium="Press and press kit" />
+
+    <List title="Selected press" rows={rows} />
+
+    <section class="module" id="press-kit" aria-labelledby="kit-h">
+      <h2 class="rule secondary" id="kit-h">Press kit</h2>
+      <div class="split" style="margin-top: var(--s2)">
+        <div class="prose">
+          {bio.map((p) => <p set:html={p} />)}
+        </div>
+        <aside class="side">
+          <figure>
+            <Picture
+              src={headshot}
+              alt="Jonah King, head and shoulders, with dark curly hair, in a black jacket against a pale wall."
+              widths={[360, 783]}
+              sizes="(max-width: 800px) 60vw, 25vw"
+              formats={['avif', 'webp']}
+              fallbackFormat="jpg"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>Jonah King. <a class="link" href={headshot.src}>Download headshot</a></figcaption>
+          </figure>
+          <div class="notes">
+            <div>
+              <h4>Contact</h4>
+              <p><a class="link" href={`mailto:${contact.email}`}>{contact.email}</a></p>
+              <p><a class="link" href={contact.instagram}>Instagram</a></p>
+            </div>
+            <div>
+              <h4>Documents</h4>
+              <p><a class="link" href={cv}>Full CV</a></p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </div>
+</Base>

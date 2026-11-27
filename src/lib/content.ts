@@ -12,7 +12,7 @@ const fileOf = (id: string) => id.split('/').slice(1).join('/') || 'index';
 
 export async function getProjects() {
   const all = (await getCollection('projects')).filter(visible);
-  const projects = all.filter((e) => e.data.kind === 'project');
+  const projects = all.filter((e) => e.data.kind === 'project' && !e.data.hold);
   const rank = { current: 0, earlier: 1 } as const;
   return projects
     .map((p) => ({ slug: folderOf(p.id), entry: p, data: p.data as Extract<Entry['data'], { kind: 'project' }> }))

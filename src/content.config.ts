@@ -58,6 +58,8 @@ const projectFields = (image: any) =>
     history: z.array(historyItem).default([]),
     quote: z.object({ text: z.string(), source: z.string(), url: z.string().optional() }).optional(),
     related: z.array(z.string()).default([]),
+    // Held back: kept in the repo but left out of the feed and not built as a page.
+    hold: z.boolean().default(false),
     draft: z.boolean().default(true),
   });
 
@@ -123,6 +125,7 @@ const writing = defineCollection({
     venue: z.string().optional(),
     url: z.string().optional(),
     fullText: z.boolean().default(false),
+    order: z.number().default(0),
     related: z.array(z.string()).default([]),
     draft: z.boolean().default(true),
   }),

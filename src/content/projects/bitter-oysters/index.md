@@ -11,6 +11,7 @@ feedImage:
   src: ../../../assets/projects/bitter-oysters/three-graces.jpg
   alt: "A white sculpture on a grey ground. Three standing figures, drawn as one looping line with a halo above them, rise from a spray of white branching forms set on two glossy dark red bases and a mirror."
 feedFit: contain
+hold: true
 draft: true
 ---
 

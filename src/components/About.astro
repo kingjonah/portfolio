@@ -4,15 +4,8 @@
 // until he approves it. No CV list and no press excerpts here (Jonah, checkpoint 2).
 import { Picture } from 'astro:assets';
 import headshot from '../assets/site/jonah-king-headshot.jpg';
+import { bio as paras, membership } from '../data/site';
 const cv = 'https://docs.google.com/document/d/1kmMw49Joe0nMJF4oJ90AmN2uthbEEDrCtHDVPB7Prxw/edit?tab=t.0';
-// The live bio, paragraph by paragraph, as HTML so the italics keep their spaces.
-const paras = [
-  `Jonah King is a contemporary artist working in new media, video, installation and writing. Their multifaceted world-building projects create narrative-driven installations, VR experiences, sculptures, essays and films that explore the idea of the extended body, which reaches beyond the skin into the ecosystems and the technological and political infrastructures it depends on. King’s recent VR project <i>Honey Fungus</i> premiered in the XR competition at SXSW 2025 and was featured in <i>Variety</i>, <i>Cineuropa</i> and the <i>Voices of VR</i> podcast.`,
-  `King’s work has been exhibited and screened internationally at venues including the Irish Museum of Modern Art, the National Taiwan Museum of Fine Arts, the Museum of the Moving Image, NCAD Gallery, Science Gallery Dublin, Rockford Art Museum, VISUAL Carlow, EXPO Chicago and the New Museum. Their work has also been presented at festivals including SXSW, RealMix Bogotá and the Austrian American Film Festival. Their projects have received support from organisations such as Lower Manhattan Cultural Council, Skowhegan School of Painting &amp; Sculpture, the Simons Foundation, NEW INC and the Irish Arts Council, and are included in the collections of the Irish Arts Council, the Irish State Collection and Walker Art Center. Their work has been covered by <i>Artforum</i>, NPR, <i>The Irish Times</i>, <i>Vogue</i> and <i>Mousse Magazine</i>.`,
-  `King co-directs Synthetic Narratives, a recurring symposium on how XR and AI are shaping artistic practice, and mentors at NEW INC, the New Museum’s cultural incubator. They co-founded and directed Exchange Dublin, an independent community art space, from 2009 to 2014.`,
-  `King holds an MFA in Visual Arts from Columbia University and a BFA in Fine Art Media from NCAD. They are Assistant Professor of Interactive Digital Media at Stevens Institute of Technology and have taught and presented at institutions including Columbia University, Brown University, The New School, Pratt Institute, VCU Qatar, RISD and NYU.`,
-  `Jonah is a member of <a class="link" href="https://wageforwork.com/">Working Artists and the Greater Economy (WAGE)</a> and <a class="link" href="https://visualartists.ie/">Visual Artists Ireland</a>.`,
-];
 const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0-K6T9ZAwFWYA/edit?tab=t.0';
 ---
 <section class="about" id="about" aria-labelledby="about-h">
@@ -32,6 +25,7 @@ const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0
   <div class="split about-bio">
     <div class="prose">
       {paras.map((p) => <p set:html={p} />)}
+      <p set:html={membership} />
     </div>
     <figure>
       <Picture
