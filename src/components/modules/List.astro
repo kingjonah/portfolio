@@ -3,7 +3,7 @@
 interface Props { title: string; rows: { year: number | string; text: string; url?: string }[] }
 const { title, rows } = Astro.props;
 ---
-<section class="module wrap">
+<section class="module">
   <h2 class="rule secondary">{title}</h2>
   <ul style="margin-top: var(--s2)">
     {rows.map((r, i) => (

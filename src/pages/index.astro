@@ -14,7 +14,7 @@ const projects = await getProjects();
         Brooklyn and Dublin
       </p>
       {projects.map((p, i) => <FeedItem project={p} first={i === 0} />)}
+      <About />
     </div>
   </div>
-  <About />
 </Base>

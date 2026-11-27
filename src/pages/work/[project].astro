@@ -44,43 +44,41 @@ const nav = parts.flatMap((p) =>
 );
 ---
 <Base title={d.title} description={d.oneLine}>
-  <TitleBlock title={d.title} years={years(d)} medium={d.medium} />
+  <div class="page">
+    <TitleBlock title={d.title} years={years(d)} medium={d.medium} />
 
-  {d.video ? <Lead video={d.video} /> : d.lead && (wide ? <FullBleed img={d.lead} n="0.1" eager /> : <Lead img={d.lead} n="0.1" />)}
+    {d.video ? <Lead video={d.video} /> : d.lead && (wide ? <FullBleed img={d.lead} n="0.1" eager /> : <Lead img={d.lead} n="0.1" />)}
 
-  <TextSpread>
-    <Content />
-    <Fragment slot="side">
-      {d.tombstone && <div style="margin-bottom: var(--s2)"><Tombstone d={d.tombstone} /></div>}
-      <Notes credits={d.credits} support={d.support} links={d.links} />
-    </Fragment>
-  </TextSpread>
+    <TextSpread>
+      <Content />
+      <Fragment slot="side">
+        {d.tombstone && <Tombstone d={d.tombstone} />}
+        <Notes credits={d.credits} support={d.support} links={d.links} />
+      </Fragment>
+    </TextSpread>
 
-  {nav.length > 0 && (
-    <nav class="module wrap" aria-label="Parts of this project">
-      <div class="rule">
-        <ul class="parts-nav">
-          <li class="secondary" style="margin-right: var(--s1)">Parts</li>
+    {nav.length > 0 && (
+      <nav class="module" aria-label="Parts of this project">
+        <h2 class="rule secondary">On this page</h2>
+        <ol class="parts-nav">
           {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
-        </ul>
+        </ol>
+      </nav>
+    )}
+
+    <ImageGrid images={d.images} figs={d.images.map((_, i) => `0.${i + 2}`)} columns={2} />
+
+    {parts.map((p, i) => <Part part={p} index={i + 1} />)}
+
+    {historyRows.length > 0 && <List title="Exhibitions, screenings and collections" rows={historyRows} />}
+    {pressRows.length > 0 && <List title="Press" rows={pressRows} />}
+
+    <nav class="module" aria-label="More projects">
+      <div class="label-row rule" style="color: inherit">
+        <span class="c-4"><a href="/">← Index</a></span>
+        <span class="c-4"></span>
+        <span class="c-4"><a href={`/work/${next.slug}/`}>Next: {next.data.title} →</a></span>
       </div>
     </nav>
-  )}
-
-  {d.images.length > 0 && (
-    <ImageGrid images={d.images} figs={d.images.map((_, i) => `0.${i + 2}`)} columns={d.images.length === 1 ? 1 : 2} />
-  )}
-
-  {parts.map((p, i) => <Part part={p} index={i + 1} />)}
-
-  {historyRows.length > 0 && <List title="Exhibitions, screenings and collections" rows={historyRows} />}
-  {pressRows.length > 0 && <List title="Press" rows={pressRows} />}
-
-  <nav class="module wrap" aria-label="More projects">
-    <div class="label-row rule" style="color: inherit">
-      <span class="c-4"><a href="/">← Index</a></span>
-      <span class="c-4"></span>
-      <span class="c-4"><a href={`/work/${next.slug}/`}>Next: {next.data.title} →</a></span>
-    </div>
-  </nav>
+  </div>
 </Base>

@@ -9,10 +9,13 @@ interface Props {
 }
 const { img, n, sizes = '100vw', eager = false } = Astro.props;
 const widths = [480, 800, 1200, 1600, 2400].filter((w) => w < img.src.width).concat(img.src.width);
+// Upright images are held to the height of the screen, never cropped.
+const ratio = img.src.width / img.src.height;
+const tall = ratio < 1 ? `max-width: calc(88vh * ${ratio.toFixed(4)})` : undefined;
 const caption = [img.caption, img.credit ? `Photo: ${img.credit}` : null].filter(Boolean).join(' ');
 ---
 <figure>
-  <a class="fig-link" href={img.src.src} aria-label={`Enlarge image: ${img.alt}`}>
+  <a class="fig-link" style={tall} href={img.src.src} aria-label={`Enlarge image: ${img.alt}`}>
     <Picture
       src={img.src}
       alt={img.alt}

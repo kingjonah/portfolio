@@ -1,14 +1,14 @@
 ---
-// Module 4. A thin three-column line of details, then the title of the part. Opens every part.
+// Module 4. Opens every part: a rule, a thin line of details, then the title of the part.
 interface Props { id: string; title: string; meta: (string | undefined)[] }
 const { id, title, meta } = Astro.props;
 const [a, b, c] = meta;
 ---
-<header class="module wrap" id={id}>
+<header class="module" id={id}>
   <div class="label-row rule">
     <span class="c-4">{a}</span>
     <span class="c-4">{b}</span>
     <span class="c-4">{c}</span>
   </div>
-  <h2 class="part-title" style="margin-top: var(--s2)">{title}</h2>
+  <h2 class="part-title">{title}</h2>
 </header>

@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 2 built. Waiting on Jonah at checkpoint 2: home feed, Leisure Sports and Upper_Sea pages (spacing, type size, crops, title size via `?title=large`). Honey Fungus and All My Friends Are In The Cloud are placeholders. Open content questions are in `docs/content-inventory.md` section 4. Next: phase 3, flagship pages. Update this line as phases complete.
+Current state: phases 0 to 2 built. Waiting on Jonah at checkpoint 2: home feed, Leisure Sports and Upper_Sea pages (spacing, type size, crops, title size). Honey Fungus and All My Friends Are In The Cloud are placeholders. Open content questions are in `docs/content-inventory.md` section 4. Next: phase 3, flagship pages. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -37,7 +37,9 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Home: fixed header (Jonah King left; Writing, Press, About right), two-line statement, single-column project feed, About section (`#about`, `#cv`), footer (Top, Email, IG)
 - Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
 - One page per project with all its parts as anchored sections. Parts never get their own pages
-- Project pages are composed from the ten shared modules in brief 6.2, on one 12-column grid and one spacing scale. No module exists for one project only
+- Project pages use shared modules on one 12-column grid and one spacing scale. No module exists for one project only
+- Jonah, checkpoint 2 (overrides brief 6.2): everything on a project page sits in the same middle eight columns as the home feed; only an ultra-wide lead image runs edge to edge. Every part runs in one order: header, media, then text left with details right. Project titles are large
+- About (home, `#about`): follows the live Profile page, links then bio with headshot, inside the feed column. No CV list, no press excerpts
 - No carousels, slideshows, autoplay, custom cursors, pop-ups, or decorative animation
 
 ## Images and video (brief section 8)

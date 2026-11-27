@@ -16,10 +16,6 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
     <!-- Staging only. Must be removed at launch (SITE-BRIEF.md 10.5). -->
     <meta name="robots" content="noindex" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script is:inline>
-      // Checkpoint 2 only: add ?title=large to a project page to compare the two title sizes.
-      if (location.search.includes('title=large')) document.documentElement.classList.add('title-large');
-    </script>
   </head>
   <body>
     <a href="#main" class="skip">Skip to content</a>

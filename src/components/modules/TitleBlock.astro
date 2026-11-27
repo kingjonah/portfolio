@@ -1,13 +1,13 @@
 ---
-// Module 1. Label row, then the project title.
+// Module 1. Label row, then the project title, large.
 interface Props { title: string; years: string; medium?: string }
 const { title, years, medium } = Astro.props;
 ---
-<header class="module title-block wrap">
+<header class="module title-block">
   <div class="label-row rule">
     <span class="c-4">Jonah King</span>
     <span class="c-4">{medium}</span>
     <span class="c-4">{years}</span>
   </div>
-  <h1 class="title" style="margin-top: var(--s2)">{title}</h1>
+  <h1 class="title">{title}</h1>
 </header>

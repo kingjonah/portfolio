@@ -5,9 +5,9 @@ import Tombstone from '../Tombstone.astro';
 import { slugify } from '../../lib/content';
 const { items = [], columns, figs = [] } = Astro.props;
 const n = columns ?? (items.length <= 2 ? 2 : items.length % 3 === 0 ? 3 : 4);
-const sizes = `(max-width: 800px) 100vw, ${Math.round(100 / n)}vw`;
+const sizes = `(max-width: 800px) 100vw, ${Math.round(66 / n)}vw`;
 ---
-<div class="module wrap">
+<div class="module">
   <div class:list={['img-grid', `n${n}`]}>
     {items.map((it, i) => (
       <article id={slugify(it.title)}>

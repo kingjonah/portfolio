@@ -1,96 +1,49 @@
 ---
-// About section on the home page. DRAFT throughout: the bio is the brief's draft (9.4), pronouns are
-// unconfirmed, and the CV selection is a first pass from the 2026 CV. Phase 4 moves this into
-// src/data/site.yaml and cv.yaml.
-const solo = [
-  ['Honey Fungus: Specimens', 'Guilty By Association, Brooklyn', '2022'],
-  ['Ritual Weaponry', 'Young Collectors League, New York', '2022'],
-  ['How The West Was Won', 'Rockford Art Museum, Illinois', '2021'],
-  ['Tongue The Sun', 'NCAD Gallery, Dublin', '2020'],
-  ['Bodies of Water', 'The Chocolate Factory, Dublin Fringe Festival', '2019'],
-  ['All My Friends Are In The Cloud', 'University Galleries of Illinois State University', '2019'],
-  ['Leisure Sports', 'Clima, Milan', '2018'],
-  ['Forecast', 'Meyohas, New York', '2017'],
-  ['Upper_Sea', 'Weekend, Seoul', '2017'],
-  ['Confluence', 'Die Zwitschermaschine, Berlin', '2014'],
+// About section on the home page. Follows the Profile page on the current live site: contact and
+// roles, then the bio with the headshot beside it. The bio is Jonah's live text, unedited. DRAFT
+// until he approves it. No CV list and no press excerpts here (Jonah, checkpoint 2).
+import { Picture } from 'astro:assets';
+import headshot from '../assets/site/jonah-king-headshot.jpg';
+const cv = 'https://docs.google.com/document/d/1kmMw49Joe0nMJF4oJ90AmN2uthbEEDrCtHDVPB7Prxw/edit?tab=t.0';
+// The live bio, paragraph by paragraph, as HTML so the italics keep their spaces.
+const paras = [
+  `Jonah King is a contemporary artist working in new media, video, installation and writing. Their multifaceted world-building projects create narrative-driven installations, VR experiences, sculptures, essays and films that explore the idea of the extended body, which reaches beyond the skin into the ecosystems and the technological and political infrastructures it depends on. King’s recent VR project <i>Honey Fungus</i> premiered in the XR competition at SXSW 2025 and was featured in <i>Variety</i>, <i>Cineuropa</i> and the <i>Voices of VR</i> podcast.`,
+  `King’s work has been exhibited and screened internationally at venues including the Irish Museum of Modern Art, the National Taiwan Museum of Fine Arts, the Museum of the Moving Image, NCAD Gallery, Science Gallery Dublin, Rockford Museum of Art, VISUAL Carlow, EXPO Chicago and the New Museum. Their work has also been presented at festivals including SXSW, RealMix Bogotá and the Austrian American Film Festival. Their projects have received support from organisations such as Lower Manhattan Cultural Council, Skowhegan School of Painting &amp; Sculpture, the Simons Foundation, NEW INC and the Irish Arts Council, and are included in the collections of the Irish Arts Council, the Irish State Collection and Walker Art Center. Their work has been covered by <i>Artforum</i>, NPR, <i>The Irish Times</i>, <i>Vogue</i> and <i>Mousse Magazine</i>.`,
+  `King co-directs Synthetic Narratives, a recurring symposium on how XR and AI are shaping artistic practice, and mentors at NEW INC, the New Museum’s cultural incubator. They co-founded and directed Exchange Dublin, an independent community art space, from 2009 to 2014.`,
+  `King holds an MFA in Visual Arts from Columbia University and a BFA in Fine Art Media from NCAD. They are Assistant Professor of Interactive Digital Media at Stevens Institute of Technology and have taught and presented at institutions including Columbia University, Brown University, The New School, Pratt Institute, VCU Qatar, RISD and NYU.`,
+  `Jonah is a member of <a class="link" href="https://wageforwork.com/">Working Artists and the Greater Economy (WAGE)</a> and <a class="link" href="https://visualartists.ie/">Visual Artists Ireland</a>.`,
 ];
-const group = [
-  ['We Are Nature: Transformation Stories', 'Noo Arts, Governors Island, New York', '2026'],
-  ['Serendipitous Inspirations: Resonating Creative Frequency', 'National Taiwan Museum of Fine Arts, Taichung', '2025'],
-  ['SXSW XR Competition, world premiere of Honey Fungus', 'Austin, Texas', '2025'],
-  ['Ji.hlava International Documentary Film Festival', 'Czech Republic', '2025'],
-  ['DEMO STORE', 'New Museum, New York', '2025'],
-  ['EXPO Chicago, with Kirsten Deirup', 'HESSE FLATOW', '2024'],
-  ['GUI/GOOEY', 'Plexus Projects, Brooklyn', '2024'],
-  ['Future Bodies', 'Moss Arts Center, Virginia Tech', '2022'],
-  ['Speech Sounds', 'VISUAL, Carlow', '2022'],
-  ['Desire: A Revision from the 20th Century to the Digital Age', 'Irish Museum of Modern Art, Dublin', '2019'],
-  ['MuVi Award selection', 'International Short Film Festival Oberhausen', '2018'],
-  ['In Response, Repetition and Difference', 'The Jewish Museum, New York', '2015'],
-];
-const education = [
-  ['MFA Visual Arts', 'Columbia University, New York', '2016'],
-  ['Skowhegan School of Painting and Sculpture', 'Maine', '2016'],
-  ['BFA Fine Art', 'National College of Art and Design, Dublin', '2012'],
-];
-const collections = [
-  ['Arts Council of Ireland', '2022'],
-  ['Walker Art Center, Minneapolis', '2018'],
-  ['Irish State Collection, Office of Public Works', '2012'],
-];
+const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0-K6T9ZAwFWYA/edit?tab=t.0';
 ---
-<section class="about wrap" id="about" aria-labelledby="about-h">
-  <div class="grid">
-    <div class="c-5">
-      <h2 id="about-h"><b>Information</b></h2>
-      <div style="margin-top: var(--s2)">
-        <p>Jonah King</p>
-        <p><a href="mailto:studio@jonahking.com">studio@jonahking.com</a></p>
-        <p><a href="https://www.instagram.com/kingjonahking">Instagram</a></p>
-        <p><a href="https://buttondown.com/Jonahking">Newsletter</a></p>
-      </div>
-      <div class="prose secondary" style="margin-top: var(--s2)">
-        <p>
-          Jonah King is an Irish artist based between Brooklyn and Dublin. Their films, VR works, installations and
-          sculptures treat the body as something that extends beyond the skin, into ecosystems and the technologies
-          it depends on. Their VR work Honey Fungus premiered in competition at SXSW XR in 2025. King's work has been
-          shown at the Irish Museum of Modern Art, the National Taiwan Museum of Fine Arts and the New Museum, and is
-          held in the collections of the Walker Art Center, the Irish State Collection and the Arts Council of
-          Ireland. King holds an MFA from Columbia University and is Assistant Professor of Interactive Digital Media
-          at Stevens Institute of Technology.
-        </p>
-      </div>
-      <div style="margin-top: var(--s2)">
-        <p>Assistant Professor of Interactive Digital Media, Stevens Institute of Technology</p>
-        <p>Onassis ONX Fellow, 2026</p>
-        <p>Mentor, NEW INC, New Museum</p>
-        <p>Board member, New Media Caucus</p>
-        <p>Represented for XR by The Hybrid Studio</p>
-      </div>
+<section class="about" id="about" aria-labelledby="about-h">
+  <h2 id="about-h" class="vh">About</h2>
+  <div class="about-links">
+    <p><a class="link" href="mailto:studio@jonahking.com">studio@jonahking.com</a></p>
+    <p><a class="link" href="https://www.instagram.com/kingjonahking/">Instagram</a></p>
+    <p class="gap">Represented by: <a class="link" href="https://www.thehybrid.studio/jonah-king">TheHybrid.Studio</a></p>
+    <p>Mentor: <a class="link" href="https://www.newmuseum.org/person/jonah-king/">NEW INC, New Museum</a></p>
+    <p>Assistant Professor: <a class="link" href="https://www.stevens.edu/profile/jking8">Stevens Institute</a></p>
+    <p>Current Fellow: <a class="link" href="https://www.onx.studio/">Onassis ONX</a></p>
+    <p class="gap">Co-Director: <a class="link" href="https://syntheticnarratives.com/">Synthetic Narratives</a></p>
+    <p class="gap" id="cv">
+      <a class="link" href={cv}><i>Full CV</i></a>{' / '}<a class="link" href={bio}><i>Bio</i></a>{' / '}<a class="link" href={headshot.src}><i>Headshot</i></a>
+    </p>
+  </div>
+  <div class="split about-bio">
+    <div class="prose">
+      {paras.map((p) => <p set:html={p} />)}
     </div>
-    <div class="c-1"></div>
-    <div class="c-3" id="cv">
-      <div class="cv-block">
-        <h3><b>Education</b></h3>
-        {education.map(([a, b, y]) => <p class="cv-entry">{a}<br />{b}<br />{y}</p>)}
-      </div>
-      <div class="cv-block">
-        <h3><b>Solo Shows</b></h3>
-        {solo.map(([a, b, y]) => <p class="cv-entry"><i>{a}</i><br />{b}<br />{y}</p>)}
-      </div>
-    </div>
-    <div class="c-3">
-      <div class="cv-block">
-        <h3><b>Group Shows and Screenings</b></h3>
-        {group.map(([a, b, y]) => <p class="cv-entry"><i>{a}</i><br />{b}<br />{y}</p>)}
-      </div>
-      <div class="cv-block">
-        <h3><b>Collections</b></h3>
-        {collections.map(([a, y]) => <p class="cv-entry">{a}<br />{y}</p>)}
-      </div>
-      <div class="cv-block secondary">
-        <p>CV (PDF) and press kit: to follow in phase 4</p>
-      </div>
-    </div>
+    <figure>
+      <Picture
+        src={headshot}
+        alt="Jonah King, head and shoulders, with dark curly hair, in a black jacket against a pale wall."
+        widths={[360, 783]}
+        sizes="(max-width: 800px) 60vw, 25vw"
+        formats={['avif', 'webp']}
+        fallbackFormat="jpg"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
   </div>
 </section>
