@@ -5,7 +5,7 @@ yearStart: 2015
 status: earlier
 order: 7
 medium: Single-channel HD video
-oneLine: A five-minute video in black and white, moving between a woman's face, flooded woodland and the edge of a city. (Draft line; Jonah to supply.)
+oneLine: "A short film commissioned for In Response, Repetition and Difference at The Jewish Museum, New York."
 feedImage:
   src: ../../../assets/projects/the-reserve/reserve-02.jpg
   alt: Black and white. Fallen trunks lie across still water in a flooded birch wood.
@@ -52,6 +52,6 @@ images:
 draft: true
 ---
 
-A short video made in 2015. A version was performed with a script at The Jewish Museum, New York, the same year.
+The Reserve is a short film commissioned for In Response, Repetition and Difference, an exhibition of responses at The Jewish Museum, New York, in 2015.
 
-This text is a placeholder. Jonah to supply the description, and to confirm that the Jewish Museum presentation was of this work.
+Shot in black and white, it moves between a woman's face, flooded woodland, a grey shoreline and the edge of a city.

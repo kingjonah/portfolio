@@ -5,7 +5,7 @@ yearStart: 2011
 status: earlier
 order: 10
 medium: Single-channel HD video, photographic print
-oneLine: A video made in the forests around Vancouver, in which hooded and masked figures move between the trees and a lake. (Draft line; Jonah to supply.)
+oneLine: "A short film made at Emily Carr University of Art and Design, Vancouver, in which hooded and masked figures move between a forest and a lake."
 feedImage:
   src: ../../../assets/projects/immersion-is-unity/iiu-lake.jpg
   alt: "A figure in a hooded suit of silver sequins lies face up in a dark lake, half under the water, among bare twigs."
@@ -46,8 +46,6 @@ images:
 draft: true
 ---
 
-Immersion Is Unity was made in 2011 during an exchange at Emily Carr University of Art and Design, Vancouver.
+Immersion Is Unity is a short film made in 2011 at Emily Carr University of Art and Design in Vancouver.
 
-A still from the video, Into Whyte Lake, was made as a print and is held in the Irish State Collection.
-
-This text is a placeholder. Jonah to supply the description.
+Figures in hooded suits and paper headdresses move through the forest and into a lake. A still from the film, Into Whyte Lake, was made as a print and is held in the Irish State Collection.

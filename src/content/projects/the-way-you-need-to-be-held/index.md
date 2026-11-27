@@ -4,8 +4,8 @@ title: The Way You Need To Be Held
 yearStart: 2017
 status: earlier
 order: 6
-medium: Video
-oneLine: An upright video of acrobats holding one another's weight, filmed against white. (Draft line; Jonah to supply.)
+medium: Looping video, portrait orientation
+oneLine: "A looping, portrait-orientation video of acrobats holding each other until they fail."
 feedImage:
   src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-wide.jpg
   alt: "A man hangs upside down from the top of the frame, gripping the raised hands of a second man below, who looks straight up at him. White background."
@@ -16,7 +16,7 @@ lead:
   kind: still
 tombstone:
   year: 2017
-  medium: "Video (format and duration to confirm)"
+  medium: "Looping video, portrait orientation (duration to confirm)"
 images:
   - src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-01.jpg
     alt: "A bare-chested man tilts his head back to look up at a woman balanced upside down above him, her hair hanging over his face, their hands locked at his shoulders."
@@ -33,6 +33,4 @@ images:
 draft: true
 ---
 
-Pairs of acrobats hold each other in balances, filmed upright against a white ground. Each frame is cut at the point where one body takes the weight of the other.
-
-This text is a placeholder written from the images. Jonah to supply the description, format and duration.
+The Way You Need To Be Held is a looping video in portrait orientation. Pairs of acrobats hold each other in balances against a white ground, and keep holding until they fail.
