@@ -137,6 +137,12 @@ Resolved by the 2026 CV (no action unless Jonah disagrees):
 - "Chez Republic" is already corrected in the CV. "Poppy Jaspar" survives once, in the 2026 talks list.
 - Hybrid Drift is singular.
 
+Answered by Jonah, 27 November 2026:
+
+- Question 1: the men's actual names are Joseph Miller and Richard Milanesi. Use them.
+- Question 18: pronouns are he/they; use they/them in bios and third-person copy.
+- It is Rockford Art Museum.
+
 Still open:
 
 1. **The golfers' names.** Clima, the old site and one Notion entry say Joseph Miller and Richard Milanesi. HistoryOf.Golf's timeline and the OK BOOMER entry say Joseph Wilson and Richard Morgan (the timeline also has "Joseph Wison"). One work's title carries the first pair. Are Wilson and Morgan pseudonyms used in the web project?
