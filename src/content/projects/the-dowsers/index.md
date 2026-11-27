@@ -1,7 +1,8 @@
 ---
 kind: project
 title: The Dowsers
-yearStart: 2012
+yearStart: 2011
+yearEnd: 2012
 status: earlier
 order: 9
 medium: Single-channel HD video, posters, costume
@@ -22,8 +23,11 @@ credits:
   - { role: "Writer, director, producer, editor, sets, props and costumes", name: Jonah King }
   - { role: Cast, name: "Patrick Bridgeman, Brendan Fox, Julian Judge" }
 history:
+  - { year: 2012, type: collection, title: "Into Whyte Lake acquired by the Irish State Collection, Office of Public Works" }
   - { year: 2012, type: award, title: "NCAD Student of the Year Award" }
   - { year: 2012, type: award, title: "Owen Walsh Award" }
+  - { year: 2011, type: exhibition, title: "Immersion Is Unity", venue: Block T, city: Dublin }
+  - { year: 2011, type: exhibition, title: "Immersion Is Unity", venue: Abraham J. Rogatnick Gallery, city: Vancouver }
 images:
   - src: ../../../assets/projects/the-dowsers/dowsers-news.jpg
     alt: "A television news graphic in green. A young man in a suit looks at the camera beside an inset picture of a hooded figure, over the captions Dowser Movement, Undercover Investigation and The Truth."
@@ -49,3 +53,5 @@ The Dowsers is a short film set in the not so distant future, when all access to
 Mark Behan, a young and idealistic journalist, takes a job at the national broadcaster and goes undercover to investigate the Dowser Movement, a sect of water diviners in suits of silver sequins.
 
 The film was made as a degree project at the National College of Art and Design, Dublin, and shown with two identical film posters.
+
+The sequinned suits first appeared a year earlier in Immersion Is Unity, a short film made in Vancouver, which is also on this page.

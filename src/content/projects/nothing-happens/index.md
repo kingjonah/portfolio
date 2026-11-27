@@ -1,11 +1,12 @@
 ---
 kind: project
 title: Nothing Happens
-yearStart: 2014
+yearStart: 2010
+yearEnd: 2014
 status: earlier
 order: 8
 medium: Durational intervention, documentation, text
-oneLine: Over the three hours of an exhibition opening in Belfast, the gallery slowly filled with security guards.
+oneLine: Two interventions with actors as security guards. In the second, a gallery in Belfast slowly filled with them over the three hours of an opening.
 feedImage:
   src: ../../../assets/projects/nothing-happens/nh-group.jpg
   alt: "Four people dressed as security guards, in dark jumpers and stab vests, stand with arms folded or hands clasped in a white gallery while visitors pass behind them."
@@ -20,8 +21,6 @@ tombstone:
   duration: 3 hours
 history:
   - { year: 2014, type: exhibition, title: "EX", venue: Catalyst Arts, city: Belfast, curator: Iain Griffin }
-links:
-  - { label: Security Check (2010), url: /work/security-check/ }
 images:
   - src: ../../../assets/projects/nothing-happens/nh-4514.jpg
     alt: "The bright blue front of Catalyst Arts, with a guard standing in the black doorway beside the exhibition title, EX."
@@ -59,3 +58,5 @@ Nothing Happens was a durational intervention made for the opening night of EX, 
 Over three hours the gallery gradually filled with security guards, played by actors. They entered at set times and followed a timetable: hands clasped, then arms folded, then fists clenched, then eye contact. They were instructed to become more physically intrusive as the evening went on, moving from the door to the artworks, the drinks table and finally into the groups of people talking.
 
 Footage recorded by the gallery's own security cameras was shown for the remainder of the exhibition, with an accompanying text.
+
+It followed Security Check, a similar work made at an art college in Dublin four years earlier.

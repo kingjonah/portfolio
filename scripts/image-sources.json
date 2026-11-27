@@ -146,7 +146,15 @@
       "confluence-03.jpg": "M:2014_Confluence/JonahKing_Confluence2014_VideoStill03.jpg",
       "confluence-04.jpg": "M:2014_Confluence/JonahKing_Confluence2014_VideoStill04.jpg"
     },
-    "security-check": {
+    "nothing-happens": {
+      "nh-group.jpg": "M:2014_NothingHappens/Nothing Happens.jpeg",
+      "nh-4514.jpg": "E:2014/Nothing Happens/Images/IMG_4514.jpg",
+      "nh-4561.jpg": "E:2014/Nothing Happens/Images/IMG_4561.JPG",
+      "nh-4568.jpg": "E:2014/Nothing Happens/Images/IMG_4568.jpg",
+      "nh-4571.jpg": "E:2014/Nothing Happens/Images/IMG_4571.jpg",
+      "nh-4591.jpg": "E:2014/Nothing Happens/Images/IMG_4591.JPG",
+      "nh-4635.jpg": "E:2014/Nothing Happens/Images/IMG_4635.jpg",
+      "nh-4626.jpg": "E:2014/Nothing Happens/Images/IMG_4626.JPG",
       "sc-lectern.jpg": "E:2011/Security Check/Images/kevinsmug.jpg",
       "sc-scanner.jpg": "E:2011/Security Check/portfolio selection/2.jpg",
       "sc-bag-search.jpg": "E:2011/Security Check/portfolio selection/7.jpg",
@@ -156,25 +164,13 @@
       "sc-exhibition.jpg": "E:2011/Security Check/Images/exhibition image.jpg",
       "sc-website.jpg": "M:2014_NothingHappens/Online Misinformation/ncadpageedit.jpg"
     },
-    "nothing-happens": {
-      "nh-group.jpg": "M:2014_NothingHappens/Nothing Happens.jpeg",
-      "nh-4514.jpg": "E:2014/Nothing Happens/Images/IMG_4514.jpg",
-      "nh-4561.jpg": "E:2014/Nothing Happens/Images/IMG_4561.JPG",
-      "nh-4568.jpg": "E:2014/Nothing Happens/Images/IMG_4568.jpg",
-      "nh-4571.jpg": "E:2014/Nothing Happens/Images/IMG_4571.jpg",
-      "nh-4591.jpg": "E:2014/Nothing Happens/Images/IMG_4591.JPG",
-      "nh-4635.jpg": "E:2014/Nothing Happens/Images/IMG_4635.jpg",
-      "nh-4626.jpg": "E:2014/Nothing Happens/Images/IMG_4626.JPG"
-    },
     "the-dowsers": {
       "dowsers-church.jpg": "M:2012_TheDowsers/DowserChurch.jpg",
       "dowsers-hooded.jpg": "E:2012/The Dowsers/Stills/TheDowsers.jpg",
       "dowsers-news.jpg": "E:2012/The Dowsers/Stills/ActionSoon.jpg",
       "dowsers-pool.jpg": "E:2012/The Dowsers/Stills/pool.png",
       "dowsers-poster.jpg": "E:2012/The Dowsers/41851010-dowsersjonahking.jpg",
-      "silver-skins.jpg": "M:2012_TheDowsers/DowsingSuits.jpg"
-    },
-    "immersion-is-unity": {
+      "silver-skins.jpg": "M:2012_TheDowsers/DowsingSuits.jpg",
       "iiu-lake.jpg": "E:2011/Immersion Is Unity/Print/Picture 5.tiff",
       "iiu-ripples.jpg": "E:2011/Immersion Is Unity/Immersion stills/Picture 8.png",
       "iiu-ring.jpg": "E:2011/Immersion Is Unity/Immersion stills/Picture 9.png",

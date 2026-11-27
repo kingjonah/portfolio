@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy). 14 projects in the feed, including six older works added from his archive: The Way You Need To Be Held, The Reserve, Nothing Happens, The Dowsers, Immersion Is Unity, Security Check. Bitter Oysters is held back. The CV stays as a link to his Google Doc. Not built: press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
+Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy). 12 projects in the feed, including four added from his archive: The Way You Need To Be Held, The Reserve, Nothing Happens (with Security Check inside it) and The Dowsers (with Immersion Is Unity inside it), nested as Jonah asked. Bitter Oysters is held back. The CV stays as a link to his Google Doc. Not built: press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 

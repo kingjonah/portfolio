@@ -5,7 +5,7 @@ yearStart: 2017
 status: earlier
 order: 6
 medium: Looping video, portrait orientation
-oneLine: "A looping, portrait-orientation video of acrobats holding each other until they fail."
+oneLine: "A looping, portrait-orientation video of acrobats holding each other to failure."
 feedImage:
   src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-wide.jpg
   alt: "A man hangs upside down from the top of the frame, gripping the raised hands of a second man below, who looks straight up at him. White background."
@@ -33,4 +33,4 @@ images:
 draft: true
 ---
 
-The Way You Need To Be Held is a looping video in portrait orientation. Pairs of acrobats hold each other in balances against a white ground, and keep holding until they fail.
+The Way You Need To Be Held is a looping video in portrait orientation. Pairs of acrobats hold each other to failure, against a white ground.
