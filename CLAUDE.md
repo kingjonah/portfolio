@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy): Bodies of Water, Tongue The Sun, Hybrid Drift, Confluence, `/writing-and-talks/`, `/press/`. Bitter Oysters is held back. Not built: CV PDF and `cv.yaml` (the About links to his Google Doc CV instead), press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
+Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy): Bodies of Water, Tongue The Sun, Hybrid Drift, Confluence, `/writing-and-talks/`, `/press/`. Bitter Oysters is held back. The CV stays as a link to Jonah's Google Doc (his decision, 27 November 2026): no `cv.yaml`, no CV PDF. Not built: press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -79,7 +79,7 @@ URLs: `/`, `/work/<project>/`, part anchors `/work/<project>/#<part>`, `/writing
 - Add a part: create `src/content/projects/<project>/<slug>.md`, add images to `src/assets/projects/<project>/`, set `order`, preview, commit, push
 - Add a project: new folder with `index.md`, set `status` and `order`, add a 3:2 feed still (crop approved) and optionally a hover loop, add redirects
 - Add a news item: add a line to the relevant project's `history` (or to Writing and Talks). Tick the Website box in Notion NUGGETS! only if Jonah asks
-- Update the CV: edit `cv.yaml`, regenerate the PDF, update the year in the filename in a new year, redirect the old filename
+- Update the CV: Jonah edits his Google Doc; the site only links to it (About and Press)
 
 ## Working here
 
