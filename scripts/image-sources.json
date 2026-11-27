@@ -1,11 +1,13 @@
 {
-  "_note": "Maps each site image to its source. M: = press kit masters on D:, A: = Wayback archive export, C: = live Cargo export, F: = Cargo files, N: = files saved from Notion. Run: node scripts/prepare-images.mjs",
+  "_note": "Maps each site image to its source. M: = press kit masters on D:, A: = Wayback archive export, C: = live Cargo export, F: = Cargo files, N: = files saved from Notion, E: = project archive on E:, X: = exhibition documentation on D:. Run: node scripts/prepare-images.mjs",
   "roots": {
     "M": "D:/PILLARS/[02] Studio/Jonah-King_Press_Kit_Images",
     "A": "content-sources/cargo-export/archive/images",
     "C": "content-sources/cargo-export/images",
     "F": "content-sources/cargo-export/files",
-    "N": "content-sources/notion/images"
+    "N": "content-sources/notion/images",
+    "E": "E:/🔴 PROJECT ARCHIVE",
+    "X": "D:/VAULTS/[01] Exhibition Documentation"
   },
   "projects": {
     "leisure-sports": {
@@ -28,16 +30,22 @@
       "history-of-golf-01.jpg": "M:2018_HowTheWestWasWon/Jonah King_History Of Golf(2021).jpg",
       "historyof-golf-website.jpg": "M:2018_HowTheWestWasWon/Print/JonahKing_Historyofgolf(2020)-WebsiteStill.jpg",
       "clima-room.jpg": "A:Exhibition/01_Leisure-Sports-scaled-1-1536x1024.jpg",
-      "rockford-001.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/001.jpg",
-      "rockford-002.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/002.jpg",
-      "rockford-007.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/007.jpg",
-      "rockford-010.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/010.jpg",
-      "rockford-012.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/012.jpg",
-      "rockford-013.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/013.jpg",
-      "rockford-014.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/014.jpg",
-      "rockford-017.jpg": "A:How-The-West-Was-Won-Rockford-Art-Museum-1/017.jpg",
+      "rockford-001.jpg": "X:2021 Rockford Art Museum/001.jpg",
+      "rockford-002.jpg": "X:2021 Rockford Art Museum/002.jpg",
+      "rockford-007.jpg": "X:2021 Rockford Art Museum/007.jpg",
+      "rockford-010.jpg": "X:2021 Rockford Art Museum/010.jpg",
+      "rockford-012.jpg": "X:2021 Rockford Art Museum/012.jpg",
+      "rockford-013.jpg": "X:2021 Rockford Art Museum/013.jpg",
+      "rockford-014.jpg": "X:2021 Rockford Art Museum/014.jpg",
+      "rockford-017.jpg": "X:2021 Rockford Art Museum/017.jpg",
       "htwww-still-06.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-02.jpg",
-      "htwww-rockford-projection.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-RockfordArtMuseum_Installation.jpeg"
+      "htwww-rockford-projection.jpg": "M:2018_HowTheWestWasWon/Print/Jonah King_How The West Was Won (2018)-RockfordArtMuseum_Installation.jpeg",
+      "ycl-01.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9771.JPG",
+      "ycl-02.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9838.JPG",
+      "ycl-03.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9844.JPG",
+      "ycl-04.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9814.JPG",
+      "ycl-05.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9696.JPG",
+      "ycl-06.jpg": "X:2022 YCL/Ritual Weaponry/_P8A9891.JPG"
     },
     "upper-sea": {
       "upper-sea-01.jpg": "M:2016_Upper_Sea/JonahKing_Upper_Sea_2016_01_Print.jpg",
@@ -91,7 +99,12 @@
       "specimen-07.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R007.jpeg",
       "specimen-08.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R008.jpeg",
       "specimen-09.jpg": "M:2022_HoneyFungusSpecemins/GBA-Honey_Fungus-Specimen_R009_1280x.jpeg",
-      "webvr-still.jpg": "A:Honey-Fungus-WebVR/realmix_still_03.png"
+      "webvr-still.jpg": "A:Honey-Fungus-WebVR/realmix_still_03.png",
+      "sxsw-01.jpg": "X:2025 SXSW/SXSW Photos/_DSC6372.JPG",
+      "sxsw-02.jpg": "X:2025 SXSW/SXSW Photos/_DSC6446.JPG",
+      "sxsw-03.jpg": "X:2025 SXSW/SXSW Photos/_DSC6599.JPG",
+      "sxsw-04.jpg": "X:2025 SXSW/SXSW Photos/_DSC6558.JPG",
+      "sxsw-05.jpg": "X:2025 SXSW/SXSW Photos/_DSC6521.JPG"
     },
     "all-my-friends-are-in-the-cloud": {
       "amfaitc-imma.jpg": "M:2018_HowTheWestWasWon/JonahKIng_Hi-Res Images/Jonah King_All My Friends Are In The Cloud, Irish Museum of Modern Art(2019).jpg",
@@ -132,6 +145,59 @@
       "confluence-02.jpg": "M:2014_Confluence/JonahKing_Confluence2014_VideoStill02.jpg",
       "confluence-03.jpg": "M:2014_Confluence/JonahKing_Confluence2014_VideoStill03.jpg",
       "confluence-04.jpg": "M:2014_Confluence/JonahKing_Confluence2014_VideoStill04.jpg"
+    },
+    "security-check": {
+      "sc-lectern.jpg": "E:2011/Security Check/Images/kevinsmug.jpg",
+      "sc-scanner.jpg": "E:2011/Security Check/portfolio selection/2.jpg",
+      "sc-bag-search.jpg": "E:2011/Security Check/portfolio selection/7.jpg",
+      "sc-queue.jpg": "E:2011/Security Check/portfolio selection/4.jpg",
+      "sc-gloves.jpg": "E:2011/Security Check/portfolio selection/DSC_0436_o.JPG",
+      "sc-sign.jpg": "E:2011/Security Check/portfolio selection/guardingthegates.jpg",
+      "sc-exhibition.jpg": "E:2011/Security Check/Images/exhibition image.jpg",
+      "sc-website.jpg": "M:2014_NothingHappens/Online Misinformation/ncadpageedit.jpg"
+    },
+    "nothing-happens": {
+      "nh-group.jpg": "M:2014_NothingHappens/Nothing Happens.jpeg",
+      "nh-4514.jpg": "E:2014/Nothing Happens/Images/IMG_4514.jpg",
+      "nh-4561.jpg": "E:2014/Nothing Happens/Images/IMG_4561.JPG",
+      "nh-4568.jpg": "E:2014/Nothing Happens/Images/IMG_4568.jpg",
+      "nh-4571.jpg": "E:2014/Nothing Happens/Images/IMG_4571.jpg",
+      "nh-4591.jpg": "E:2014/Nothing Happens/Images/IMG_4591.JPG",
+      "nh-4635.jpg": "E:2014/Nothing Happens/Images/IMG_4635.jpg",
+      "nh-4626.jpg": "E:2014/Nothing Happens/Images/IMG_4626.JPG"
+    },
+    "the-dowsers": {
+      "dowsers-church.jpg": "M:2012_TheDowsers/DowserChurch.jpg",
+      "dowsers-hooded.jpg": "E:2012/The Dowsers/Stills/TheDowsers.jpg",
+      "dowsers-news.jpg": "E:2012/The Dowsers/Stills/ActionSoon.jpg",
+      "dowsers-pool.jpg": "E:2012/The Dowsers/Stills/pool.png",
+      "dowsers-poster.jpg": "E:2012/The Dowsers/41851010-dowsersjonahking.jpg",
+      "silver-skins.jpg": "M:2012_TheDowsers/DowsingSuits.jpg"
+    },
+    "immersion-is-unity": {
+      "iiu-lake.jpg": "E:2011/Immersion Is Unity/Print/Picture 5.tiff",
+      "iiu-ripples.jpg": "E:2011/Immersion Is Unity/Immersion stills/Picture 8.png",
+      "iiu-ring.jpg": "E:2011/Immersion Is Unity/Immersion stills/Picture 9.png",
+      "iiu-forest.jpg": "E:2011/Immersion Is Unity/Immersion stills/Screen Shot 2013-12-04 at 12.46.36.png",
+      "iiu-mask.jpg": "E:2011/Immersion Is Unity/Immersion stills/Screen Shot 2013-12-04 at 12.48.22.png",
+      "iiu-log.jpg": "E:2011/Immersion Is Unity/Immersion stills/Screen Shot 2013-12-04 at 13.29.22.png",
+      "iiu-print.jpg": "E:2011/Immersion Is Unity/Print/IMG_3929.JPG"
+    },
+    "the-reserve": {
+      "reserve-01.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_01_40_15.Still006.jpg",
+      "reserve-02.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_02_09_05.Still008.jpg",
+      "reserve-03.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_02_26_05.Still010.jpg",
+      "reserve-04.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_01_58_08.Still007.jpg",
+      "reserve-05.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_02_58_14.Still012.jpg",
+      "reserve-06.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_03_21_04.Still013.jpg",
+      "reserve-07.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_04_26_05.Still016.jpg",
+      "reserve-08.jpg": "E:2015/The Reserve/Stilld/TheReserve_JonahKing(2015)4-3 FULL RES.00_00_36_03.Still003.jpg"
+    },
+    "the-way-you-need-to-be-held": {
+      "twyntbh-wide.jpg": "M:2017_TheWayYouNeedToBeHeld/Acrobats-wide.png",
+      "twyntbh-01.jpg": "M:2017_TheWayYouNeedToBeHeld/Acrobats-2min-trim.00_00_29_05.Still002.jpg",
+      "twyntbh-02.jpg": "M:2017_TheWayYouNeedToBeHeld/Acrobats-2min-trim.00_01_43_04.Still005.jpg",
+      "twyntbh-03.jpg": "M:2017_TheWayYouNeedToBeHeld/Acrobats.jpg"
     }
   }
 }

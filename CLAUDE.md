@@ -3,7 +3,7 @@
 Self-hosted portfolio for the artist Jonah King, replacing his Cargo site. Astro static site, content in Markdown.
 The full brief is `SITE-BRIEF.md` (Version 3). Read the relevant section before any non-trivial work. Jonah is the client and has the final word; where he and the brief disagree, he wins.
 
-Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy): Bodies of Water, Tongue The Sun, Hybrid Drift, Confluence, `/writing-and-talks/`, `/press/`. Bitter Oysters is held back. The CV stays as a link to Jonah's Google Doc (his decision, 27 November 2026): no `cv.yaml`, no CV PDF. Not built: press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
+Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiting on Jonah at checkpoint 4 (he approves all copy). 14 projects in the feed, including six older works added from his archive: The Way You Need To Be Held, The Reserve, Nothing Happens, The Dowsers, Immersion Is Unity, Security Check. Three of those carry placeholder text he must replace. Bitter Oysters is held back. The CV stays as a link to his Google Doc. Not built: press kit PDF, press quotes, lightbox, redirects. No staging host yet. Open questions are in `docs/content-inventory.md` section 4. Next: phase 5, QA. Update this line as phases complete.
 
 ## Never do without Jonah's explicit yes in chat
 
@@ -51,7 +51,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Only sharp, straight, colour-accurate images. Flag poor ones to Jonah instead of using them
 - Responsive sizes (about 480, 800, 1200, 1600, 2400) in AVIF and WebP with JPEG fallback; width and height always set; lazy-load below the first screen
 - Every image has alt text (what is visible, one sentence) and a caption: Title, year. Medium. Dimensions or duration. Edition. Installation view, Venue, City, year. Photo: Name
-- Strip location metadata. Masters stay out of git and out of the build. They live at `D:\PILLARS\[02] Studio\Jonah-King_Press_Kit_Images` (listed in `content-sources/masters-manifest.json`); read from there, never write. Stay out of the other Studio folders (contracts, IDs, finances)
+- Strip location metadata. Masters stay out of git and out of the build. They live at `D:\PILLARS\[02] Studio\Jonah-King_Press_Kit_Images` (listed in `content-sources/masters-manifest.json`); read from there, never write. Stay out of the other Studio folders (contracts, IDs, finances). Other read-only sources: the project archive at `E:\🔴 PROJECT ARCHIVE` (by year), exhibition photos at `D:\VAULTS\[01] Exhibition Documentation`, press clippings at `D:\VAULTS\[02] Press Documentation`. Jonah's own descriptions of pre-2016 work are on the Wayback copy of kingjonah.com
 - Hover loops, feed only: silent MP4 plus WebM, 4 to 10 s, under about 2 MB, `preload="none"`, source loaded on first hover, play on hover or focus only, never on touch devices or with reduced motion. Never GIFs
 - Full videos: Vimeo behind a click-to-play facade with do-not-track. Nothing plays on page load
 
