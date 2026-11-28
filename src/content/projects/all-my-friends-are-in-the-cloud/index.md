@@ -2,6 +2,7 @@
 kind: project
 title: All My Friends Are In The Cloud
 yearStart: 2017
+ongoing: true
 status: current
 order: 3
 medium: Video sculpture, participatory installation
@@ -13,7 +14,7 @@ feedPosition: centre
 lead:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-imma.jpg
   alt: A tall, narrow column of four stacked screens leans against a white gallery wall. Each screen shows two people embracing, their image breaking into fragments towards the top.
-  caption: "All My Friends Are In The Cloud, 2017. Installation view, Desire: A Revision from the 20th Century to the Digital Age, Irish Museum of Modern Art, Dublin, 2019."
+  caption: "All My Friends Are In The Cloud, 2017, ongoing. Installation view, Desire: A Revision from the 20th Century to the Digital Age, Irish Museum of Modern Art, Dublin, 2019."
   kind: installation
 support:
   - Alice and Fannie Fell Trust

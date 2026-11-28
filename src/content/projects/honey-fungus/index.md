@@ -1,7 +1,7 @@
 ---
 kind: project
 title: Honey Fungus
-yearStart: 2021
+yearStart: 2025
 status: current
 order: 2
 medium: VR, installation, prints, sculpture
@@ -58,16 +58,16 @@ history:
   - { year: 2026, type: festival, title: "New Media Film Festival", city: "Los Angeles" }
   - { year: 2026, type: festival, title: "SHAPESHIFT" }
   - { year: 2026, type: festival, title: "Poppy Jasper International Film Festival", city: "California" }
-  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup", venue: "Navy Pier", city: "Chicago" }
-  - { year: 2024, type: exhibition, title: "GUI/GOOEY", venue: "Plexus Projects", city: "Brooklyn" }
-  - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun", venue: "Bolivar Art Gallery", city: "Lexington" }
-  - { year: 2023, type: festival, title: "MYCO Film Festival" }
-  - { year: 2022, type: festival, title: "Festival RealMix 0.2", venue: "Instituto Distrital de las Artes", city: "Bogotá" }
-  - { year: 2022, type: exhibition, title: "Speech Sounds", venue: "VISUAL", city: "Carlow" }
-  - { year: 2022, type: exhibition, title: "Future Bodies", venue: "Moss Arts Center, Virginia Tech" }
-  - { year: 2022, type: exhibition, title: "DMD", venue: "William Benton Museum of Art" }
-  - { year: 2022, type: exhibition, title: "Metabolism of Cities", venue: "Lower Manhattan Cultural Council", city: "New York" }
-  - { year: 2022, type: exhibition, title: "Under, Over, Through", venue: "New Lab and New Museum", city: "New York" }
+  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup (work in progress)", venue: "Navy Pier", city: "Chicago" }
+  - { year: 2024, type: exhibition, title: "GUI/GOOEY (work in progress)", venue: "Plexus Projects", city: "Brooklyn" }
+  - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun (work in progress)", venue: "Bolivar Art Gallery", city: "Lexington" }
+  - { year: 2023, type: festival, title: "MYCO Film Festival (work in progress)" }
+  - { year: 2022, type: festival, title: "Festival RealMix 0.2 (work in progress)", venue: "Instituto Distrital de las Artes", city: "Bogotá" }
+  - { year: 2022, type: exhibition, title: "Speech Sounds (work in progress)", venue: "VISUAL", city: "Carlow" }
+  - { year: 2022, type: exhibition, title: "Future Bodies (work in progress)", venue: "Moss Arts Center, Virginia Tech" }
+  - { year: 2022, type: exhibition, title: "DMD (work in progress)", venue: "William Benton Museum of Art" }
+  - { year: 2022, type: exhibition, title: "Metabolism of Cities (work in progress)", venue: "Lower Manhattan Cultural Council", city: "New York" }
+  - { year: 2022, type: exhibition, title: "Under, Over, Through (work in progress)", venue: "New Lab and New Museum", city: "New York" }
   - { year: 2022, type: exhibition, title: "Honey Fungus: Specimens (solo)", venue: "Guilty By Association", city: "Brooklyn", curator: "Karen Wong" }
 draft: true
 ---
