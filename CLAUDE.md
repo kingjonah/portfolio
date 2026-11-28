@@ -19,7 +19,7 @@ Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiti
 ## Voice rules (brief section 9.1)
 
 - British spelling: organise, colour, centre, programme, catalogue, aluminium, grey
-- No em dashes (U+2014), ever. Avoid en dashes in prose. Year ranges: "2017, ongoing" or "2017 to 2019". Search content for U+2014 before every commit
+- No em dashes (U+2014), ever. Avoid en dashes in prose. Year ranges in prose: "2017, ongoing" or "2017 to 2019" (project dates never use a range, see Design rules). Search content for U+2014 before every commit
 - Plain, grounded, specific. Say what the work is and what the visitor does
 - Banned: liminal, transformative, groundbreaking, cutting edge, at the intersection of art and technology, unprecedented, journey (unless literal), deeply resonant, the piece asks questions about, interrogate, intervention, robust, world-building of possibility, radical reimagining, paradigm shift, stakeholders. Go easy on embodied, situated, foregrounds
 - No setup-tease phrases, no paired-fragment reversals, no "invites the viewer to consider"
@@ -38,7 +38,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Background #191919, text white at 85%, secondary text white at 60% or more. No accent colour, no radius, no shadows
 - Libre Franklin only, self-hosted, two font files at most, small near-single size (14 to 15 px)
 - Home: fixed header (Jonah King left; Writing, Press, About right), two-line statement, single-column project feed, About section (`#about`, `#cv`), footer (Top, Email, IG)
-- Feed order (Jonah, 27 November 2026): chronological, newest first, by the year a project began. `status` no longer affects order. Only All My Friends Are In The Cloud is ongoing. Honey Fungus is dated 2025 and every showing before SXSW (March 2025) is marked work in progress; Leisure Sports is dated 2022
+- Feed order (Jonah, 27 November 2026): chronological, newest first, by project date. A project shows one year, never a range: its year of completion (`yearEnd`) if set, otherwise `yearStart`; "2017, ongoing" only where ongoing. `status` no longer affects order. Only All My Friends Are In The Cloud is ongoing. Honey Fungus is dated 2025 and every showing before SXSW (March 2025) is marked work in progress; Leisure Sports is dated 2022
 - Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
 - One page per project with all its parts as anchored sections. Parts never get their own pages
 - Project pages use shared modules on one 12-column grid and one spacing scale. No module exists for one project only

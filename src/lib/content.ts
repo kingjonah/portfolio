@@ -13,13 +13,14 @@ const fileOf = (id: string) => id.split('/').slice(1).join('/') || 'index';
 export async function getProjects() {
   const all = (await getCollection('projects')).filter(visible);
   const projects = all.filter((e) => e.data.kind === 'project' && !e.data.hold);
-  // Jonah, 27 November 2026: the feed runs chronologically, newest first, by the year a project began.
+  // Jonah, 27 November 2026: the feed runs chronologically, newest first, by a project's date:
+  // its year of completion (`yearEnd`) where it has one, otherwise `yearStart`.
   // Same year: ongoing projects first, then `order`.
   return projects
     .map((p) => ({ slug: folderOf(p.id), entry: p, data: p.data as Extract<Entry['data'], { kind: 'project' }> }))
     .sort(
       (a, b) =>
-        b.data.yearStart - a.data.yearStart ||
+        latest(b.data) - latest(a.data) ||
         Number(b.data.ongoing) - Number(a.data.ongoing) ||
         a.data.order - b.data.order,
     );
@@ -33,10 +34,12 @@ export async function getParts(projectSlug: string) {
     .sort((a, b) => a.data.order - b.data.order);
 }
 
+const latest = (d: { yearStart: number; yearEnd?: number }) => d.yearEnd ?? d.yearStart;
+
 export function years(d: { yearStart: number; yearEnd?: number; ongoing?: boolean }) {
   if (d.ongoing) return `${d.yearStart}, ongoing`;
-  if (d.yearEnd && d.yearEnd !== d.yearStart) return `${d.yearStart} to ${d.yearEnd}`;
-  return String(d.yearStart);
+  // Jonah, 27 November 2026: no year ranges. A project that ran over several years shows its latest year only.
+  return String(latest(d));
 }
 
 export const slugify = (s: string) =>
