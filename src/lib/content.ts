@@ -13,10 +13,16 @@ const fileOf = (id: string) => id.split('/').slice(1).join('/') || 'index';
 export async function getProjects() {
   const all = (await getCollection('projects')).filter(visible);
   const projects = all.filter((e) => e.data.kind === 'project' && !e.data.hold);
-  const rank = { current: 0, earlier: 1 } as const;
+  // Jonah, 27 November 2026: the feed runs chronologically, newest first, by the year a project began.
+  // Same year: ongoing projects first, then `order`.
   return projects
     .map((p) => ({ slug: folderOf(p.id), entry: p, data: p.data as Extract<Entry['data'], { kind: 'project' }> }))
-    .sort((a, b) => rank[a.data.status] - rank[b.data.status] || a.data.order - b.data.order);
+    .sort(
+      (a, b) =>
+        b.data.yearStart - a.data.yearStart ||
+        Number(b.data.ongoing) - Number(a.data.ongoing) ||
+        a.data.order - b.data.order,
+    );
 }
 
 export async function getParts(projectSlug: string) {
