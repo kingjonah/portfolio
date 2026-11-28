@@ -38,7 +38,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Background #191919, text white at 85%, secondary text white at 60% or more. No accent colour, no radius, no shadows
 - Libre Franklin only, self-hosted, two font files at most, small near-single size (14 to 15 px)
 - Home: fixed header (Jonah King left; Writing, Press, About right), two-line statement, single-column project feed, About section (`#about`, `#cv`), footer (Top, Email, IG)
-- Feed order (Jonah, 27 November 2026): chronological, newest first, by the year a project began. `status` no longer affects order
+- Feed order (Jonah, 27 November 2026): chronological, newest first, by the year a project began. `status` no longer affects order. No project is ongoing: do not set `ongoing` or write "ongoing" on a project
 - Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
 - One page per project with all its parts as anchored sections. Parts never get their own pages
 - Project pages use shared modules on one 12-column grid and one spacing scale. No module exists for one project only

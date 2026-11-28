@@ -2,7 +2,6 @@
 kind: project
 title: Bitter Oysters
 yearStart: 2024
-ongoing: true
 status: current
 order: 4
 medium: Sculpture
@@ -15,7 +14,7 @@ hold: true
 draft: true
 ---
 
-Bitter Oysters is an ongoing sculptural system built from images of people held in collections. A figure is drawn out of its source as a single unbroken line, then grown, through a process that passes repeatedly between digital modelling and the hand, into a mycelial structure. What returns is an object, printed and surfaced, resting on a cast base.
+Bitter Oysters is a sculptural system built from images of people held in collections. A figure is drawn out of its source as a single unbroken line, then grown, through a process that passes repeatedly between digital modelling and the hand, into a mycelial structure. What returns is an object, printed and surfaced, resting on a cast base.
 
 The bases are composites of earth, wax, resin and whatever the site will surrender: dust, sediment, fragments, the swept residue of a room. The full list of ingredients is exhibited alongside each piece. It is where the collection physically enters the work.
 

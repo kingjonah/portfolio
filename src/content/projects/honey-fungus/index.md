@@ -2,7 +2,6 @@
 kind: project
 title: Honey Fungus
 yearStart: 2021
-ongoing: true
 status: current
 order: 2
 medium: VR, installation, prints, sculpture

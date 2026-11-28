@@ -2,7 +2,6 @@
 kind: project
 title: Leisure Sports
 yearStart: 2018
-ongoing: true
 status: current
 order: 1
 medium: Video, sculpture, web
