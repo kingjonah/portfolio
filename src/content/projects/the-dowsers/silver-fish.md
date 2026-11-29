@@ -1,6 +1,6 @@
 ---
 kind: part
-title: Silver Skins
+title: Silver Fish
 year: 2012
 type: work
 layout: object
@@ -11,7 +11,7 @@ notes:
 images:
   - src: ../../../assets/projects/the-dowsers/silver-skins.jpg
     alt: "A row of silver sequinned hooded suits hangs on a clothes rail on a polished concrete floor against a white wall."
-    caption: "Silver Skins, 2012. Silver sequins, cotton, polyester, aluminium rail."
+    caption: "Silver Fish, 2012. Silver sequins, cotton, polyester, aluminium rail."
     kind: documentation
 draft: true
 ---

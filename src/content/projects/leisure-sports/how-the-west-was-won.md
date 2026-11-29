@@ -5,9 +5,8 @@ year: 2018
 type: work
 layout: film
 order: 1
-medium: Ultra-wide video, three channels (format to confirm)
-duration: 17 min 24 s (Clima lists 18 min 34 s; to confirm)
-edition: Edition of 5 (to confirm)
+medium: Ultra-wide video, three channels
+duration: 18 min 34 s
 collection: Walker Art Center, Minneapolis
 metaLine: ["2018", "Ultra-wide video", "Work"]
 video:
@@ -54,6 +53,8 @@ images:
 draft: true
 ---
 
-The film follows the two golfers across salt flats, canals and boulder fields in the western Mojave. They do not speak. They tee off, walk, search for the ball and tee off again.
+In creating How The West Was Won, I worked in collaboration with California residents Joseph Miller and Richard Milanesi, who are both enthusiastic golfers and supporters of Donald Trump. I invited Miller and Milanesi to play a game of golf across the vast expanse of the western Mojave Desert. The footage became a three-channel, ultra-wide film.
+
+The title is shared with the 1962 ultra-widescreen American western, which begins with the narration: "This land has a name today and is marked on maps. But the names and the marks and the land all had to be won. Won from nature and from primitive man." In place of gallant cowboys trailblazing western trails there are two older white men in casual sports attire, playing an eternal round of golf in the middle of the Mojave Desert, a foreboding foreshadowing of the consequences of climate change. Like two ghosts, the golfers seem forever destined to haunt the barren landscape, not with rattling chains but with swinging golf clubs.
 
 Its three joined frames copy Cinerama, the three-projector format of the 1962 film it is named after. Shown as a single long projection or across three screens, the picture is too wide to take in at once, so the two men are always small inside it.

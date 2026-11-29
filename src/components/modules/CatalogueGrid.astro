@@ -10,9 +10,9 @@ const sizes = `(max-width: 800px) 100vw, ${Math.round(66 / n)}vw`;
 <div class="module">
   <div class:list={['img-grid', `n${n}`]}>
     {items.map((it, i) => (
-      <article id={slugify(it.title)}>
+      <article id={it.title ? slugify(it.title) : undefined}>
         {it.image && <Fig img={it.image} sizes={sizes} />}
-        <h3 class="part-title" style="margin-top: var(--s2)">{it.title}</h3>
+        {it.title && <h3 class="part-title" style="margin-top: var(--s2)">{it.title}</h3>}
         <div style="margin-top: var(--s1)"><Tombstone d={it} /></div>
         {it.text && <p class="secondary" style="margin-top: var(--s1)">{it.text}</p>}
         {it.url && <p style="margin-top: var(--s1)"><a class="link" href={it.url}>View</a></p>}

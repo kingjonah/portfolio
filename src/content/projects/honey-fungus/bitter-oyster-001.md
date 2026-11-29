@@ -19,4 +19,4 @@ images:
 draft: true
 ---
 
-A branching form taken from the mycelium of the VR work and made as an object, shown on a clear plinth in front of the projection.
+A branching form taken from the mycelium of the VR work and 3D printed as an object, shown on a clear plinth in front of the projection.

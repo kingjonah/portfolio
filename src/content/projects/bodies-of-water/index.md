@@ -18,7 +18,7 @@ tombstone:
   year: 2019
   medium: Four-channel video installation with nightly live performance
 credits:
-  - { role: Co-created by, name: "Jonah King, Eoghan Carrick, Maeve Stone and Úna Kavanagh" }
+  - { role: In collaboration with, name: "Eoghan Carrick, Maeve Stone and Úna Kavanagh" }
   - { role: Performed by, name: Úna Kavanagh }
   - { role: Video performance, name: "Maria Oxley Boardman, Maeve O'Mahony" }
   - { role: Sound design, name: Frank Sweeney }
@@ -52,12 +52,9 @@ images:
     alt: "An audience sits on benches and on the floor in a room lit red, between two large screens showing a smiling face, while a performer films them with a video camera."
     caption: "Bodies of Water, 2019. Performance view, The Chocolate Factory, Dublin Fringe Festival, 2019."
     kind: installation
+    full: true
   - src: ../../../assets/projects/bodies-of-water/bow-still-01.jpg
     alt: "An aerial view of a shoreline tinted deep blue, with one small figure walking on the sand."
-    caption: "Bodies of Water, 2019. Video still."
-    kind: still
-  - src: ../../../assets/projects/bodies-of-water/bow-still-02.jpg
-    alt: "The same blue shoreline from above, a line of footprints leading to a single figure near the surf."
     caption: "Bodies of Water, 2019. Video still."
     kind: still
   - src: ../../../assets/projects/bodies-of-water/bow-still-03.jpg
@@ -79,8 +76,8 @@ images:
 draft: true
 ---
 
-Bodies of Water is a four-channel video installation that turns into a live performance every evening. The videos are presented as the surviving work of Ira Dean, a fictional artist who disappeared ten years ago on a voyage to the North Atlantic Garbage Patch.
+Bodies of Water is a four-channel video exhibition and theatrical work created under the guise of Ira Dean, a fictional video artist who disappeared ten years ago on a voyage to the North Atlantic Garbage Patch. Every evening the exhibition becomes a responsive theatrical performance led by the curator Jan Kavanagh (Úna Kavanagh), Ira Dean's former assistant and romantic partner.
 
-Each night the exhibition is led by her curator, Jan Kavanagh, played by Úna Kavanagh. Jan was Dean's assistant and her partner, and she has been living with the disappearance ever since. Was it an accident, a tragedy, or a hoax? The audience joins her as she moves through the room searching the work for clues, and the installation answers back, so the space keeps slipping between gallery and stage.
+The mystery of her disappearance has haunted Jan for the last decade. Was it an accident? A tragedy? A hoax? We join her as she searches for clues in the surviving artworks.
 
-The piece came out of a long collaboration with Eoghan Carrick and Maeve Stone, with sound design by Frank Sweeney. It premiered at Dublin Fringe Festival in September 2019.
+Developed in collaboration with Maeve Stone and Eoghan Carrick, with sound design by Frank Sweeney, Bodies of Water premiered at Dublin Fringe Festival in September 2019.

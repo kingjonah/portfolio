@@ -4,7 +4,7 @@ title: Leisure Sports
 yearStart: 2022
 status: current
 order: 1
-medium: Video, sculpture, web
+medium: Video, sculpture, web and installation
 oneLine: Films, sculptures and a wall timeline made with two retired Californian golfers playing an endless round in the Mojave Desert.
 feedImage:
   src: ../../../assets/projects/leisure-sports/htwww-rockford-projection.jpg
@@ -32,8 +32,8 @@ press:
 draft: true
 ---
 
-Leisure Sports is a body of films, sculptures and texts made with Joseph Miller and Richard Milanesi, two retired Californian golfers. I invited them to play a round of golf across the western Mojave Desert, where there is no course, no green and no hole, and filmed them doing it.
+In Leisure Sports, Jonah King reimagines the Western genre through the lens of colonial expansion and climate change. Collaborating with California residents Joseph Miller and Richard Milanesi, both avid golfers and Trump supporters, King documents their game of golf across the Mojave Desert.
 
-The film that came out of it, How The West Was Won, borrows its title and its ultra-wide format from the 1962 western, which opens with the line: "This land has a name today and is marked on maps. But the names and the marks and the land all had to be won." In place of cowboys there are two older men in casual sports clothes, playing a game that cannot end. Like two ghosts, they seem destined to haunt the landscape, not with rattling chains but with swinging golf clubs.
+The film draws on the 1962 film How the West Was Won and its themes of westward expansion and environmental consequence. As the men play golf, they dictate a collage of texts derived from the lineage of American expansionism, a setting and narrative that reflect on the environmental impacts of colonial history.
 
-Around the film are objects that place the two men in other times: portraits of them telling jokes, their golf clubs shown as relics dug up thousands of years from now, sandcastles, the flags of fallen empires, and a wall timeline that tells the history of the American continent through the history of golf. Together they follow a line between geological time, colonialism, climate change and a leisure sport.
+From sandcastles and relic-like sculptures to an immersive three-channel video, the project reveals unique relationships among geologic time, colonialism, climate change and golf. Starting from the shifting of ancient tectonic plates in 200 million BCE and ending in 2020, when Donald Trump learns of his presidential loss to Joe Biden while golfing in Virginia, it takes in the invention of golf, Christopher Columbus, the movement of Native Americans throughout the West, the Declaration of Independence, the American Civil War, Tiger Woods and the most recent California wildfires, all through the lens of the American Western.

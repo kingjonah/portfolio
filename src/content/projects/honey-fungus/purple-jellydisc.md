@@ -26,6 +26,6 @@ images:
 draft: true
 ---
 
-A performance that uses the form of a guided meditation to trace the extended body within a larger ecosystem. Performed live by the artists through puppeteered avatars, the voice of a queer, sentient earth leads the audience from scientific musings towards an intimate ecological encounter.
+Purple Jellydisc is a performance work that uses the framework of a guided meditation to trace our extended body within the larger ecosystem. Performed by the artists and mediated through live-puppeteered avatars, the voice of a queer sentient earth leads the audience on a journey that begins with a meditation of scientific musings and concludes with an intimate ecological encounter.
 
-The script is composed in part by an AI system that combines historic ecological texts with erotica found online, so the voice slips between taxonomy and desire, field note and come-on. The same method later produced the voices of the spores in Honey Fungus.
+The work is composed in part by an artificial intelligence system that amalgamates historic ecological texts with Internet-found erotica. The same method later produced the voices of the spores in Honey Fungus.

@@ -103,6 +103,8 @@ a:hover { color: var(--text-2); }
 .page > .part { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
 .page > .bleed, .part > .bleed { grid-column: 1 / -1; margin-inline: calc(var(--margin) * -1); }
 .bleed figcaption { padding-inline: var(--margin); }
+/* A bleed image narrower than the screen sits centred, never stretched (Jonah, 29 November 2026). */
+.bleed img { margin-inline: auto; }
 
 /* Text on the left, details on the right: the one two-column split used under media */
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr); column-gap: var(--s3); row-gap: var(--s2); align-items: start; }

@@ -6,10 +6,11 @@ type: work
 layout: object
 order: 1
 medium: "Durational intervention with actors, costumes and props. Metal detector: MDF, bike lights, door mat, wireless doorbell"
-venue: Entrance of the National College of Art and Design
+venue: "National College of Art and Design"
+event: Public Trace
 city: Dublin
 dates: 9 November 2010
-metaLine: ["2010", "National College of Art and Design, Dublin", "Work"]
+metaLine: ["2010, durational intervention", "Public Trace, National College of Art and Design, Dublin", "Public intervention, performance"]
 columns: 2
 credits:
   - { role: Security guards, name: "Kevin Fisher, Anna McGrath and Katalin Horvath" }

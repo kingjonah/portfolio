@@ -16,6 +16,8 @@ const imageItem = (image: any) =>
     caption: z.string().optional(),
     credit: z.string().optional(),
     kind: z.enum(['documentation', 'detail', 'installation', 'still']).optional(),
+    // Take the full width of the image grid.
+    full: z.boolean().optional(),
   });
 
 const historyItem = z.object({
@@ -98,7 +100,8 @@ const partFields = (image: any) =>
     items: z
       .array(
         z.object({
-          title: z.string(),
+          // Optional: without a title the item shows only its image and caption.
+          title: z.string().optional(),
           year: z.number().optional(),
           medium: z.string().optional(),
           dimensions: z.string().optional(),

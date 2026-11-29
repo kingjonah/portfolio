@@ -5,7 +5,7 @@ import Fig from '../Fig.astro';
 const { images = [], columns = 2, lead = false } = Astro.props;
 const ratio = (img) => img.src.width / img.src.height;
 const single = images.length === 1;
-const cls = (img, i) => (ratio(img) > 2.2 ? 'span-all' : (single || (lead && i === 0 && ratio(img) >= 1.2)) ? 'span-all' : undefined);
+const cls = (img, i) => (img.full || ratio(img) > 2.2 ? 'span-all' : (single || (lead && i === 0 && ratio(img) >= 1.2)) ? 'span-all' : undefined);
 const small = `(max-width: 800px) 100vw, ${Math.round(66 / columns)}vw`;
 ---
 {images.length > 0 && (

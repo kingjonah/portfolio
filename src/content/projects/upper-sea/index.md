@@ -23,7 +23,11 @@ tombstone:
   duration: 10 min 52 s
   dimensions: Dimensions variable
 history:
+  - { year: 2018, type: exhibition, title: "Sights and Sounds of Ireland Today", venue: "Solas Nua, Dupont Underground", city: "Washington, DC" }
   - { year: 2017, type: exhibition, title: "Upper_Sea (solo)", venue: Weekend, city: Seoul, curator: Jenny Chu }
+  - { year: 2017, type: exhibition, title: "A Place of Heaven", venue: Crush Curatorial, city: "Amagansett, New York", curator: Karen Flatow }
+  - { year: 2016, type: exhibition, title: "Post-Humanities", venue: Little Berlin, city: Philadelphia, curator: Lunar Insurrection }
+  - { year: 2016, type: exhibition, title: "Columbia MFA Thesis Exhibition", venue: Fisher Landau Center for Art, city: "Long Island City, New York", curator: Regine Basha }
 images:
   - src: ../../../assets/projects/upper-sea/upper-sea-04.jpg
     alt: A pyramid of white light tubes stands in a lake under a red sunset, a figure wading beside it.
@@ -68,6 +72,6 @@ images:
 draft: true
 ---
 
-Upper_Sea is a two-channel video installation that pictures a world in which human consciousness has been transferred into digital technology. Thinking about the rare earth metals that electronics are built from, the narrator suggests that digital space is in fact an experience inside geological matter.
+Upper_Sea is an immersive video installation envisioning a world where human consciousness has transferred into digital technology. Pondering a relationship between electronics and rare earth metals, the video's narrator suggests that the digital media space is, in fact, an experience inside geological matter.
 
-The film combines CGI animation, computer vision algorithms, special effects borrowed from early cinema, and live action, including performers following scores with sculptural objects.
+The film comprises various moving image processes: CGI animation, computer vision algorithms, early cinema special effect techniques, and live-action footage, including participants following performance scores with sculptural elements.

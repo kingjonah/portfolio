@@ -5,7 +5,7 @@ year: 2017
 type: work
 layout: object
 order: 1
-medium: "Networked media, steel, LCD screens"
+medium: "Media players, steel, LCD screens"
 dimensions: 326 x 61 x 10 cm
 collection: Arts Council of Ireland
 metaLine: ["2017, ongoing", "Video sculptures", "Work"]
@@ -30,4 +30,4 @@ images:
 draft: true
 ---
 
-Each sculpture is a steel column of screens, taller than a person, leaning against the wall. The embraces were captured as 3D scans, so each couple can turn slowly as they rise. The archive is networked, and new scans join it over time.
+Each sculpture is a steel column of screens, taller than a person, leaning against the wall. The embraces were captured as 3D scans, so each couple can turn slowly as they rise. A goal for the project is for new scans to join the archive over time.

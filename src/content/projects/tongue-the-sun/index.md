@@ -5,7 +5,7 @@ yearStart: 2020
 status: earlier
 order: 3
 medium: Web project, digital sculpture, avatar essay
-oneLine: An online work, an interactive digital sculpture, a live avatar essay reading and an NFT set, about the materials the body is made of.
+oneLine: An online work, an interactive digital sculpture and a live avatar essay reading, about the materiality of the body's ecosystem.
 feedImage:
   src: ../../../assets/projects/tongue-the-sun/tts-website.jpg
   alt: "A browser window showing a white, ribbed digital sculpture with three amber spheres set into it, floating in front of a blurred forest."
@@ -16,7 +16,7 @@ lead:
   kind: still
 tombstone:
   year: 2020
-  medium: "Interactive digital sculpture, avatar essay reading, NFT set. Browser based"
+  medium: "Interactive digital sculpture, avatar essay reading. Browser based"
 support:
   - "The Arts Council of Ireland / An Chomhairle Ealaíon, Visual Arts Covid-19 Response Award"
   - NCAD Gallery
@@ -41,8 +41,6 @@ images:
 draft: true
 ---
 
-Tongue The Sun is an online project about the materiality of the body's ecosystem. It brings together an interactive digital sculpture, a live avatar essay reading and a set of NFTs, all made to be met in a browser.
-
-The work was made for a public under lockdown, at a point when our biology, in all its fragility, had taken priority over global trade, party politics and the identity divisions of our time. It looks at how evolutionary forces undermine stability in modern life, and at the world in a way that unsettles heteronormative categories and the values attached to organisms, species and individuals.
+Tongue The Sun draws attention to the materiality of our body's ecosystem through an online web project comprising an interactive digital sculpture and a live avatar essay reading. Supported by the Arts Council of Ireland's Visual Arts Covid-19 Response Award, the project set out to reach a public under lockdown, when our biology, in all its fragility, had taken priority over global trade, party politics and the identity divisions that characterise our time. By reinterpreting how evolutionary forces undermine stability in modern life, it looks at the world through a lens that disrupts heteronormative categorisations, redefining the value and identity classifications of organisms, species and individuals.
 
 The essay read by the avatar, Unfathomable Intimacies, later became the basis of Honey Fungus.

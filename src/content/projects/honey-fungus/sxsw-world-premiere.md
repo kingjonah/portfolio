@@ -14,14 +14,6 @@ images:
     alt: "A dark booth. Tall printed panels of red and white fungal imagery stand behind a narrow upright screen, with headsets resting on white stools placed on round patterned floor mats."
     caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
     kind: installation
-  - src: ../../../assets/projects/honey-fungus/sxsw-02.jpg
-    alt: "Two visitors sit on the stools wearing headsets, in front of the panels and the upright screen."
-    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
-    kind: installation
-  - src: ../../../assets/projects/honey-fungus/sxsw-04.jpg
-    alt: "The booth with four stools and headsets on their mats, the upright screen showing a pale green scene from the work."
-    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
-    kind: installation
   - src: ../../../assets/projects/honey-fungus/sxsw-03.jpg
     alt: "Close view of a bearded visitor wearing a white headset and headphones, lit red by the booth."
     caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
