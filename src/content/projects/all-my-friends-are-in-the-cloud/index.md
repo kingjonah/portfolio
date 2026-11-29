@@ -8,8 +8,8 @@ order: 3
 medium: Video sculpture, participatory installation
 oneLine: "A series of video sculptures focused on intimacy and ephemerality within digital ecosystems."
 feedImage:
-  src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-harvest-gyre-scanner.jpg
-  alt: Two people hug inside a circular scanning booth of upright light strips while a man watches from outside.
+  src: ../../../assets/projects/all-my-friends-are-in-the-cloud/uncrossed-01.jpg
+  alt: An older man with a grey beard and glasses is held from behind in a close embrace, his eyes lowered, against a pale lilac background.
 feedPosition: centre
 lead:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-imma.jpg

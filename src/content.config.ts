@@ -128,7 +128,7 @@ const writing = defineCollection({
   schema: z.object({
     title: z.string(),
     year: z.number(),
-    type: z.enum(['essay', 'article', 'chapter', 'lecture', 'panel', 'symposium']),
+    type: z.enum(['essay', 'article', 'chapter', 'lecture', 'panel', 'symposium', 'talk']),
     venue: z.string().optional(),
     url: z.string().optional(),
     fullText: z.boolean().default(false),
