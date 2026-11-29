@@ -36,35 +36,35 @@ links:
   - { label: Project website, url: "https://honeyfungusvr.com/" }
   - { label: Festival deck, url: "https://drive.google.com/file/d/17IGOFMeLVQRlGzYKicWfhq9xR0qYdVYD/view?usp=sharing" }
 history:
-  - { year: 2026, type: exhibition, title: "We Are Nature: Transformation Stories", venue: "Noo Arts, Governors Island", city: "New York" }
-  - { year: 2025, type: festival, title: "SXSW XR Competition, world premiere", city: "Austin, Texas" }
-  - { year: 2025, type: festival, title: "Ji.hlava International Documentary Film Festival, international premiere", city: "Czech Republic" }
-  - { year: 2025, type: festival, title: "Maryland Film Festival", city: "Baltimore" }
+  - { year: 2026, type: exhibition, title: "We Are Nature: Transformation Stories", venue: "Noo Arts, Governors Island", city: "New York", url: "https://www.nooarts.org/programs/we-are-nature" }
+  - { year: 2025, type: festival, title: "SXSW XR Competition, world premiere", city: "Austin, Texas", url: "https://schedule.sxsw.com/2025/films/2206148" }
+  - { year: 2025, type: festival, title: "Ji.hlava International Documentary Film Festival, international premiere", city: "Czech Republic", url: "https://www.ji-hlava.com/filmy/medova-houba" }
+  - { year: 2025, type: festival, title: "Maryland Film Festival", city: "Baltimore", url: "https://snfparkway.org/mdff-2025/lineup/" }
   - { year: 2025, type: festival, title: "VR FEST MX", city: "Mexico" }
   - { year: 2025, type: festival, title: "Open World Animation Festival", city: "Pennsylvania" }
   - { year: 2025, type: festival, title: "Digital Arts Zurich, finalist" }
   - { year: 2025, type: screening, title: "Screening", venue: "Museum of the Moving Image", city: "New York" }
   - { year: 2025, type: exhibition, title: "Serendipitous Inspirations: Resonating Creative Frequency", venue: "National Taiwan Museum of Fine Arts", city: "Taichung", curator: "Ellen Kuo" }
-  - { year: 2025, type: exhibition, title: "DEMO STORE", venue: "New Museum", city: "New York" }
+  - { year: 2025, type: exhibition, title: "DEMO STORE", venue: "New Museum", city: "New York", url: "https://www.newmuseum.org/event/demo2025/" }
   - { year: 2025, type: exhibition, title: "Neuromantics" }
   - { year: 2025, type: exhibition, title: "Miami Art Tech Summit", city: "Miami" }
-  - { year: 2026, type: festival, title: "Sunrise Film Festival, nominee, Best Immersive Project" }
-  - { year: 2026, type: festival, title: "FIVARS" }
-  - { year: 2026, type: festival, title: "MixBrasil" }
-  - { year: 2026, type: festival, title: "Centre Film Festival" }
+  - { year: 2026, type: festival, title: "Sunrise Film Festival, nominee, Best Immersive Project", url: "https://sunrisefilmfestival2026.eventive.org/films/6a14694a2bb6e437a3197804" }
+  - { year: 2026, type: festival, title: "FIVARS", url: "https://fivars.net/stories/official-selections-2026/honey-fungus/" }
+  - { year: 2026, type: festival, title: "MixBrasil", url: "https://2026.mixbrasil.org.br/en/mix-xr-en/honey-fungus-en/" }
+  - { year: 2026, type: festival, title: "Centre Film Festival", url: "https://centrefilmfestival2026.eventive.org/films/6ad298e1109634b6e6612f6c" }
   - { year: 2026, type: festival, title: "Mansfield Town Film Festival" }
-  - { year: 2026, type: festival, title: "AVANCA" }
-  - { year: 2026, type: festival, title: "Bolton International Film Festival" }
-  - { year: 2026, type: festival, title: "New Media Film Festival", city: "Los Angeles" }
+  - { year: 2026, type: festival, title: "AVANCA", url: "https://www.avanca.com/?q=pt/node/418" }
+  - { year: 2026, type: festival, title: "Bolton International Film Festival", url: "https://boltonfilmfestival.filmchief.com/shop/tickets?f=29836&v=2318" }
+  - { year: 2026, type: festival, title: "New Media Film Festival", city: "Los Angeles", url: "https://www.newmediafilmfestival.com/honey-fungus/" }
   - { year: 2026, type: festival, title: "SHAPESHIFT" }
   - { year: 2026, type: festival, title: "Poppy Jasper International Film Festival", city: "California" }
-  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup (work in progress)", venue: "Navy Pier", city: "Chicago" }
-  - { year: 2024, type: exhibition, title: "GUI/GOOEY (work in progress)", venue: "Plexus Projects", city: "Brooklyn" }
-  - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun (work in progress)", venue: "Bolivar Art Gallery", city: "Lexington" }
-  - { year: 2023, type: festival, title: "MYCO Film Festival (work in progress)" }
-  - { year: 2022, type: festival, title: "Festival RealMix 0.2 (work in progress)", venue: "Instituto Distrital de las Artes", city: "Bogotá" }
-  - { year: 2022, type: exhibition, title: "Speech Sounds (work in progress)", venue: "VISUAL", city: "Carlow" }
-  - { year: 2022, type: exhibition, title: "Future Bodies (work in progress)", venue: "Moss Arts Center, Virginia Tech" }
+  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup (work in progress)", venue: "Navy Pier", city: "Chicago", url: "https://hesseflatow.com/artists/39-jonah-king/" }
+  - { year: 2024, type: exhibition, title: "GUI/GOOEY (work in progress)", venue: "Plexus Projects", city: "Brooklyn", url: "https://www.plexusprojects.org/programming/gui-gooey-2" }
+  - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun (work in progress)", venue: "Bolivar Art Gallery", city: "Lexington", url: "https://www.solarpunksurf.club/page/all-power-on-earth" }
+  - { year: 2023, type: festival, title: "MYCO Film Festival (work in progress)", url: "https://www.newyorkmyc.org/myco-film-festival/" }
+  - { year: 2022, type: festival, title: "Festival RealMix 0.2 (work in progress)", venue: "Instituto Distrital de las Artes", city: "Bogotá", url: "https://planetariodebogota.gov.co/evento/festival-realmix-02-un-metaverso-para-artes" }
+  - { year: 2022, type: exhibition, title: "Speech Sounds (work in progress)", venue: "VISUAL", city: "Carlow", url: "https://visualcarlow.ie/whats-on/speech-sounds-2" }
+  - { year: 2022, type: exhibition, title: "Future Bodies (work in progress)", venue: "Moss Arts Center, Virginia Tech", url: "https://futurebodies.newmediacaucus.org/" }
   - { year: 2022, type: exhibition, title: "DMD (work in progress)", venue: "William Benton Museum of Art" }
   - { year: 2022, type: exhibition, title: "Metabolism of Cities (work in progress)", venue: "Lower Manhattan Cultural Council", city: "New York" }
   - { year: 2022, type: exhibition, title: "Under, Over, Through (work in progress)", venue: "New Lab and New Museum", city: "New York" }

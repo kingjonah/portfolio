@@ -15,7 +15,7 @@ video:
   title: Uncrossed, music video for Arto Lindsay
 notes:
   - { label: Music, lines: ["Uncrossed by Arto Lindsay, from the album Cuidado Madame", "Ponderosa Music and Art"] }
-  - { label: Screenings, lines: ["Museum of the Moving Image, New York", "MuVi Award selection, International Short Film Festival Oberhausen, 2018"] }
+  - { label: Screenings, lines: [{ text: "Museum of the Moving Image, New York", url: "https://movingimage.org/event/blockbusters/" }, { text: "MuVi Award selection, International Short Film Festival Oberhausen, 2018", url: "https://www.kurzfilmtage.de/fileadmin/Kurzfilmtage/Kurzfilmtage_2018/programmbuch_kurzfilmtage.pdf" }] }
 images:
   - src: ../../../assets/projects/all-my-friends-are-in-the-cloud/uncrossed-02.jpg
     alt: "Close view of the older man in glasses resting his face against the shoulder of the person holding him, a hand spread across their back."

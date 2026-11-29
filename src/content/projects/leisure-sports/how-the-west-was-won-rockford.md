@@ -7,6 +7,7 @@ venue: Rockford Art Museum
 city: Illinois
 dates: "2021"
 curator: Presented by New Genres Art Space
+url: "https://rockfordartmuseum.org/exhibitions/how-the-west-was-won/"
 metaLine: ["2021", "Rockford Art Museum, Illinois", "Solo exhibition"]
 columns: 2
 links:

@@ -23,7 +23,7 @@ support:
 links:
   - { label: Project website, url: "http://www.tonguethesun.xyz/" }
 history:
-  - { year: 2020, type: exhibition, title: "Tongue The Sun (solo)", venue: NCAD Gallery, city: Dublin, curator: Anne Kelly }
+  - { year: 2020, type: exhibition, title: "Tongue The Sun (solo)", venue: NCAD Gallery, city: Dublin, curator: Anne Kelly, url: "https://www.ncad.ie/gallery-event/view/tonguethesun" }
   - { year: 2020, type: award, title: "Visual Arts Covid-19 Response Award, Arts Council of Ireland" }
 images:
   - src: ../../../assets/projects/tongue-the-sun/tts-01.jpg

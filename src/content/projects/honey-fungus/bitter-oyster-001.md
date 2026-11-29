@@ -9,7 +9,7 @@ medium: Resin and Plexiglass
 notes:
   - { label: Made with, lines: ["Sue Huang"] }
   - { label: Supported by, lines: ["The Arts Council of Ireland / An Chomhairle Ealaíon"] }
-  - { label: Exhibited, lines: ["Speech Sounds, VISUAL, Carlow, 2022"] }
+  - { label: Exhibited, lines: [{ text: "Speech Sounds, VISUAL, Carlow, 2022", url: "https://visualcarlow.ie/whats-on/speech-sounds-2" }] }
 images:
   - src: ../../../assets/projects/honey-fungus/bitter-oyster-001.jpg
     alt: "A pale, branching sculpture like coral or antlers stands on a clear acrylic plinth, with a projection of white threads on the wall behind."

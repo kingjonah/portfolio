@@ -42,11 +42,11 @@ support:
 links:
   - { label: Dublin Fringe 2019 programme, url: "https://issuu.com/dublinfringefestival/docs/fringe_2019_body_web" }
 history:
-  - { year: 2019, type: exhibition, title: "Bodies of Water (solo)", venue: "The Chocolate Factory, Dublin Fringe Festival", city: Dublin }
+  - { year: 2019, type: exhibition, title: "Bodies of Water (solo)", venue: "The Chocolate Factory, Dublin Fringe Festival", city: Dublin, url: "https://www.fringefest.com/festival/whats-on/bodies-of-water" }
   - { year: 2019, type: award, title: "Finalist, Best Audio Visual Award, Dublin Fringe Festival" }
   - { year: 2019, type: award, title: "Dublin City Council Award, with Eoghan Carrick and Maeve Stone" }
 press:
-  - { year: 2019, title: "Bodies of Water review: Sly meditation on life, art and what's left behind, by Peter Crawley", outlet: The Irish Times }
+  - { year: 2019, title: "Bodies of Water review: Sly meditation on life, art and what's left behind, by Peter Crawley", outlet: The Irish Times, url: "https://www.irishtimes.com/culture/stage/bodies-of-water-review-sly-meditation-on-life-art-and-what-s-left-behind-1.4012343" }
 images:
   - src: ../../../assets/projects/bodies-of-water/bow-show-01.jpg
     alt: "An audience sits on benches and on the floor in a room lit red, between two large screens showing a smiling face, while a performer films them with a video camera."

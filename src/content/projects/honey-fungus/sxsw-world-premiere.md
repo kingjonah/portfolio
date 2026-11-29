@@ -6,6 +6,7 @@ order: 6.5
 venue: SXSW XR Competition
 city: "Austin, Texas"
 dates: March 2025
+url: "https://schedule.sxsw.com/2025/films/2206148"
 metaLine: ["2025", "SXSW XR Competition, Austin", "World premiere"]
 columns: 2
 images:

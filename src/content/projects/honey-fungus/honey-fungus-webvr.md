@@ -7,6 +7,7 @@ layout: object
 order: 4
 medium: "Social VR, browser based"
 event: "Festival RealMix 0.2: Art in Escadão, online"
+url: "https://planetariodebogota.gov.co/evento/festival-realmix-02-un-metaverso-para-artes"
 notes:
   - { label: Organised by, lines: ["Instituto Distrital de las Artes (Idartes), Art, Science and Technology line, with the Planetarium of Bogotá"] }
   - { label: Event supported by, lines: ["Hyphen-Hub", "Newrona", "Planetarium of Bogotá", "Idartes"] }

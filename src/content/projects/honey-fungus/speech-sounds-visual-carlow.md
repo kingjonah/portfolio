@@ -6,6 +6,7 @@ order: 9
 venue: VISUAL
 city: Carlow
 dates: "2022"
+url: "https://visualcarlow.ie/whats-on/speech-sounds-2"
 metaLine: ["2022", "VISUAL, Carlow", "Exhibition"]
 columns: 2
 images:

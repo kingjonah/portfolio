@@ -1,9 +1,11 @@
 ---
 // The tombstone: same fields, same order, same key and value format everywhere.
 interface Props {
-  d: { year?: number | string; medium?: string; dimensions?: string; duration?: string; edition?: string; collection?: string; venue?: string; city?: string; dates?: string; curator?: string; publication?: string; event?: string };
+  d: { year?: number | string; medium?: string; dimensions?: string; duration?: string; edition?: string; collection?: string; venue?: string; city?: string; dates?: string; curator?: string; publication?: string; event?: string; url?: string };
 }
 const { d } = Astro.props;
+// The official event page links the Venue line, or the Event line when there is no venue.
+const linkKey = d.url ? (d.venue ? 'Venue' : d.event ? 'Event' : null) : null;
 const rows = [
   ['Year', d.year],
   ['Medium', d.medium],
@@ -20,6 +22,6 @@ const rows = [
 ---
 {rows.length > 0 && (
   <dl class="kv">
-    {rows.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+    {rows.map(([k, v]) => (<><dt>{k}</dt><dd>{k === linkKey ? <a class="link" href={d.url}>{v}</a> : v}</dd></>))}
   </dl>
 )}

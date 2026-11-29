@@ -23,9 +23,9 @@ support:
   - Wonsook Kim College of Fine Arts
 history:
   - { year: 2022, type: collection, title: "Acquired by the Arts Council of Ireland, 70th Anniversary Acquisitions" }
-  - { year: 2019, type: exhibition, title: "All My Friends Are In The Cloud (solo)", venue: "University Galleries of Illinois State University", city: "Normal, Illinois", curator: Zach Buckley }
-  - { year: 2019, type: exhibition, title: "Desire: A Revision from the 20th Century to the Digital Age", venue: Irish Museum of Modern Art, city: Dublin, curator: Yuko Hasegawa and Rachel Thomas }
-  - { year: 2018, type: festival, title: "Uncrossed, MuVi Award selection", venue: International Short Film Festival Oberhausen }
+  - { year: 2019, type: exhibition, title: "All My Friends Are In The Cloud (solo)", venue: "University Galleries of Illinois State University", city: "Normal, Illinois", curator: Zach Buckley, url: "https://galleries.illinoisstate.edu/downloads/exhibitions/2019/JonahKing_Press_Release.pdf" }
+  - { year: 2019, type: exhibition, title: "Desire: A Revision from the 20th Century to the Digital Age", venue: Irish Museum of Modern Art, city: Dublin, curator: Yuko Hasegawa and Rachel Thomas, url: "https://imma.ie/whats-on/desire-in-art-from-the-20th-century-to-the-digital-age/" }
+  - { year: 2018, type: festival, title: "Uncrossed, MuVi Award selection", venue: International Short Film Festival Oberhausen, url: "https://www.kurzfilmtage.de/fileadmin/Kurzfilmtage/Kurzfilmtage_2018/programmbuch_kurzfilmtage.pdf" }
 draft: true
 ---
 

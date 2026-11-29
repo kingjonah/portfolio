@@ -26,9 +26,9 @@ history:
   - { year: 2018, type: collection, title: "How The West Was Won acquired by the Walker Art Center, Minneapolis" }
 press:
   - { year: 2021, title: "Is There Golf in Heaven?", outlet: Sixty Inches From Center, url: "https://sixtyinchesfromcenter.org/is-there-golf-in-heaven-sarah-aziz-and-adam-farcus-in-discussion-on-jonah-kings-exhibition-how-the-west-was-won/" }
-  - { year: 2021, title: "Jonah King: How The West Was Won", outlet: Northern Public Radio }
+  - { year: 2021, title: "Jonah King: How The West Was Won", outlet: Northern Public Radio, url: "https://www.northernpublicradio.org/community-calendar/event/jonah-king-how-the-west-was-won-veronica-soria-martinez-memory-access" }
   - { year: 2021, title: "Jonah King: How The West Was Won", outlet: Chicago Gallery News }
-  - { year: 2018, title: "Leisure Sports", outlet: Mousse Magazine }
+  - { year: 2018, title: "Leisure Sports", outlet: Mousse Magazine, url: "https://www.moussemagazine.it/magazine/jonah-king-leisure-sports-clima-gallery-milan-2018/" }
 draft: true
 ---
 

@@ -7,6 +7,7 @@ venue: Clima
 city: Milan
 dates: 5 June to 28 July 2018
 curator: Francesco Lecci
+url: "https://www.climagallery.com/exhibition/leisure-sports/"
 metaLine: ["2018", "Clima, Milan", "Solo exhibition"]
 links:
   - { label: Clima, url: "https://www.climagallery.com/exhibition/leisure-sports/" }

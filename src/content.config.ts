@@ -80,6 +80,9 @@ const partFields = (image: any) =>
     curator: z.string().optional(),
     publication: z.string().optional(),
     event: z.string().optional(),
+    // Official page for the venue's or organiser's listing of this event; the Venue (or Event) line links to it.
+    // Only institution or festival pages, never social media. Leave unset when none exists.
+    url: z.string().optional(),
     images: z.array(imageItem(image)).default([]),
     video: video(image).optional(),
     credits: z.array(credit).default([]),
@@ -106,7 +109,8 @@ const partFields = (image: any) =>
         }),
       )
       .default([]),
-    notes: z.array(z.object({ label: z.string(), lines: z.array(z.string()) })).default([]),
+    // A note line is plain text, or { text, url } to link it to the event's official page.
+    notes: z.array(z.object({ label: z.string(), lines: z.array(z.union([z.string(), z.object({ text: z.string(), url: z.string() })])) })).default([]),
     metaLine: z.array(z.string()).optional(),
     draft: z.boolean().default(true),
   });

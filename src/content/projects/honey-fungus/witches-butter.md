@@ -8,6 +8,7 @@ event: "Digital human workshop, first event of Speech Sounds"
 venue: VISUAL
 city: Carlow
 dates: 9 September 2021
+url: "https://visualcarlow.ie/whats-on/witches-butter-digital-human-workshop"
 metaLine: ["2021", "VISUAL, Carlow", "Workshop"]
 links:
   - { label: VISUAL Carlow, url: "https://visualcarlow.ie/whats-on/witches-butter-digital-human-workshop" }
