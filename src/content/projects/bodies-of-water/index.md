@@ -18,7 +18,7 @@ tombstone:
   year: 2019
   medium: Four-channel video installation with nightly live performance
 credits:
-  - { role: In collaboration with, name: "Eoghan Carrick, Maeve Stone and Úna Kavanagh" }
+  - { role: In Collaboration With, name: "Eoghan Carrick, Maeve Stone and Úna Kavanagh" }
   - { role: Performed by, name: Úna Kavanagh }
   - { role: Video performance, name: "Maria Oxley Boardman, Maeve O'Mahony" }
   - { role: Sound design, name: Frank Sweeney }
