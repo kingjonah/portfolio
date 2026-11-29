@@ -37,7 +37,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Recreates Cargo template Wireframe N690 dark (https://jonahtester.cargo.site/). Never copy Cargo code, fonts or assets
 - Background #191919, text white at 85%, secondary text white at 60% or more. No accent colour, no radius, no shadows
 - Libre Franklin only, self-hosted, two font files at most, small near-single size (14 to 15 px)
-- Home: fixed header (Jonah King left; Projects, Writing, About right, the current section underlined; Projects is the home feed), single-column project feed, About section (`#about`, `#cv`), footer (Top, Email, IG). Jonah, 29 November 2026: no statement lines; no Press page (deleted at Jonah's request; the selected press list stays in `src/data/press.ts`, unused, until he decides where it goes); About links are Full CV / Bio / Headshot as on the live site; headshot credit "Photo by Camila Galaz"; image captions 12px everywhere
+- Home: fixed header (Jonah King left; Projects, Writing, About right, each a section of the home page, the current one underlined as you scroll), single-column project feed, Writing and Talks (`#writing`, his own texts and the presentations he designed, no panels or invited talks), About section (`#about`, `#cv`), footer (Top, Email, IG). Jonah, 29 November 2026: no statement lines; no Press page (deleted at Jonah's request; the selected press list stays in `src/data/press.ts`, unused, until he decides where it goes); About links are Full CV / Bio / Headshot as on the live site; headshot credit "Photo by Camila Galaz"; image captions 12px everywhere
 - Feed order (Jonah, 27 November 2026): chronological, newest first, by project date. A project shows one year, never a range: its year of completion (`yearEnd`) if set, otherwise `yearStart`; "2017, ongoing" only where ongoing. `status` no longer affects order. Only All My Friends Are In The Cloud is ongoing. Honey Fungus is dated 2025 and every showing before SXSW (March 2025) is marked work in progress; Leisure Sports is dated 2022
 - Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
 - One page per project with all its parts as anchored sections. Parts never get their own pages
@@ -74,7 +74,7 @@ scripts/                                    cargo-export.py, wayback-export.py, 
 
 Schemas are in `src/content.config.ts`. Part `type`: work, exhibition, text, talk, commission, edition. Optional `layout` picks the module; otherwise the default for its type (brief 6.2).
 
-URLs: `/`, `/work/<project>/`, part anchors `/work/<project>/#<part>`, `/writing-and-talks/`. Lower-case hyphenated slugs. Never change a published URL without adding a redirect (brief 11.2).
+URLs: `/` (with `#writing` and `#about`), `/work/<project>/`, part anchors `/work/<project>/#<part>`. Writing and Talks lives on the home page, not its own page. Lower-case hyphenated slugs. Never change a published URL without adding a redirect (brief 11.2).
 
 ## How to
 

@@ -55,17 +55,20 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
         });
       }
 
-      // Header state on the home page: About is current while the About section fills the
-      // lower part of the screen, Works otherwise.
-      const aboutEl = document.getElementById('about');
-      const nav = document.querySelectorAll<HTMLAnchorElement>('.site-header nav a');
-      const worksLink = [...nav].find((a) => a.getAttribute('href') === '/');
-      const aboutLink = [...nav].find((a) => a.getAttribute('href')?.endsWith('#about'));
-      if (aboutEl && worksLink && aboutLink) {
+      // Header state on the home page: the underline sits on the last section whose top has passed
+      // the middle of the screen. Projects (the feed), then Writing (#writing), then About (#about).
+      const nav = [...document.querySelectorAll<HTMLAnchorElement>('.site-header nav a')];
+      const projectsLink = nav.find((a) => a.getAttribute('href') === '/');
+      const sections = ['writing', 'about']
+        .map((id) => ({ el: document.getElementById(id), link: nav.find((a) => a.getAttribute('href') === `#${id}`) }))
+        .filter((s): s is { el: HTMLElement; link: HTMLAnchorElement } => !!s.el && !!s.link);
+      if (projectsLink && sections.length) {
         const mark = () => {
-          const inAbout = aboutEl.getBoundingClientRect().top < innerHeight / 2;
-          (inAbout ? aboutLink : worksLink).setAttribute('aria-current', 'page');
-          (inAbout ? worksLink : aboutLink).removeAttribute('aria-current');
+          let on: HTMLAnchorElement = projectsLink;
+          for (const s of sections) if (s.el.getBoundingClientRect().top < innerHeight / 2) on = s.link;
+          for (const a of [projectsLink, ...sections.map((s) => s.link)]) {
+            if (a === on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+          }
         };
         addEventListener('scroll', mark, { passive: true });
         addEventListener('resize', mark);

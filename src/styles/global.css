@@ -218,6 +218,10 @@ figcaption { margin-top: var(--s1); color: var(--text-2); font-size: 0.75rem; li
 .about-bio { margin-top: var(--s3); }
 @media (max-width: 800px) { .about-bio figure { max-width: 60%; } }
 
-/* Writing and Talks */
+/* Writing and Talks: a home page section between the feed and About, with the same divider and
+   the same landing position for its header link (Jonah, 29 November 2026). */
+.writing { padding-top: var(--s4); border-top: 1px solid var(--rule); margin-bottom: var(--s5); }
+.writing .part-title { margin-top: 0; margin-bottom: var(--s1); }
+#writing { scroll-margin-top: calc(max(7.5vh, var(--header-h) + 0.75rem) - var(--s4) - var(--header-h) - var(--s2)); }
 .wt-row { padding-block: 0.55em; }
 .wt-venue { display: block; }

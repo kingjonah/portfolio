@@ -1,0 +1,38 @@
+---
+// Writing and Talks, on the home page between the feed and About (Jonah, 29 November 2026).
+// One reverse-chronological list: his own texts and the presentations he designed.
+import { getCollection } from 'astro:content';
+import { getProjects } from '../lib/content';
+
+const live = import.meta.env.PUBLIC_LIVE === 'true';
+const items = (await getCollection('writing'))
+  .filter((e) => !(live && e.data.draft))
+  .sort((a, b) => b.data.year - a.data.year || a.data.order - b.data.order);
+const projects = await getProjects();
+const titleOf = (slug: string) => projects.find((p) => p.slug === slug)?.data.title;
+const label = { essay: 'Essay', article: 'Article', chapter: 'Book chapter', lecture: 'Lecture', panel: 'Panel', symposium: 'Symposium', talk: 'Talk' };
+---
+<section class="writing" id="writing" aria-labelledby="writing-h">
+  <h2 class="part-title" id="writing-h">Writing and Talks</h2>
+  <ul class="rule">
+    {items.map((e, i) => {
+      const d = e.data;
+      const related = d.related.filter((s) => titleOf(s));
+      return (
+        <li class="list-row wt-row">
+          <span class="y">{i === 0 || items[i - 1].data.year !== d.year ? d.year : ''}</span>
+          <span class="e">
+            {d.url ? <a class="link" href={d.url}>{d.title}</a> : d.title}
+            <span class="secondary"> {label[d.type]}</span>
+            <span class="wt-venue secondary">{d.venue}</span>
+            {related.length > 0 && (
+              <span class="wt-venue">
+                {related.map((s, j) => (<>{j > 0 && ', '}<a href={`/work/${s}/`}>{titleOf(s)}</a></>))}
+              </span>
+            )}
+          </span>
+        </li>
+      );
+    })}
+  </ul>
+</section>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FeedItem from '../components/FeedItem.astro';
+import Writing from '../components/Writing.astro';
 import About from '../components/About.astro';
 import { getProjects } from '../lib/content';
 const projects = await getProjects();
@@ -9,6 +10,7 @@ const projects = await getProjects();
   <div class="wrap grid">
     <div class="centre">
       {projects.map((p, i) => <FeedItem project={p} first={i === 0} />)}
+      <Writing />
       <About />
     </div>
   </div>
