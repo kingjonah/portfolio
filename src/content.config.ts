@@ -7,7 +7,7 @@ const link = z.object({ label: z.string(), url: z.string() });
 const credit = z.object({ role: z.string(), name: z.string() });
 
 
-const video = (image: any) => z.object({ vimeoId: z.string(), poster: image(), posterAlt: z.string(), title: z.string(), ratio: z.string().default('16 / 9') });
+const video = (image: any) => z.object({ vimeoId: z.string(), poster: image(), posterAlt: z.string(), title: z.string(), ratio: z.string().default('16 / 9'), autoplay: z.boolean().default(false) });
 
 const imageItem = (image: any) =>
   z.object({

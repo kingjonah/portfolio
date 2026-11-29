@@ -55,7 +55,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Every image has alt text (what is visible, one sentence) and a caption: Title, year. Medium. Dimensions or duration. Edition. Installation view, Venue, City, year. Photo: Name
 - Strip location metadata. Masters stay out of git and out of the build. They live at `D:\PILLARS\[02] Studio\Jonah-King_Press_Kit_Images` (listed in `content-sources/masters-manifest.json`); read from there, never write. Stay out of the other Studio folders (contracts, IDs, finances). Other read-only sources: the project archive at `E:\🔴 PROJECT ARCHIVE` (by year), exhibition photos at `D:\VAULTS\[01] Exhibition Documentation`, press clippings at `D:\VAULTS\[02] Press Documentation`. Jonah's own descriptions of pre-2016 work are on the Wayback copy of kingjonah.com
 - Hover loops, feed only: silent MP4 plus WebM, 4 to 10 s, under about 2 MB, `preload="none"`, source loaded on first hover, play on hover or focus only, never on touch devices or with reduced motion. Never GIFs
-- Full videos: Vimeo behind a click-to-play facade with do-not-track. Nothing plays on page load
+- Full videos: Vimeo behind a click-to-play facade with do-not-track. Nothing plays on page load, with one exception (Jonah, 29 November 2026): the Honey Fungus teaser at the top of its page autoplays muted and looping (`autoplay: true` on the project's `video`), except with reduced motion
 
 ## Content model (brief section 10.3)
 

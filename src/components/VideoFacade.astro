@@ -1,11 +1,13 @@
 ---
-// Click-to-play video. Nothing loads from Vimeo until the visitor presses play.
+// Click-to-play video. Nothing loads from Vimeo until the visitor presses play, except a video
+// marked `autoplay` (Jonah, 29 November 2026: the Honey Fungus teaser), which starts muted and
+// looping on load, unless the visitor has asked for reduced motion.
 import { getImage } from 'astro:assets';
-interface Props { video: { vimeoId: string; poster: ImageMetadata; posterAlt: string; title: string; ratio: string } }
+interface Props { video: { vimeoId: string; poster: ImageMetadata; posterAlt: string; title: string; ratio: string; autoplay?: boolean } }
 const { video } = Astro.props;
 const poster = await getImage({ src: video.poster, width: Math.min(1600, video.poster.width), format: 'webp' });
 ---
-<div class="facade-wrap" data-vimeo={video.vimeoId} data-title={video.title} style={`--ratio:${video.ratio}`}>
+<div class="facade-wrap" data-vimeo={video.vimeoId} data-title={video.title} data-autoplay={video.autoplay ? '' : undefined} style={`--ratio:${video.ratio}`}>
   <button class="facade" type="button" aria-label={`Play video: ${video.title}`}>
     <img src={poster.src} alt={video.posterAlt} width={poster.attributes.width} height={poster.attributes.height} loading="lazy" decoding="async" />
     <span class="play">Play video</span>

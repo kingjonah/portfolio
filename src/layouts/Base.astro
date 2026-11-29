@@ -78,10 +78,11 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
       });
 
       // Video facade: the Vimeo player loads only on click, with do-not-track.
+      // A video marked autoplay starts muted and looping on load, unless reduced motion is set.
       document.querySelectorAll<HTMLElement>('.facade-wrap').forEach((w) => {
-        w.querySelector('button')?.addEventListener('click', () => {
+        const load = (auto: boolean) => {
           const f = document.createElement('iframe');
-          f.src = `https://player.vimeo.com/video/${w.dataset.vimeo}?dnt=1&autoplay=1`;
+          f.src = `https://player.vimeo.com/video/${w.dataset.vimeo}?dnt=1&autoplay=1${auto ? '&muted=1&loop=1' : ''}`;
           f.title = w.dataset.title ?? 'Video';
           f.allow = 'autoplay; fullscreen; picture-in-picture';
           f.allowFullscreen = true;
@@ -90,7 +91,9 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
           frame.style.aspectRatio = getComputedStyle(w).getPropertyValue('--ratio') || '16 / 9';
           frame.append(f);
           w.replaceChildren(frame);
-        });
+        };
+        if (w.hasAttribute('data-autoplay') && !calm) load(true);
+        else w.querySelector('button')?.addEventListener('click', () => load(false));
       });
     </script>
   </body>

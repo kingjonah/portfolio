@@ -17,6 +17,7 @@ video:
   poster: ../../../assets/projects/honey-fungus/honey-fungus-still-05.jpg
   posterAlt: "In-engine still from Honey Fungus. A glossy, many-coloured body lies curled among thick white fungal threads on a red ground, beside a white glyph."
   title: Honey Fungus, VR teaser
+  autoplay: true
 credits:
   - { role: Writer and director, name: Jonah King }
   - { role: Producer, name: "Alex Darby, The Hybrid Studio" }
