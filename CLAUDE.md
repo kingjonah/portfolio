@@ -42,7 +42,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Feed entry: one 3:2 media item linking to the project page, then two columns: title and years; medium and one line
 - One page per project with all its parts as anchored sections. Parts never get their own pages
 - Project pages use shared modules on one 12-column grid and one spacing scale. No module exists for one project only
-- Jonah, checkpoint 2 (overrides brief 6.2): everything on a project page sits in the same middle eight columns as the home feed; only an ultra-wide lead image runs edge to edge. Every part runs in one order: header, media, then text left with details right. Project titles are large
+- Jonah, checkpoint 2 (overrides brief 6.2): everything on a project page sits in the same middle eight columns as the home feed; only an ultra-wide lead image runs edge to edge. Every part runs in one order: header, media, then text left with details right. Titles (Jonah, 29 November 2026, replacing the large titles of checkpoint 2): project, part and feed titles follow the live site, in capitals at regular weight, 14pt with 0.03em letter-spacing. The favicon is the live site's own `.ico`
 - About (home, `#about`): follows the live Profile page, links then bio with headshot, inside the feed column. No CV list, no press excerpts
 - No carousels, slideshows, autoplay, custom cursors, pop-ups, or decorative animation
 

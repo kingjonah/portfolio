@@ -27,8 +27,8 @@
   --font: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
   --size: 0.9375rem; /* 15px */
   --size-read: 1.0625rem; /* 17px, long reading text only */
-  --size-title: clamp(2.5rem, 6vw, 5rem); /* project titles */
-  --size-part: clamp(1.375rem, 2.2vw, 1.875rem); /* part titles */
+  --size-title: 1.1667rem; /* 14pt: project and part titles, set in capitals as on the live site */
+  --caps: 0.03em; /* letter-spacing for capitals */
   --leading: 1.25;
   --w: 430;
   --w-bold: 620;
@@ -130,9 +130,10 @@ main { padding-top: calc(var(--header-h) + var(--s2)); }
 /* Shared small elements */
 .label-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); color: var(--text-2); }
 .rule { border-top: 1px solid var(--rule); padding-top: var(--s1); }
-.title { margin-top: var(--s2); font-size: var(--size-title); line-height: 0.95; letter-spacing: -0.02em; font-weight: var(--w-bold); text-wrap: balance; }
-.part-title { margin-top: var(--s2); font-size: var(--size-part); line-height: 1.05; letter-spacing: -0.01em; font-weight: var(--w-bold); text-wrap: balance; }
-.img-grid .part-title { font-size: inherit; line-height: inherit; letter-spacing: 0; }
+/* Titles (Jonah, 29 November 2026): the live site's style. Capitals, regular weight, 14pt, slightly open. */
+.title, .part-title { margin-top: var(--s2); font-size: var(--size-title); line-height: 1.15; letter-spacing: var(--caps); text-transform: uppercase; font-weight: var(--w); text-wrap: balance; }
+.img-grid .part-title { font-size: inherit; line-height: inherit; }
+.feed-text h2 { letter-spacing: var(--caps); text-transform: uppercase; }
 
 .kv { display: grid; grid-template-columns: minmax(5.5em, auto) 1fr; column-gap: var(--s2); row-gap: 0.15em; }
 .kv dt { color: var(--text-2); }
