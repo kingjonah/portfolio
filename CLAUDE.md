@@ -45,6 +45,7 @@ When sources conflict (order of trust: Jonah, CV PDF, Notion Work Descriptions, 
 - Jonah, checkpoint 2 (overrides brief 6.2): everything on a project page sits in the same middle eight columns as the home feed; only an ultra-wide lead image runs edge to edge. Every part runs in one order: header, media, then text left with details right. Titles (Jonah, 29 November 2026, replacing the large titles of checkpoint 2): project, part and feed titles follow the live site, in capitals at regular weight, 14pt with 0.03em letter-spacing. The favicon is the live site's own `.ico`
 - About (home, `#about`): follows the live Profile page, links then bio with headshot, inside the feed column. No CV list, no press excerpts
 - No carousels, slideshows, autoplay, custom cursors, pop-ups, or decorative animation
+- Links (Jonah, 29 November 2026, after brut-clothing.com's behaviour; recreate, never copy their code): main titles (feed titles, header) grow a 1px underline from the centre on hover; underlined links draw their underline in to the centre; small links and incidentals fade colour. 0.25 s ease-in, off with reduced motion. External links open in a new tab. No "Fig." numbers under images; captions only
 
 ## Images and video (brief section 8)
 

@@ -2,7 +2,7 @@
 // Images in the page column, two across by default. Ultra-wide images take the full bleed row;
 // with `lead`, a landscape first image takes the full column.
 import Fig from '../Fig.astro';
-const { images = [], columns = 2, figs = [], lead = false } = Astro.props;
+const { images = [], columns = 2, lead = false } = Astro.props;
 const ratio = (img) => img.src.width / img.src.height;
 const single = images.length === 1;
 const cls = (img, i) => (ratio(img) > 2.2 ? 'span-all' : (single || (lead && i === 0 && ratio(img) >= 1.2)) ? 'span-all' : undefined);
@@ -11,7 +11,7 @@ const small = `(max-width: 800px) 100vw, ${Math.round(66 / columns)}vw`;
 {images.length > 0 && (
   <div class:list={['module', 'img-grid', `n${columns}`]}>
     {images.map((img, i) => (
-      <div class={cls(img, i)}><Fig img={img} n={figs[i]} sizes={cls(img, i) ? '(max-width: 800px) 100vw, 66vw' : small} /></div>
+      <div class={cls(img, i)}><Fig img={img} sizes={cls(img, i) ? '(max-width: 800px) 100vw, 66vw' : small} /></div>
     ))}
   </div>
 )}

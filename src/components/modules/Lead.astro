@@ -2,8 +2,8 @@
 // Module 2. A still or click-to-play video across the page column, uncropped.
 import Fig from '../Fig.astro';
 import VideoFacade from '../VideoFacade.astro';
-const { img, video, n, eager = true } = Astro.props;
+const { img, video, eager = true } = Astro.props;
 ---
 <div class="module">
-  {video ? <VideoFacade video={video} /> : <Fig img={img} n={n} eager={eager} sizes="(max-width: 800px) 100vw, 66vw" />}
+  {video ? <VideoFacade video={video} /> : <Fig img={img} eager={eager} sizes="(max-width: 800px) 100vw, 66vw" />}
 </div>

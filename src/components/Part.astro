@@ -18,14 +18,13 @@ const defaults = { work: 'object', exhibition: 'exhibition', text: 'text', talk:
 const layout = d.layout ?? defaults[d.type];
 const typeLabel = { work: 'Work', exhibition: 'Exhibition', text: 'Text', talk: 'Talk', commission: 'Commission', edition: 'Edition' }[d.type];
 const meta = d.metaLine ?? [d.year ? String(d.year) : d.dates, d.venue ?? d.medium?.split('. ')[0] ?? d.publication ?? d.event, typeLabel];
-const figs = d.images.map((_, i) => `${index}.${i + 1}`);
 ---
 <section class="part" aria-labelledby={part.slug}>
   <SectionHeader id={part.slug} title={d.title} meta={meta} />
 
   {d.video && <Lead video={d.video} />}
-  <ImageGrid images={d.images} figs={figs} columns={d.columns ?? 2} lead={!d.video} />
-  {layout === 'catalogue' && <CatalogueGrid items={d.items} columns={d.columns} figs={d.items.map((_, i) => `${index}.${i + 1}`)} />}
+  <ImageGrid images={d.images} columns={d.columns ?? 2} lead={!d.video} />
+  {layout === 'catalogue' && <CatalogueGrid items={d.items} columns={d.columns} />}
 
   <TextSpread>
     <Content />

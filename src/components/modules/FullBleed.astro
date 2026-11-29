@@ -1,6 +1,6 @@
 ---
 // Module 8. Edge to edge, for ultra-wide works only.
 import Fig from '../Fig.astro';
-const { img, n, eager = false } = Astro.props;
+const { img, eager = false } = Astro.props;
 ---
-<div class="module bleed"><Fig img={img} n={n} eager={eager} sizes="100vw" /></div>
+<div class="module bleed"><Fig img={img} eager={eager} sizes="100vw" /></div>

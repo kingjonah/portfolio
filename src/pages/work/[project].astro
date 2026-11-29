@@ -52,7 +52,7 @@ const nav = parts.flatMap((p) =>
   <div class="page">
     <TitleBlock title={d.title} years={years(d)} medium={d.medium} />
 
-    {d.video ? <Lead video={d.video} /> : d.lead && (wide ? <FullBleed img={d.lead} n="0.1" eager /> : <Lead img={d.lead} n="0.1" />)}
+    {d.video ? <Lead video={d.video} /> : d.lead && (wide ? <FullBleed img={d.lead} eager /> : <Lead img={d.lead} />)}
 
     <TextSpread>
       <Content />
@@ -71,7 +71,7 @@ const nav = parts.flatMap((p) =>
       </nav>
     )}
 
-    <ImageGrid images={d.images} figs={d.images.map((_, i) => `0.${i + 2}`)} columns={2} />
+    <ImageGrid images={d.images} columns={2} />
 
     {parts.map((p, i) => <Part part={p} index={i + 1} />)}
 

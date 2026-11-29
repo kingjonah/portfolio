@@ -55,6 +55,11 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
         });
       }
 
+      // External links open in a new tab (Jonah, 29 November 2026).
+      document.querySelectorAll<HTMLAnchorElement>('a[href^="http"]').forEach((a) => {
+        if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; }
+      });
+
       // Video facade: the Vimeo player loads only on click, with do-not-track.
       document.querySelectorAll<HTMLElement>('.facade-wrap').forEach((w) => {
         w.querySelector('button')?.addEventListener('click', () => {
