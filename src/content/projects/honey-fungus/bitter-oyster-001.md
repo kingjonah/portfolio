@@ -7,7 +7,7 @@ layout: object
 order: 3
 medium: Resin and Plexiglass
 notes:
-  - { label: Made with, lines: ["Sue Huang"] }
+  - { label: In collaboration with, lines: ["Sue Huang"] }
   - { label: Supported by, lines: ["The Arts Council of Ireland / An Chomhairle Ealaíon"] }
   - { label: Exhibited, lines: [{ text: "Speech Sounds, VISUAL, Carlow, 2022", url: "https://visualcarlow.ie/whats-on/speech-sounds-2" }] }
 images:

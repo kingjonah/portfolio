@@ -7,7 +7,7 @@ layout: object
 order: 5
 medium: Live motion capture avatar performance
 notes:
-  - { label: Made with, lines: ["Sue Huang"] }
+  - { label: In collaboration with, lines: ["Sue Huang"] }
   - { label: Text, lines: ["Generated in part by an AI system trained on historic ecological writing and erotica found online"] }
   - { label: Supported by, lines: ["NEW INC, New Museum", "Science Sandbox, Simons Foundation"] }
 images:
