@@ -5,7 +5,7 @@ yearStart: 2023
 status: earlier
 order: 4
 medium: Geolocated augmented reality
-oneLine: An AR work made on Itaparica, Brazil, in which 3D scans of things found on the island float across the landscape through a phone.
+oneLine: "A site-specific augmented reality project that invites the audience to experience the landscape of Itaparica as an extended technological and biological body."
 feedImage:
   src: ../../../assets/projects/hybrid-drift/hybrid-drift-01.jpg
   alt: "Glossy red, yellow and green blob-like forms, linked by thin tubes, float in the sky above a path lined with tropical plants and a leaning power pole."

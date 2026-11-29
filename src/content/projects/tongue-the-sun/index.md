@@ -5,7 +5,7 @@ yearStart: 2020
 status: earlier
 order: 3
 medium: Web project, digital sculpture, avatar essay
-oneLine: An online work, an interactive digital sculpture and a live avatar essay reading, about the materiality of the body's ecosystem.
+oneLine: "Drawing attention to the materiality of our body's ecosystem through an online web project."
 feedImage:
   src: ../../../assets/projects/tongue-the-sun/tts-website.jpg
   alt: "A browser window showing a white, ribbed digital sculpture with three amber spheres set into it, floating in front of a blurred forest."

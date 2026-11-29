@@ -5,7 +5,7 @@ yearStart: 2022
 status: current
 order: 1
 medium: Video, sculpture, web and installation
-oneLine: Films, sculptures and a wall timeline made with two retired Californian golfers playing an endless round in the Mojave Desert.
+oneLine: "Reimagining the Western genre through the lens of colonial expansion and climate change."
 feedImage:
   src: ../../../assets/projects/leisure-sports/htwww-rockford-projection.jpg
   alt: A dark museum gallery with a wall-wide projection of two golfers among desert boulders, a visitor in silhouette and a lit plinth in front of it.

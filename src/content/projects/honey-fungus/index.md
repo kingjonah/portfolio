@@ -5,7 +5,7 @@ yearStart: 2025
 status: current
 order: 2
 medium: VR film, installation, print, sculpture
-oneLine: A VR film that places the viewer underground inside a mycelial network, where the body comes apart and joins it.
+oneLine: "Dissolve into a sentient fungal network in this sci-fi VR journey of ecological intimacy."
 feedImage:
   src: ../../../assets/projects/honey-fungus/honey-fungus-still-05.jpg
   alt: "In-engine still from Honey Fungus. A glossy, many-coloured body lies curled among thick white fungal threads on a red ground, beside a white glyph."

@@ -5,7 +5,7 @@ yearStart: 2019
 status: earlier
 order: 2
 medium: Four-channel video installation, live performance
-oneLine: A four-channel video exhibition and theatre work made under the name of Ira Dean, a fictional video artist who disappeared on a voyage to the North Atlantic Garbage Patch.
+oneLine: "A four-channel video exhibition and theatrical work created under the guise of Ira Dean, a fictional video artist."
 feedImage:
   src: ../../../assets/projects/bodies-of-water/bow-swimmer.jpg
   alt: "A swimmer in a red swimsuit floats on their back in dark green water, seen from above, a burst of white spray around their head and arms."

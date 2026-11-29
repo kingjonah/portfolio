@@ -6,7 +6,7 @@ yearEnd: 2014
 status: earlier
 order: 8
 medium: Durational intervention, documentation, text
-oneLine: Two interventions with actors as security guards. In the second, a gallery in Belfast slowly filled with them over the three hours of an opening.
+oneLine: "Durational interventions with actors dressed as security guards, in Dublin and Belfast."
 feedImage:
   src: ../../../assets/projects/nothing-happens/nh-group.jpg
   alt: "Four people dressed as security guards, in dark jumpers and stab vests, stand with arms folded or hands clasped in a white gallery while visitors pass behind them."

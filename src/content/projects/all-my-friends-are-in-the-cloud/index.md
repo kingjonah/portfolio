@@ -6,7 +6,7 @@ ongoing: true
 status: current
 order: 3
 medium: Video sculpture, participatory installation
-oneLine: Video sculptures built from 3D scans of people embracing, each embrace rising up a column of screens and dissolving as it goes.
+oneLine: "A series of video sculptures focused on intimacy and ephemerality within digital ecosystems."
 feedImage:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-harvest-gyre-scanner.jpg
   alt: Two people hug inside a circular scanning booth of upright light strips while a man watches from outside.

@@ -5,7 +5,7 @@ yearStart: 2016
 status: earlier
 order: 1
 medium: Two-channel video installation
-oneLine: A two-channel video installation imagining human consciousness moved into digital technology, and the rare earth metals it is made from.
+oneLine: "An immersive video installation envisioning a world where human consciousness has transferred into digital technology."
 feedImage:
   src: ../../../assets/projects/upper-sea/upper-sea-01.jpg
   alt: A person sits in a small boat at dusk beside a tall pyramid of white light tubes, its reflection broken up on the dark water.

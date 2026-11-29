@@ -6,7 +6,7 @@ yearEnd: 2012
 status: earlier
 order: 9
 medium: Single-channel HD video, posters, costume
-oneLine: A short film set in a near future where one corporation owns all the drinking water, and a young journalist goes undercover among the water diviners.
+oneLine: "A short film set in the not so distant future, when all access to clean drinking water is controlled by one corporation."
 feedImage:
   src: ../../../assets/projects/the-dowsers/dowsers-church.jpg
   alt: "Two figures in hooded, sequinned silver suits kneel facing each other in a chapel-like room lit violet, between two tall patterned screens."

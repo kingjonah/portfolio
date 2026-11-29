@@ -5,7 +5,7 @@ yearStart: 2017
 status: earlier
 order: 6
 medium: Looping video, portrait orientation
-oneLine: "A looping, portrait-orientation video of acrobats holding each other to failure."
+oneLine: "A looping video in portrait orientation, in which pairs of acrobats hold each other to failure."
 feedImage:
   src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-wide.jpg
   alt: "A man hangs upside down from the top of the frame, gripping the raised hands of a second man below, who looks straight up at him. White background."

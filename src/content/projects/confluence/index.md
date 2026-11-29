@@ -5,7 +5,7 @@ yearStart: 2014
 status: earlier
 order: 5
 medium: Dance film
-oneLine: A dance film made with students in Varanasi, choreographed from a set of physical constraints the performers wrote themselves.
+oneLine: "A collaboratively generated dance film, made as part of the NIRMAN residency programme in Varanasi, India."
 feedImage:
   src: ../../../assets/projects/confluence/confluence-01.jpg
   alt: "A group of students in cream shirts and dark trousers stand and crouch on a sandy riverbank below a mound with a single tree."
