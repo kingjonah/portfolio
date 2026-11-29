@@ -1,6 +1,6 @@
 ---
-// Jonah King left; Works, Writing, About right (Jonah, 29 November 2026: Works replaces Press).
-// Works is the home feed. The current section carries aria-current and a fixed underline.
+// Jonah King left; Projects, Writing, About right (Jonah, 29 November 2026: Projects, first called Works, replaces Press).
+// Projects is the home feed. The current section carries aria-current and a fixed underline.
 const path = Astro.url.pathname;
 const home = path === '/';
 const section = home || path.startsWith('/work/') ? 'works' : path.startsWith('/writing-and-talks') ? 'writing' : null;
@@ -9,7 +9,7 @@ const current = (s: string) => (section === s ? 'page' : undefined);
 <header class="site-header">
   <a href="/">Jonah King</a>
   <nav aria-label="Main">
-    <a href="/" aria-current={current('works')}>Works</a>
+    <a href="/" aria-current={current('works')}>Projects</a>
     <a href="/writing-and-talks/" aria-current={current('writing')}>Writing</a>
     <a href={home ? '#about' : '/#about'}>About</a>
   </nav>
