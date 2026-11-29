@@ -58,7 +58,7 @@ const nav = parts.flatMap((p) =>
       <Content />
       <Fragment slot="side">
         {d.tombstone && <Tombstone d={d.tombstone} />}
-        <Notes credits={d.credits} support={d.support} links={d.links} />
+        <Notes credits={d.credits} support={d.support} links={d.links} buttons />
       </Fragment>
     </TextSpread>
 

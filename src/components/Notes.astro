@@ -5,12 +5,16 @@ interface Props {
   credits?: { role: string; name: string }[];
   support?: string[];
   links?: { label: string; url: string }[];
+  // Project-level links (Project website, Festival deck) show as outlined buttons.
+  buttons?: boolean;
 }
-const { notes = [], credits = [], support = [], links = [] } = Astro.props;
+const { notes = [], credits = [], support = [], links = [], buttons = false } = Astro.props;
 ---
 <div class="notes">
   {notes.map((n) => (<div><h4>{n.label}</h4>{n.lines.map((l) => <p>{typeof l === 'string' ? l : <a class="link" href={l.url}>{l.text}</a>}</p>)}</div>))}
   {credits.length > 0 && (<div><h4>Credits</h4>{credits.map((c) => <p>{c.role}: {c.name}</p>)}</div>)}
   {support.length > 0 && (<div><h4>Supported by</h4>{support.map((s) => <p>{s}</p>)}</div>)}
-  {links.length > 0 && (<div><h4>Links</h4>{links.map((l) => <p><a class="link" href={l.url}>{l.label}</a></p>)}</div>)}
+  {links.length > 0 && (buttons
+    ? <div><h4>Links</h4><p class="btns">{links.map((l) => <a class="btn" href={l.url}>{l.label}</a>)}</p></div>
+    : <div><h4>Links</h4>{links.map((l) => <p><a class="link" href={l.url}>{l.label}</a></p>)}</div>)}
 </div>

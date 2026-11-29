@@ -158,6 +158,12 @@ figcaption { margin-top: var(--s1); color: var(--text-2); font-size: 0.75rem; li
 
 .notes > * + * { margin-top: var(--s2); }
 .notes h4 { color: var(--text-2); }
+/* Project-level links (Jonah, 29 November 2026): plain outlined buttons. No radius, no shadow,
+   no animation; hover is a colour change only; keyboard focus gets a clear outline. */
+.btns { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); }
+.btn { display: inline-block; padding: 0.35em 0.8em; border: 1px solid var(--text-2); color: var(--text); text-decoration: none; }
+.btn:hover { border-color: #fff; color: #fff; }
+.btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-color: #fff; color: #fff; }
 
 /* Modules: the gap between any two is the same everywhere */
 .module { margin-top: var(--s4); }
@@ -202,6 +208,10 @@ figcaption { margin-top: var(--s1); color: var(--text-2); font-size: 0.75rem; li
 
 /* About: same column as the feed */
 .about { padding-top: var(--s4); border-top: 1px solid var(--rule); }
+/* The About link lands with the divider just behind the fixed header and the first line about
+   7.5% down the screen, never under the header (Jonah, 29 November 2026). Cancels the html
+   scroll-padding for this one target. */
+#about { scroll-margin-top: calc(max(7.5vh, var(--header-h) + 0.75rem) - var(--s4) - var(--header-h) - var(--s2)); }
 .about-links .gap { margin-top: 1em; }
 .about-bio { margin-top: var(--s3); }
 @media (max-width: 800px) { .about-bio figure { max-width: 60%; } }
