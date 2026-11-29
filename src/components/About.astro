@@ -7,6 +7,9 @@ import headshot from '../assets/site/jonah-king-headshot.jpg';
 import { bio as paras, membership } from '../data/site';
 const cv = 'https://docs.google.com/document/d/1kmMw49Joe0nMJF4oJ90AmN2uthbEEDrCtHDVPB7Prxw/edit?tab=t.0';
 const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0-K6T9ZAwFWYA/edit?tab=t.0';
+// The live site's headshot file, as Jonah asked (29 November 2026). It is hosted by Cargo, so it
+// must move to this site before Cargo is cancelled.
+const headshotFile = 'https://freight.cargo.site/t/original/i/5fab8957d009600d2060d052e86b1848b69a1f7127fe872f553b4dfc6a8a482a/JonahKing_Headshot_02.jpg';
 ---
 <section class="about" id="about" aria-labelledby="about-h">
   <h2 id="about-h" class="vh">About</h2>
@@ -19,7 +22,7 @@ const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0
     <p>Current Fellow: <a class="link" href="https://www.onx.studio/">Onassis ONX</a></p>
     <p class="gap">Co-Director: <a class="link" href="https://syntheticnarratives.com/">Synthetic Narratives</a></p>
     <p class="gap" id="cv">
-      <a class="link" href={cv}><i>Full CV</i></a>{' / '}<a class="link" href={bio}><i>Bio</i></a>{' / '}<a class="link" href={headshot.src}><i>Headshot</i></a>
+      <a class="link" href={cv}><i>Full CV</i></a>{' / '}<a class="link" href={bio}><i>Bio</i></a>{' / '}<a class="link" href={headshotFile}><i>Headshot</i></a>
     </p>
   </div>
   <div class="split about-bio">
@@ -38,6 +41,7 @@ const bio = 'https://docs.google.com/document/d/1ZYLxYQBomv1c_EofF3I9eTpAZuhkjT0
         loading="lazy"
         decoding="async"
       />
+      <figcaption>Photo by Camila Galaz</figcaption>
     </figure>
   </div>
 </section>

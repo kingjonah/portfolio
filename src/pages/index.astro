@@ -8,11 +8,6 @@ const projects = await getProjects();
 <Base description="Jonah King is an Irish artist working in VR, installation, sculpture and film.">
   <div class="wrap grid">
     <div class="centre">
-      <!-- DRAFT statement lines: Jonah approves or rewrites (SITE-BRIEF.md 6.1) -->
-      <p class="statement">
-        Artist working in VR, installation, sculpture and film.<br />
-        Brooklyn and Dublin
-      </p>
       {projects.map((p, i) => <FeedItem project={p} first={i === 0} />)}
       <About />
     </div>
