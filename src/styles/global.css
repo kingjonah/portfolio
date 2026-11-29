@@ -139,8 +139,8 @@ main { padding-top: calc(var(--header-h) + var(--s2)); }
 /* Titles (Jonah, 29 November 2026): the live site's style. Capitals, regular weight, 14pt, slightly open. */
 .title, .part-title { margin-top: var(--s2); font-size: var(--size-title); line-height: 1.15; letter-spacing: var(--caps); text-transform: uppercase; font-weight: var(--w); text-wrap: balance; }
 .img-grid .part-title { font-size: inherit; line-height: inherit; }
-.title-block .title { margin-top: 0; }
-.title-block .label-row { margin-top: var(--s1); }
+.title-block .title, .section-header .part-title { margin-top: 0; }
+.title-block .label-row, .section-header .label-row { margin-top: var(--s1); }
 .feed-text h2 { letter-spacing: var(--caps); text-transform: uppercase; }
 
 .kv { display: grid; grid-template-columns: minmax(5.5em, auto) 1fr; column-gap: var(--s2); row-gap: 0.15em; }
