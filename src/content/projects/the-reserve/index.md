@@ -19,7 +19,7 @@ tombstone:
   medium: Single-channel HD video
   duration: 5 min
 history:
-  - { year: 2015, type: exhibition, title: "In Response, Repetition and Difference", venue: The Jewish Museum, city: New York, curator: Chris Gartrell }
+  - { year: 2015, type: exhibition, title: "In Response, Repetition and Difference", venue: The Jewish Museum, city: New York, curator: Chris Gartrell, url: "https://in-response.org/2015" }
 images:
   - src: ../../../assets/projects/the-reserve/reserve-01.jpg
     alt: "Black and white. A young woman with short fair hair and a heavy scarf looks down and to one side."

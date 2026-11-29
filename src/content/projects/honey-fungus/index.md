@@ -42,11 +42,10 @@ history:
   - { year: 2025, type: festival, title: "Maryland Film Festival", city: "Baltimore", url: "https://snfparkway.org/mdff-2025/lineup/" }
   - { year: 2025, type: festival, title: "VR FEST MX", city: "Mexico" }
   - { year: 2025, type: festival, title: "Open World Animation Festival", city: "Pennsylvania" }
-  - { year: 2025, type: festival, title: "Digital Arts Zurich, finalist" }
-  - { year: 2025, type: screening, title: "Screening", venue: "Museum of the Moving Image", city: "New York" }
+  - { year: 2025, type: festival, title: "Digital Arts Zurich, finalist", url: "https://www.da-z.net/da-z-digital-arts-zurich-award" }
   - { year: 2025, type: exhibition, title: "Serendipitous Inspirations: Resonating Creative Frequency", venue: "National Taiwan Museum of Fine Arts", city: "Taichung", curator: "Ellen Kuo" }
   - { year: 2025, type: exhibition, title: "DEMO STORE", venue: "New Museum", city: "New York", url: "https://www.newmuseum.org/event/demo2025/" }
-  - { year: 2025, type: exhibition, title: "Neuromantics" }
+  - { year: 2025, type: exhibition, title: "Neuromantics", url: "https://uaad.art/program-item.html?slug=neuromantics" }
   - { year: 2025, type: exhibition, title: "Miami Art Tech Summit", city: "Miami" }
   - { year: 2026, type: festival, title: "Sunrise Film Festival, nominee, Best Immersive Project", url: "https://sunrisefilmfestival2026.eventive.org/films/6a14694a2bb6e437a3197804" }
   - { year: 2026, type: festival, title: "FIVARS", url: "https://fivars.net/stories/official-selections-2026/honey-fungus/" }
@@ -56,9 +55,9 @@ history:
   - { year: 2026, type: festival, title: "AVANCA", url: "https://www.avanca.com/?q=pt/node/418" }
   - { year: 2026, type: festival, title: "Bolton International Film Festival", url: "https://boltonfilmfestival.filmchief.com/shop/tickets?f=29836&v=2318" }
   - { year: 2026, type: festival, title: "New Media Film Festival", city: "Los Angeles", url: "https://www.newmediafilmfestival.com/honey-fungus/" }
-  - { year: 2026, type: festival, title: "SHAPESHIFT" }
+  - { year: 2026, type: festival, title: "SHAPESHIFT", url: "https://shapeshiftfestival.com/schedule?date=all+dates&activity=screenings&screening=immersive-%26-interactive-%E2%80%94-vr-block" }
   - { year: 2026, type: festival, title: "Poppy Jasper International Film Festival", city: "California" }
-  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup (work in progress)", venue: "Navy Pier", city: "Chicago", url: "https://hesseflatow.com/artists/39-jonah-king/" }
+  - { year: 2024, type: exhibition, title: "HESSE FLATOW at EXPO Chicago, with Kirsten Deirup (work in progress)", venue: "Navy Pier", city: "Chicago", url: "https://hesseflatow.com/art-fairs/" }
   - { year: 2024, type: exhibition, title: "GUI/GOOEY (work in progress)", venue: "Plexus Projects", city: "Brooklyn", url: "https://www.plexusprojects.org/programming/gui-gooey-2" }
   - { year: 2024, type: exhibition, title: "All Power On Earth Comes From The Sun (work in progress)", venue: "Bolivar Art Gallery", city: "Lexington", url: "https://www.solarpunksurf.club/page/all-power-on-earth" }
   - { year: 2023, type: festival, title: "MYCO Film Festival (work in progress)", url: "https://www.newyorkmyc.org/myco-film-festival/" }
