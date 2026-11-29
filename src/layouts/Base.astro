@@ -55,6 +55,23 @@ const fullTitle = title ? `${title} | Jonah King` : 'Jonah King';
         });
       }
 
+      // Header state on the home page: About is current while the About section fills the
+      // lower part of the screen, Works otherwise.
+      const aboutEl = document.getElementById('about');
+      const nav = document.querySelectorAll<HTMLAnchorElement>('.site-header nav a');
+      const worksLink = [...nav].find((a) => a.getAttribute('href') === '/');
+      const aboutLink = [...nav].find((a) => a.getAttribute('href')?.endsWith('#about'));
+      if (aboutEl && worksLink && aboutLink) {
+        const mark = () => {
+          const inAbout = aboutEl.getBoundingClientRect().top < innerHeight / 2;
+          (inAbout ? aboutLink : worksLink).setAttribute('aria-current', 'page');
+          (inAbout ? worksLink : aboutLink).removeAttribute('aria-current');
+        };
+        addEventListener('scroll', mark, { passive: true });
+        addEventListener('resize', mark);
+        mark();
+      }
+
       // External links open in a new tab (Jonah, 29 November 2026).
       document.querySelectorAll<HTMLAnchorElement>('a[href^="http"]').forEach((a) => {
         if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; }
