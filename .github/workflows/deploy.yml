@@ -1,0 +1,64 @@
+# Builds the site on GitHub and hands the finished pages to Cloudflare Pages.
+# GitHub does the build (image processing can run past Cloudflare's 20-minute build limit);
+# Cloudflare only serves the result. Runs on every push to main, or by hand from the Actions tab.
+#
+# Needs two repository secrets (Settings > Secrets and variables > Actions), added by Jonah:
+#   CLOUDFLARE_API_TOKEN   a token with the "Cloudflare Pages: Edit" permission
+#   CLOUDFLARE_ACCOUNT_ID  the account ID shown in the Cloudflare dashboard
+#
+# This is the staging build: drafts are included and every page carries noindex (Base.astro).
+# At launch, the build step gets PUBLIC_LIVE: "true" (drafts out, noindex off): only with Jonah's yes.
+# It publishes to the project's pages.dev address only. jonahking.com is not touched.
+
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      # Keep Astro's processed images between runs, so only new or changed images are redone.
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/.astro
+          key: astro-images-${{ hashFiles('src/assets/**', 'src/content/**') }}
+          restore-keys: astro-images-
+
+      - run: npm run build
+
+      # Creates the Pages project on the first run; on later runs it already exists, which is fine.
+      - name: Create the Cloudflare Pages project (first run only)
+        continue-on-error: true
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create jonahking --production-branch=main
+
+      - name: Upload to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=jonahking --branch=main

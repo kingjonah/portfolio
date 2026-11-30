@@ -48,7 +48,20 @@ const nav = parts.flatMap((p) =>
     : [{ href: `#${p.slug}`, label: p.data.title }],
 );
 ---
-<Base title={d.title} description={d.oneLine}>
+<Base
+  title={d.title}
+  description={d.oneLine}
+  image={d.feedImage?.src ?? d.lead?.src ?? d.video?.poster}
+  imageAlt={d.feedImage?.alt ?? d.lead?.alt ?? d.video?.posterAlt}
+  schema={{
+    '@type': 'CreativeWork',
+    name: d.title,
+    description: d.oneLine,
+    artMedium: d.medium,
+    dateCreated: String(d.yearEnd ?? d.yearStart),
+    creator: { '@id': 'https://jonahking.com/#jonah-king' },
+  }}
+>
   <div class="page">
     <TitleBlock title={d.title} years={years(d)} medium={d.medium} />
 
