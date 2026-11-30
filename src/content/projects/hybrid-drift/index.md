@@ -23,6 +23,8 @@ support:
 history:
   - { year: 2023, type: award, title: "Sacatar Fellowship, Instituto Sacatar, Itaparica, Brazil" }
   - { year: 2023, type: award, title: "Agility Award, Arts Council of Ireland" }
+# Held back (Jonah, 29 November 2026) until he has more details and images. Remove to show it again.
+hold: true
 draft: true
 ---
 

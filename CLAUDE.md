@@ -15,6 +15,7 @@ Current state: phases 0 to 3 signed off (27 November 2026). Phase 4 built, waiti
 - Build past a checkpoint (brief section 15) without his sign-off
 
 - Publish or show Bitter Oysters. Jonah is holding it back (27 November 2026): `hold: true` in its `index.md` keeps it out of the feed and the build until he says otherwise
+- Publish or show Hybrid Drift. Held back (29 November 2026) until Jonah has more details and images; same `hold: true` switch
 
 ## Voice rules (brief section 9.1)
 
