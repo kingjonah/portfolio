@@ -11,6 +11,9 @@ feedImage:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/uncrossed-01.jpg
   alt: An older man with a grey beard and glasses is held from behind in a close embrace, his eyes lowered, against a pale lilac background.
 feedPosition: centre
+feedLoop:
+  mp4: /loops/all-my-friends-are-in-the-cloud.mp4
+  webm: /loops/all-my-friends-are-in-the-cloud.webm
 lead:
   src: ../../../assets/projects/all-my-friends-are-in-the-cloud/amfaitc-imma.jpg
   alt: A tall, narrow column of four stacked screens leans against a white gallery wall. Each screen shows two people embracing, their image breaking into fragments towards the top.
