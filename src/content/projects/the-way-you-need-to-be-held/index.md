@@ -6,6 +6,9 @@ status: earlier
 order: 6
 medium: Looping video, portrait orientation
 oneLine: "A looping video in portrait orientation, in which pairs of acrobats hold each other to failure."
+feedLoop:
+  mp4: /loops/the-way-you-need-to-be-held.mp4
+  webm: /loops/the-way-you-need-to-be-held.webm
 feedImage:
   src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-wide.jpg
   alt: "A man hangs upside down from the top of the frame, gripping the raised hands of a second man below, who looks straight up at him. White background."

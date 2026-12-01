@@ -6,6 +6,9 @@ status: earlier
 order: 2
 medium: Four-channel video installation, live performance
 oneLine: "A four-channel video exhibition and theatrical work created under the guise of Ira Dean, a fictional video artist."
+feedLoop:
+  mp4: /loops/bodies-of-water.mp4
+  webm: /loops/bodies-of-water.webm
 feedImage:
   src: ../../../assets/projects/bodies-of-water/bow-swimmer.jpg
   alt: "A swimmer in a red swimsuit floats on their back in dark green water, seen from above, a burst of white spray around their head and arms."

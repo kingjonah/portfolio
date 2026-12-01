@@ -7,6 +7,9 @@ status: earlier
 order: 9
 medium: Single-channel HD video, posters, costume
 oneLine: "A short film set in the not so distant future, when all access to clean drinking water is controlled by one corporation."
+feedLoop:
+  mp4: /loops/the-dowsers.mp4
+  webm: /loops/the-dowsers.webm
 feedImage:
   src: ../../../assets/projects/the-dowsers/dowsers-church.jpg
   alt: "Two figures in hooded, sequinned silver suits kneel facing each other in a chapel-like room lit violet, between two tall patterned screens."

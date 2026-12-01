@@ -6,6 +6,9 @@ status: earlier
 order: 5
 medium: Dance film
 oneLine: "A collaboratively generated dance film, made as part of the NIRMAN residency programme in Varanasi, India."
+feedLoop:
+  mp4: /loops/confluence.mp4
+  webm: /loops/confluence.webm
 feedImage:
   src: ../../../assets/projects/confluence/confluence-01.jpg
   alt: "A group of students in cream shirts and dark trousers stand and crouch on a sandy riverbank below a mound with a single tree."

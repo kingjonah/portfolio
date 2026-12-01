@@ -6,6 +6,9 @@ status: earlier
 order: 7
 medium: Single-channel HD video
 oneLine: "A short film commissioned for In Response, Repetition and Difference at The Jewish Museum, New York."
+feedLoop:
+  mp4: /loops/the-reserve.mp4
+  webm: /loops/the-reserve.webm
 feedImage:
   src: ../../../assets/projects/the-reserve/reserve-02.jpg
   alt: Black and white. Fallen trunks lie across still water in a flooded birch wood.

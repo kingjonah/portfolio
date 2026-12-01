@@ -6,6 +6,9 @@ status: current
 order: 1
 medium: Video, sculpture, web and installation
 oneLine: "Reimagining the Western genre through the lens of colonial expansion and climate change."
+feedLoop:
+  mp4: /loops/leisure-sports.mp4
+  webm: /loops/leisure-sports.webm
 feedImage:
   src: ../../../assets/projects/leisure-sports/htwww-rockford-projection.jpg
   alt: A dark museum gallery with a wall-wide projection of two golfers among desert boulders, a visitor in silhouette and a lit plinth in front of it.
