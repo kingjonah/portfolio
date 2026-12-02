@@ -163,6 +163,11 @@ Still open:
 16. **Location line.** The CV header says New York City; the brief's drafts say Brooklyn and Dublin.
 17. **Rockford photographs:** who took them, and are larger files available?
 18. **Pronouns** for third-person copy (the live meta description says "his"; the old bio says "they").
+19. **Immersion Is Unity duration:** 8 min 11 s (shown on the site) or 3 min 16 s (an older note)?
+20. **Honey Fungus installation photos:** are the two installation views captioned "SXSW XR Competition, Austin, Texas, 2025" from SXSW?
+21. **The Way You Need To Be Held:** duration of the looping video.
+
+The "to confirm" notes for these, and for questions 4 and 8, were taken out of the site copy on 2 December 2026 (Jonah asked); the site shows the first value until he answers.
 
 ## 5. Proposed structure for sign-off
 

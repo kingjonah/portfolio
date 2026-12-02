@@ -19,7 +19,7 @@ lead:
   kind: still
 tombstone:
   year: 2017
-  medium: "Looping video, portrait orientation (duration to confirm)"
+  medium: "Looping video, portrait orientation"
 images:
   - src: ../../../assets/projects/the-way-you-need-to-be-held/twyntbh-01.jpg
     alt: "A bare-chested man tilts his head back to look up at a woman balanced upside down above him, her hair hanging over his face, their hands locked at his shoulders."

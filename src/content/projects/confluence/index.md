@@ -20,7 +20,7 @@ video:
 tombstone:
   year: 2014
   medium: "Confluence I. Dance film, HD video"
-  duration: "8 min 50 s (Notion says 7 min 50 s; to confirm)"
+  duration: "8 min 50 s"
 credits:
   - { role: Original score, name: Sharon Phelan }
   - { role: Choreography workshops, name: "Julia Metzger-Traber, Davide De Lilis" }

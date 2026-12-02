@@ -6,7 +6,7 @@ type: work
 layout: object
 order: 2
 medium: Single-channel HD video
-duration: "8 min 11 s (an older note says 3 min 16 s; to confirm)"
+duration: "8 min 11 s"
 metaLine: ["2011", "Short film", "Work"]
 columns: 2
 notes:

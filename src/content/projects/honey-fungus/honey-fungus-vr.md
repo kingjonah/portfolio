@@ -13,7 +13,7 @@ columns: 2
 images:
   - src: ../../../assets/projects/honey-fungus/visitors-01.jpg
     alt: "A visitor wearing a white VR headset sits in front of large projected images of white threads on red."
-    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025 (to confirm)."
+    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
     kind: installation
   - src: ../../../assets/projects/honey-fungus/honey-fungus-still-05.jpg
     alt: "A glossy, many-coloured body lies curled among thick white fungal threads on a red ground, beside a white glyph."
@@ -33,7 +33,7 @@ images:
     kind: still
   - src: ../../../assets/projects/honey-fungus/visitors-02.jpg
     alt: "Two visitors in VR headsets, one seated and holding a controller, in a room lit pink by projections from the work."
-    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025 (to confirm)."
+    caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
     kind: installation
 draft: true
 ---

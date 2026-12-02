@@ -7,7 +7,7 @@ layout: film
 order: 3
 medium: Music video for Arto Lindsay
 duration: 4 min 6 s
-metaLine: ["2017 (site says 2018; to confirm)", "Music video", "Commission"]
+metaLine: ["2017", "Music video", "Commission"]
 video:
   vimeoId: "221495011"
   poster: ../../../assets/projects/all-my-friends-are-in-the-cloud/uncrossed-01.jpg
