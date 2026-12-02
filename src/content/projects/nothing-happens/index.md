@@ -7,6 +7,9 @@ status: earlier
 order: 8
 medium: Durational intervention, documentation, text
 oneLine: "Durational interventions with actors dressed as security guards, in Dublin and Belfast."
+feedLoop:
+  mp4: /loops/nothing-happens.mp4
+  webm: /loops/nothing-happens.webm
 feedImage:
   src: ../../../assets/projects/nothing-happens/nh-group.jpg
   alt: "Four people dressed as security guards, in dark jumpers and stab vests, stand with arms folded or hands clasped in a white gallery while visitors pass behind them."

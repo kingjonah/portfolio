@@ -6,6 +6,9 @@ status: earlier
 order: 3
 medium: Web project, digital sculpture, avatar essay
 oneLine: "Drawing attention to the materiality of our body's ecosystem through an online web project."
+feedLoop:
+  mp4: /loops/tongue-the-sun.mp4
+  webm: /loops/tongue-the-sun.webm
 feedImage:
   src: ../../../assets/projects/tongue-the-sun/tts-website.jpg
   alt: "A browser window showing a white, ribbed digital sculpture with three amber spheres set into it, floating in front of a blurred forest."
