@@ -102,7 +102,13 @@ a:hover { color: var(--text-2); }
 .page > *, .part > * { grid-column: 3 / span 8; min-width: 0; }
 .page > .part { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
 .page > .bleed, .part > .bleed { grid-column: 1 / -1; margin-inline: calc(var(--margin) * -1); }
-.bleed figcaption { padding-inline: var(--margin); }
+/* The caption follows its image (Jonah, 2 December 2026). The figure shrinks to the image's width
+   and centres with it, so the caption starts at the image's left edge. When the image fills the
+   screen, the caption keeps the page margin; in between it eases from one to the other.
+   --w is the image's own width, set by FullBleed.astro. */
+.bleed { container-type: inline-size; }
+.bleed figure { width: fit-content; max-width: 100%; margin-inline: auto; }
+.bleed figcaption { contain: inline-size; padding-inline: clamp(0px, var(--margin) - (100cqw - var(--w, 100cqw)) / 2, var(--margin)); }
 /* A bleed image narrower than the screen sits centred, never stretched (Jonah, 29 November 2026). */
 .bleed img { margin-inline: auto; }
 

@@ -3,4 +3,4 @@
 import Fig from '../Fig.astro';
 const { img, eager = false } = Astro.props;
 ---
-<div class="module bleed"><Fig img={img} eager={eager} sizes="100vw" /></div>
+<div class="module bleed" style={`--w: ${img.src.width}px`}><Fig img={img} eager={eager} sizes="100vw" /></div>
