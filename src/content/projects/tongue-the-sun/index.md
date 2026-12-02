@@ -5,7 +5,7 @@ yearStart: 2020
 status: earlier
 order: 3
 medium: Web project, digital sculpture, avatar essay
-oneLine: "Drawing attention to the materiality of our body's ecosystem through an online web project."
+oneLine: "Drawing attention to the materiality of our body's ecosystem through an online web project and lecture performance."
 feedLoop:
   mp4: /loops/tongue-the-sun.mp4
   webm: /loops/tongue-the-sun.webm
