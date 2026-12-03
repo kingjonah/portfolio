@@ -6,5 +6,5 @@ venue: "Future Bodies Symposium, Virginia Tech"
 url: "https://futurebodies.newmediacaucus.org/"
 related: ["honey-fungus"]
 order: 10
-draft: true
+draft: false
 ---

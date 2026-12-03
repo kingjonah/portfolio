@@ -56,7 +56,7 @@ items:
       alt: "Square print in a white border. Rippling bands of glossy yellow and green forms, against dark purple."
       caption: "Honey Fungus Specimen 009, 2022"
       kind: documentation
-draft: true
+draft: false
 ---
 
 A series of nine digital C-prints, each a single edition, made for Guilty By Association. Each specimen is an inflated body created by training a local AI on a combination of fungal and human bodies. Made in collaboration with Sue Huang.

@@ -48,7 +48,7 @@ images:
     alt: "A film poster in blue and violet. A man in a sequinned hood stares out above the title The Dowsers, with three actors named along the top."
     caption: "The Dowsers, 2012. Film poster."
     kind: documentation
-draft: true
+draft: false
 ---
 
 The Dowsers is a short film set in the not so distant future, when all access to clean drinking water is controlled by one corporation. Water is bought by the bottle, and every tap is metered against a bank account.

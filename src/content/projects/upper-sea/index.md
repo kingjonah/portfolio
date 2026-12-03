@@ -69,7 +69,7 @@ images:
     alt: Close view of the bald man bent forward with his face against his gloved hands, the picture speckled with white dots.
     caption: Upper_Sea, 2016. Video still.
     kind: still
-draft: true
+draft: false
 ---
 
 Upper_Sea is an immersive video installation envisioning a world where human consciousness has transferred into digital technology. Pondering a relationship between electronics and rare earth metals, the video's narrator suggests that the digital media space is, in fact, an experience inside geological matter.

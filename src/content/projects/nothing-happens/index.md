@@ -53,7 +53,7 @@ images:
     alt: "A monitor behind a wire grille shows four CCTV views of the gallery."
     caption: "Nothing Happens, 2014. Catalyst Arts, Belfast. CCTV footage, shown in the gallery for the rest of the exhibition."
     kind: documentation
-draft: true
+draft: false
 ---
 
 Nothing Happens was a durational intervention made for the opening night of EX, an exhibition curated by Iain Griffin at Catalyst Arts in Belfast, on 7 August 2014.

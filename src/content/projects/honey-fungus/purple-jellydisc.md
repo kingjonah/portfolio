@@ -23,7 +23,7 @@ images:
     alt: "Guests sit at a long candlelit dinner table in a dark room while a large screen above them shows a green avatar face among leaves."
     caption: "Purple Jellydisc, 2021. Performance at the Creative Science Dinner, Simons Foundation and NEW INC, Honey's, Brooklyn, 2021."
     kind: documentation
-draft: true
+draft: false
 ---
 
 Purple Jellydisc is a performance work that uses the framework of a guided meditation to trace our extended body within the larger ecosystem. Performed by the artists and mediated through live-puppeteered avatars, the voice of a queer sentient earth leads the audience on a journey that begins with a meditation of scientific musings and concludes with an intimate ecological encounter.

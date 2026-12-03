@@ -15,7 +15,7 @@ images:
     alt: "A white, curved viewing space with a round red and white floor graphic, a stool, a headset on a stand, a screen and a tall printed panel from the work."
     caption: "Honey Fungus, 2025. Installation view, Serendipitous Inspirations, National Taiwan Museum of Fine Arts, Taichung, 2025. Image courtesy of National Taiwan Museum of Fine Arts."
     kind: installation
-draft: true
+draft: false
 ---
 
 A VR exhibition following turning points in the working lives of three artists. Honey Fungus was shown as a seated headset experience in its own viewing space, with imagery from the work carried out into the room.

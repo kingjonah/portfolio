@@ -47,7 +47,7 @@ images:
     alt: "The white scanner standing in a gallery, a visitor inside it looking at a small monitor set into its side."
     caption: "Security Check, 2010. The metal detector exhibited that evening, with a monitor showing the day's documentation."
     kind: installation
-draft: true
+draft: false
 ---
 
 On 9 November 2010, three actors dressed as security guards stood at the entrance of the National College of Art and Design in Dublin. They were given one instruction: to question and search every person who passed through, for the duration of the work.

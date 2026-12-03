@@ -13,5 +13,5 @@ images:
     caption: "Untitled (relic), 2018. Installation view, Leisure Sports, Clima, Milan, 2018."
     credit: Marco Davolio
     kind: documentation
-draft: true
+draft: false
 ---

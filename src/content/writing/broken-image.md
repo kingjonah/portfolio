@@ -6,5 +6,5 @@ venue: "Full text (PDF). The basis of All My Friends Are In The Cloud. Published
 url: "/texts/broken-image-jonah-king.pdf"
 related: ["all-my-friends-are-in-the-cloud"]
 order: 15
-draft: true
+draft: false
 ---

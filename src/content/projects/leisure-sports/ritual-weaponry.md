@@ -21,7 +21,7 @@ images:
     alt: The vitrine of clubs in a dark gallery, with a second vitrine and the blue desert projection behind it.
     caption: "Ritual Weaponry, 2021. Installation view, Rockford Art Museum, Illinois, 2021."
     kind: installation
-draft: true
+draft: false
 ---
 
 As if they were excavated from a dig site, the remains of these deteriorated golf clubs suspend the viewer in an archaeological paradox: a typical sporting object, presented as it would be as a relic in a museum thousands of years in the future. Released from its present cultural ties, the golf club can be looked at in a more critical and archaeological way. What was this used for? Is this a weapon or was this for sport? Who played this sport and why? What happened to this sport?

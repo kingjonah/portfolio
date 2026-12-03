@@ -26,5 +26,5 @@ items:
       alt: Twelve bright historical flags hang in a grid on a white wall, reflected in the polished floor, beside a sandcastle in a tall glass case.
       caption: "Other Fallen Empires, 2021, with Sandcastles. Installation view, Rockford Art Museum, Illinois, 2021."
       kind: installation
-draft: true
+draft: false
 ---

@@ -13,7 +13,7 @@ images:
     alt: "A row of silver sequinned hooded suits hangs on a clothes rail on a polished concrete floor against a white wall."
     caption: "Silver Fish, 2012. Silver sequins, cotton, polyester, aluminium rail."
     kind: documentation
-draft: true
+draft: false
 ---
 
 The dowsing suits from the film, shown on a rail as a work in their own right.

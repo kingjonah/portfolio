@@ -22,7 +22,7 @@ images:
     alt: "A headset rests on a white stool on a round red and white floor mat, with the upright screen behind."
     caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
     kind: detail
-draft: true
+draft: false
 ---
 
 Honey Fungus had its world premiere in competition at SXSW in March 2025, shown to four seated viewers at a time.

@@ -76,7 +76,7 @@ images:
     alt: "Seen from behind in blue light, the performer reaches one arm up towards a projection, papers scattered at her feet."
     caption: "Bodies of Water, 2019. Performance view, The Chocolate Factory, Dublin Fringe Festival, 2019."
     kind: documentation
-draft: true
+draft: false
 ---
 
 Bodies of Water is a four-channel video exhibition and theatrical work created under the guise of Ira Dean, a fictional video artist who disappeared ten years ago on a voyage to the North Atlantic Garbage Patch. Every evening the exhibition becomes a responsive theatrical performance led by the curator Jan Kavanagh (Úna Kavanagh), Ira Dean's former assistant and romantic partner.

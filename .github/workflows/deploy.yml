@@ -6,9 +6,10 @@
 #   CLOUDFLARE_API_TOKEN   a token with the "Cloudflare Pages: Edit" permission
 #   CLOUDFLARE_ACCOUNT_ID  the account ID shown in the Cloudflare dashboard
 #
-# This is the staging build: drafts are included and every page carries noindex (Base.astro).
-# At launch, the build step gets PUBLIC_LIVE: "true" (drafts out, noindex off): only with Jonah's yes.
-# It publishes to the project's pages.dev address only. jonahking.com is not touched.
+# This is the launch build (Jonah approved publication, 3 December 2026): PUBLIC_LIVE is "true",
+# so pages are open to search engines and anything marked draft: true is left out.
+# jonahking.com and www.jonahking.com serve it. The pages.dev copy is kept out of search by
+# public/_headers, so only jonahking.com is listed.
 
 name: Deploy to Cloudflare Pages
 
@@ -46,6 +47,8 @@ jobs:
           restore-keys: astro-images-
 
       - run: npm run build
+        env:
+          PUBLIC_LIVE: "true"
 
       # Creates the Pages project on the first run; on later runs it already exists, which is fine.
       - name: Create the Cloudflare Pages project (first run only)

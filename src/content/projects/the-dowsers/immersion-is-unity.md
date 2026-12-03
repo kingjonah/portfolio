@@ -36,7 +36,7 @@ images:
     alt: "A still lake at dusk seen through bare branches, a ring of ripples near the shore."
     caption: "Immersion Is Unity, 2011. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 Immersion Is Unity is a short film made in 2011 at Emily Carr University of Art and Design in Vancouver.

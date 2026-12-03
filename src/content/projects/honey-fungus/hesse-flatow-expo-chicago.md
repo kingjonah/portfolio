@@ -28,7 +28,7 @@ images:
     caption: "Honey Fungus, work in progress. Installation view, HESSE FLATOW at EXPO Chicago, 2024."
     credit: "Mikhail Mishin"
     kind: installation
-draft: true
+draft: false
 ---
 
 A two-person booth pairing paintings and works on paper by Kirsten Deirup with the VR film, shown in progress, and sculpture. Both bodies of work deal with how AI is changing the way we perceive the wider ecosystem, and how that change is felt in the body.

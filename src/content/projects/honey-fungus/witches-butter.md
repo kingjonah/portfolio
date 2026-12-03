@@ -17,7 +17,7 @@ images:
     alt: "A digital human face, eyes closed, half hidden among purple flowers and green leaves."
     caption: "Witches' Butter, 2021. Workshop image."
     kind: still
-draft: true
+draft: false
 ---
 
 A digital human workshop at VISUAL Carlow. I took the group through how ultra-realistic CGI puppets are built and animated, and how they are used in art, gaming and film.

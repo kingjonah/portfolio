@@ -33,7 +33,7 @@ images:
     alt: "A man hangs upside down from the top of the frame, gripping the raised hands of a second man below, who looks straight up at him. White background."
     caption: "The Way You Need To Be Held, 2017. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 The Way You Need To Be Held is a looping video in portrait orientation. Pairs of acrobats hold each other to failure, against a white ground.

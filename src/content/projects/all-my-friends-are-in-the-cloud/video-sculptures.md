@@ -27,7 +27,7 @@ images:
     alt: "A dark room with the lit column of screens at its centre. One person stands watching and another sits stretching on the floor."
     caption: "All My Friends Are In The Cloud, 2017, ongoing. Installation view."
     kind: installation
-draft: true
+draft: false
 ---
 
 Each sculpture is a steel column of screens, taller than a person, leaning against the wall. The embraces were captured as 3D scans, so each couple can turn slowly as they rise. A goal for the project is for new scans to join the archive over time.

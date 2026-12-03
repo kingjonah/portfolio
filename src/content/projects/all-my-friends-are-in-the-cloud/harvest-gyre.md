@@ -26,7 +26,7 @@ images:
     alt: "The scanning booth, a ring of upright panels and light strips around a white disc on the floor, stands beside large windows."
     caption: "All My Friends Are in the Cloud (Harvest Gyre), 2019. Installation view, University Galleries of Illinois State University, 2019."
     kind: installation
-draft: true
+draft: false
 ---
 
 A 2019 interactive sculpture installation in which embraces are collected through audience participation, in a scanning apparatus resembling an airport scanner. Two visitors step into a booth of depth and photogrammetry scanners and hold each other while it turns around them. Moments later they watch themselves rise and unfurl on the screens nearby.

@@ -32,7 +32,7 @@ images:
     alt: A corner of the gallery with a grid of twelve flags on the left wall and the timeline running along the adjoining walls.
     caption: "How The West Was Won, installation view, Rockford Art Museum, Illinois, 2021."
     kind: installation
-draft: true
+draft: false
 ---
 
 A museum-scale version of the project, bringing together sandcastles, the relic sculptures, the flags, the timeline and the film as a wall-wide projection.

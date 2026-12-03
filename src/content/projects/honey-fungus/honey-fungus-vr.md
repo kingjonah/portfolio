@@ -35,7 +35,7 @@ images:
     alt: "Two visitors in VR headsets, one seated and holding a controller, in a room lit pink by projections from the work."
     caption: "Honey Fungus, 2025. Installation view, SXSW XR Competition, Austin, Texas, 2025."
     kind: installation
-draft: true
+draft: false
 ---
 
 A single viewer wears a PC VR headset and uses hand controllers. They begin above ground, in a misty wood, and are drawn down into the soil, where a voice guides them through the stages of a fungal life cycle. In each stage they act on the world around them, and their own body is gradually taken apart and absorbed into the network.

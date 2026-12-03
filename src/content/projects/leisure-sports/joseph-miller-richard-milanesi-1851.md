@@ -13,5 +13,5 @@ images:
     caption: "Joseph Miller, Richard Milanesi, 1851, 2018. Installation view, Leisure Sports, Clima, Milan, 2018."
     credit: Marco Davolio
     kind: documentation
-draft: true
+draft: false
 ---

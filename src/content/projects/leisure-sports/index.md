@@ -32,7 +32,7 @@ press:
   - { year: 2021, title: "Jonah King: How The West Was Won", outlet: Northern Public Radio, url: "https://www.northernpublicradio.org/community-calendar/event/jonah-king-how-the-west-was-won-veronica-soria-martinez-memory-access" }
   - { year: 2021, title: "Jonah King: How The West Was Won", outlet: Chicago Gallery News }
   - { year: 2018, title: "Leisure Sports", outlet: Mousse Magazine, url: "https://www.moussemagazine.it/magazine/jonah-king-leisure-sports-clima-gallery-milan-2018/" }
-draft: true
+draft: false
 ---
 
 In Leisure Sports, Jonah King reimagines the Western genre through the lens of colonial expansion and climate change. Collaborating with California residents Joseph Miller and Richard Milanesi, both avid golfers and Trump supporters, King documents their game of golf across the Mojave Desert.

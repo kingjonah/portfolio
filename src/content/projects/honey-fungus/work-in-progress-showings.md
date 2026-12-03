@@ -20,7 +20,7 @@ images:
     caption: "Honey Fungus, work in progress. Future Bodies, Moss Arts Center, Virginia Tech, 2022."
     credit: "Meredith Sands"
     kind: installation
-draft: true
+draft: false
 ---
 
 While it was being made, the work was shown in progress at New Lab with the New Museum, the Lower Manhattan Cultural Council, the Moss Arts Center and the William Benton Museum of Art.

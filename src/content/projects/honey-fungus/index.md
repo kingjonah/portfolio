@@ -69,7 +69,7 @@ history:
   - { year: 2022, type: exhibition, title: "Metabolism of Cities (work in progress)", venue: "Lower Manhattan Cultural Council", city: "New York" }
   - { year: 2022, type: exhibition, title: "Under, Over, Through (work in progress)", venue: "New Lab and New Museum", city: "New York" }
   - { year: 2022, type: exhibition, title: "Honey Fungus: Specimens (solo)", venue: "Guilty By Association", city: "Brooklyn", curator: "Karen Wong" }
-draft: true
+draft: false
 ---
 
 Honey Fungus is a sci-fi virtual reality film and installation that invites audiences to expand their sensory connection to the greater ecosystem. The film is a nine-minute, single-player PC VR experience. A sentient ecological presence, manifested as a queer, omnipresent mycelial entity, guides participants on a journey through an entangled ecology.

@@ -13,7 +13,7 @@ images:
     caption: "The Good News Is He Thinks I'm God, 2018. Installation view, Leisure Sports, Clima, Milan, 2018."
     credit: Marco Davolio
     kind: documentation
-draft: true
+draft: false
 ---
 
 The two-channel installation The Good News Is He Thinks I'm God is derived from the participants' repertoire of dad jokes, an American joke format similar to the British shaggy dog story. This awkward, long-form format relies on the inevitability of an intentionally disappointing punchline, and is colloquially known as a mark of implicit desperation, offered at a lull in conversation as a way to seem relevant or entertaining across a generation gap.

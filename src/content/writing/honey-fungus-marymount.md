@@ -5,5 +5,5 @@ type: lecture
 venue: "Social Justice Academy, Marymount Manhattan College, New York"
 related: ["honey-fungus"]
 order: 3
-draft: true
+draft: false
 ---

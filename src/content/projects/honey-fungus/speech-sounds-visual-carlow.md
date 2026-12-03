@@ -25,7 +25,7 @@ images:
     caption: "Honey Fungus, work in progress. Installation view, Speech Sounds, VISUAL, Carlow, 2022."
     credit: "VISUAL Carlow"
     kind: detail
-draft: true
+draft: false
 ---
 
 An early version of the work, shown as a three-wall projection with a headset station and the sculpture Bitter Oyster 001.

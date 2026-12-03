@@ -50,7 +50,7 @@ images:
     alt: A dark museum gallery with a wall-wide projection of the two golfers, a visitor in silhouette and a lit plinth in front of it.
     caption: "How The West Was Won, 2018. Installation view, Rockford Art Museum, Illinois, 2021."
     kind: installation
-draft: true
+draft: false
 ---
 
 In creating How The West Was Won, I worked in collaboration with California residents Joseph Miller and Richard Milanesi, who are both enthusiastic golfers and supporters of Donald Trump. I invited Miller and Milanesi to play a game of golf across the vast expanse of the western Mojave Desert. The footage became a three-channel, ultra-wide film.

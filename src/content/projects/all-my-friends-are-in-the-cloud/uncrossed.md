@@ -21,7 +21,7 @@ images:
     alt: "Close view of the older man in glasses resting his face against the shoulder of the person holding him, a hand spread across their back."
     caption: "Uncrossed, 2017. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 A music video for Arto Lindsay, for the track of the same name from his album Cuidado Madame. It is made from the same scanned embraces as the sculptures.

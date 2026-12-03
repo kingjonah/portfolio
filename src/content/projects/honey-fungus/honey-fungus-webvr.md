@@ -16,7 +16,7 @@ images:
     alt: "A dark virtual gallery with a long wall of red and white fungal imagery, and large glossy coloured forms floating in the room."
     caption: "Honey Fungus: WebVR, 2022. Screen capture."
     kind: still
-draft: true
+draft: false
 ---
 
 A social version of Honey Fungus, rebuilt to run in a browser for RealMix 0.2. Visitors entered the work as avatars and moved through it together, so the piece became something shared with other people instead of seen alone in a headset.

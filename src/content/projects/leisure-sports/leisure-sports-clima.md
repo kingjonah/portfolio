@@ -17,7 +17,7 @@ images:
     caption: "Leisure Sports, installation view, Clima, Milan, 2018."
     credit: Marco Davolio
     kind: installation
-draft: true
+draft: false
 ---
 
 The first showing of the project: the film as a single long projection, the two-screen joke piece, and two works that place the golfers in the past and the far future.

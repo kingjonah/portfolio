@@ -13,7 +13,7 @@ images:
     alt: A wooden fireplace surround stands against a white wall with two framed video portraits resting on its mantelpiece, like family photographs.
     caption: "The Good News Is He Thinks I'm Good God, 2019."
     kind: installation
-draft: true
+draft: false
 ---
 
 California residents and avid golfers Joseph Miller and Richard Milanesi collaborate with the artist again. Instead of playing the impossible game of golf across the Mojave Desert seen in How The West Was Won, the two men simply exchange dad jokes with one another. The piece is an intimate view of the two golfers, who do not speak throughout the How The West Was Won video.

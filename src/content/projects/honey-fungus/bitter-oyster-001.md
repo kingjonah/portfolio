@@ -16,7 +16,7 @@ images:
     caption: "Bitter Oyster 001, 2022. Resin and Plexiglass. Installation view, Speech Sounds, VISUAL, Carlow, 2022."
     credit: "VISUAL Carlow"
     kind: installation
-draft: true
+draft: false
 ---
 
 A branching form taken from the mycelium of the VR work and 3D printed as an object, shown on a clear plinth in front of the projection.

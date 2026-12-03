@@ -21,7 +21,7 @@ images:
     alt: A straight run of the timeline along a white wall, with a low vitrine on a plinth in front.
     caption: "The History of Golf, 2021. Installation view, Rockford Art Museum, Illinois, 2021."
     kind: installation
-draft: true
+draft: false
 ---
 
 A timeline that runs around the walls of the museum. It begins 200 million years ago, when tectonic plates split Pangaea, and ends in 2020, when Donald Trump learns he has lost the presidency while playing golf in Virginia.

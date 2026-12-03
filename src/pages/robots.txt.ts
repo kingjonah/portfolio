@@ -1,5 +1,5 @@
-// robots.txt. Crawling is allowed in every build so search engines can read each page's own
-// tag: staging pages say noindex (Base.astro), so the pages.dev address stays out of results.
+// robots.txt. Crawling is allowed everywhere and points to the sitemap. The site is live
+// (PUBLIC_LIVE=true); the pages.dev copy is kept out of results by public/_headers instead.
 import type { APIRoute } from 'astro';
 
 export const GET: APIRoute = ({ site }) => {

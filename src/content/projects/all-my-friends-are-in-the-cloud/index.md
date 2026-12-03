@@ -29,7 +29,7 @@ history:
   - { year: 2019, type: exhibition, title: "All My Friends Are In The Cloud (solo)", venue: "University Galleries of Illinois State University", city: "Normal, Illinois", curator: Zach Buckley, url: "https://galleries.illinoisstate.edu/downloads/exhibitions/2019/JonahKing_Press_Release.pdf" }
   - { year: 2019, type: exhibition, title: "Desire: A Revision from the 20th Century to the Digital Age", venue: Irish Museum of Modern Art, city: Dublin, curator: Yuko Hasegawa and Rachel Thomas, url: "https://imma.ie/whats-on/desire-in-art-from-the-20th-century-to-the-digital-age/" }
   - { year: 2018, type: festival, title: "Uncrossed, MuVi Award selection", venue: International Short Film Festival Oberhausen, url: "https://www.kurzfilmtage.de/fileadmin/Kurzfilmtage/Kurzfilmtage_2018/programmbuch_kurzfilmtage.pdf" }
-draft: true
+draft: false
 ---
 
 All My Friends Are In The Cloud is a series of video sculptures about intimacy and ephemerality inside digital ecosystems. An ever-expanding archive of images is viewed through a pillar of video monitors. People embracing gently spin and scroll upward, like clips in a social media feed. As the images ascend they unfurl into a whirl of digital fragments, and by the time an embrace reaches the top of the screen it has disintegrated completely.

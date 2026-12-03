@@ -46,7 +46,7 @@ images:
     alt: "A wide view of the riverbank at dusk, the performers small figures below a mound with a single tree."
     caption: "Confluence I, 2014. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 Confluence I is a collaboratively made dance film, shot during the NIRMAN residency programme in Varanasi, India.

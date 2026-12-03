@@ -41,7 +41,7 @@ images:
     alt: "Several orange spheres are held in a nest of fine pale threads between thick green stems."
     caption: "Tongue The Sun, 2020. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 Tongue The Sun draws attention to the materiality of our body's ecosystem through an online web project comprising an interactive digital sculpture and a live avatar essay reading. Supported by the Arts Council of Ireland's Visual Arts Covid-19 Response Award, the project set out to reach a public under lockdown, when our biology, in all its fragility, had taken priority over global trade, party politics and the identity divisions that characterise our time. By reinterpreting how evolutionary forces undermine stability in modern life, it looks at the world through a lens that disrupts heteronormative categorisations, redefining the value and identity classifications of organisms, species and individuals.

@@ -34,7 +34,7 @@ images:
     alt: "Two corroded golf club heads held on clear acrylic stands on a white plinth."
     caption: "Ritual Weaponry, 2021. Installation view, Ritual Weaponry, Young Collectors League, New York, 2022."
     kind: detail
-draft: true
+draft: false
 ---
 
 The film on three screens, the flags, the golf-club relics and the timeline, brought together in a domestic-scale room.

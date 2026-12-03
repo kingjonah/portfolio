@@ -52,7 +52,7 @@ images:
     alt: "A red, blurred standing figure against a flat orange ground."
     caption: "The Reserve, 2015. Video still."
     kind: still
-draft: true
+draft: false
 ---
 
 The Reserve is a short film commissioned for In Response, Repetition and Difference, an exhibition of responses at The Jewish Museum, New York, in 2015.

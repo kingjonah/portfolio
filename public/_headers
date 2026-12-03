@@ -1,0 +1,4 @@
+# Cloudflare Pages headers. The pages.dev copy of the site stays out of search engines, so only
+# jonahking.com is listed (Jonah, 3 December 2026).
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
