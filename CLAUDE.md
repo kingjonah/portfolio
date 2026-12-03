@@ -92,6 +92,7 @@ URLs: `/` (with `#writing` and `#about`), `/work/<project>/`, part anchors `/wor
 - Modules are in `src/components/modules/`; `Part.astro` picks them from a part's `layout`. Tokens (grid, spacing scale, type) are at the top of `src/styles/global.css`
 - Astro 7, dependencies pinned to exact versions. Docs: https://docs.astro.build
 - Search: `Base.astro` adds `noindex` to every page unless the build sets `PUBLIC_LIVE=true` (the launch build), so staging never shows in search. Every page has a canonical link to jonahking.com, a description, sharing tags (Open Graph, a 1200 x 630 image: the project feed still, or a Honey Fungus still on the home page) and schema.org data (Person, plus CreativeWork on project pages). `/sitemap.xml` and `/robots.txt` are generated from the visible projects; held projects stay out
+- Analytics (Jonah, 3 December 2026): Google Analytics 4, ID `G-1YQY2L8V62`, in `Base.astro`, on built pages only (staging and live, never `npm run dev`). No cookie banner yet: GA sets cookies, so EU visitors may need one before launch; ask Jonah
 - Budget: home page under about 1 MB with no interaction, LCP under 2.5 s, Lighthouse 90+ (brief 10.2). Minimal JavaScript
 - The email DNS change and the website DNS switch happen on different days. The website switch never touches MX or TXT records
 - Key dates: Columbia page (15+ stills, no slideshow) live by 15 December 2026; no DNS switch while Jonah is travelling (late December to about 18 January)

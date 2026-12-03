@@ -59,6 +59,18 @@ const graph = { '@context': 'https://schema.org', '@graph': [person, page] };
     <meta property="og:locale" content="en_GB" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    {import.meta.env.PROD && (
+      <>
+        {/* Google Analytics 4 (Jonah, 3 December 2026). Built pages only, so local previews are not counted. */}
+        <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-1YQY2L8V62"></script>
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-1YQY2L8V62');
+        </script>
+      </>
+    )}
   </head>
   <body>
     <a href="#main" class="skip">Skip to content</a>
